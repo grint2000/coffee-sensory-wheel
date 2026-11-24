@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "archive_id": "noel-farm-knowledge",
-  "revision": "2026-11-13.continent-honduras-review-1",
-  "updated_at": "2026-11-13",
+  "revision": "2026-11-24.peru-coe-2024-2025",
+  "updated_at": "2026-11-24",
   "fictional": false,
   "owner_label": "Noel",
   "scope": "질문·관심 농장부터 확인된 자료를 누적",
@@ -305,6 +305,19 @@
       "region_type": "competition_reported",
       "source_ids": [
         "src-000035"
+      ]
+    },
+    {
+      "id": "region-000020",
+      "name": "Piura",
+      "name_ko": "Piura",
+      "parent_id": "country-000004",
+      "country_id": "country-000004",
+      "browse_level": "large",
+      "native_level": "공식 결과표 지역",
+      "region_type": "competition_reported",
+      "source_ids": [
+        "src-000057"
       ]
     }
   ],
@@ -1719,6 +1732,918 @@
       "identity_status": "provisional",
       "evaluation_status": "deferred",
       "notes_status": "Noel 제공 · source_claim · 미검증"
+    },
+    {
+      "id": "farm-000068",
+      "name": "El Mirador",
+      "name_ko": "El Mirador",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000014"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cajamarca.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000069",
+      "name": "Flor De La Montaña",
+      "name_ko": "Flor De La Montaña",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000014"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cajamarca.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000070",
+      "name": "Montaña",
+      "name_ko": "Montaña",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000071",
+      "name": "Paqchaq Pata",
+      "name_ko": "Paqchaq Pata",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000072",
+      "name": "El Nevado",
+      "name_ko": "El Nevado",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000073",
+      "name": "San Sebastian",
+      "name_ko": "San Sebastian",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000074",
+      "name": "Sillapata",
+      "name_ko": "Sillapata",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000075",
+      "name": "El Cerro",
+      "name_ko": "El Cerro",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000014"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cajamarca.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000076",
+      "name": "El Naranjo",
+      "name_ko": "El Naranjo",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000020"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Piura.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000077",
+      "name": "El Pedregal",
+      "name_ko": "El Pedregal",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000078",
+      "name": "La Florida",
+      "name_ko": "La Florida",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000017"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Amazonas.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000079",
+      "name": "Huallhuayoc",
+      "name_ko": "Huallhuayoc",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000080",
+      "name": "Mamaruntu",
+      "name_ko": "Mamaruntu",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000017"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Amazonas.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000081",
+      "name": "La Lucuma",
+      "name_ko": "La Lucuma",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000014"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cajamarca.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000082",
+      "name": "La Lima",
+      "name_ko": "La Lima",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000014"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cajamarca.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000083",
+      "name": "La Lucuma",
+      "name_ko": "La Lucuma",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000014"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cajamarca.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000084",
+      "name": "Sillapata",
+      "name_ko": "Sillapata",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000085",
+      "name": "Vista Hermosa",
+      "name_ko": "Vista Hermosa",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000086",
+      "name": "La Encantada",
+      "name_ko": "La Encantada",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000087",
+      "name": "Aromas Del Corazon",
+      "name_ko": "Aromas Del Corazon",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000014"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cajamarca.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000088",
+      "name": "Café Flor Del Santuario",
+      "name_ko": "Café Flor Del Santuario",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000014"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cajamarca.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000089",
+      "name": "El Mirador",
+      "name_ko": "El Mirador",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000017"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Amazonas.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000090",
+      "name": "Peña De Leon",
+      "name_ko": "Peña De Leon",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000014"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cajamarca.",
+      "source_ids": [
+        "src-000057"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000091",
+      "name": "La Catarata",
+      "name_ko": "La Catarata",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000014"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cajamarca.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000092",
+      "name": "Finca La Ponderoza",
+      "name_ko": "Finca La Ponderoza",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000014"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cajamarca.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000093",
+      "name": "Llaqta Pata",
+      "name_ko": "Llaqta Pata",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000094",
+      "name": "Nueva Alianza",
+      "name_ko": "Nueva Alianza",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000095",
+      "name": "Corralpampa",
+      "name_ko": "Corralpampa",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000096",
+      "name": "La Miel",
+      "name_ko": "La Miel",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000014"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cajamarca.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000097",
+      "name": "Wallwayoq",
+      "name_ko": "Wallwayoq",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000098",
+      "name": "Finca´S Remi",
+      "name_ko": "Finca´S Remi",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000018"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Junin.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000099",
+      "name": "Seb",
+      "name_ko": "Seb",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000020"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Piura.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000100",
+      "name": "Pacaybamba",
+      "name_ko": "Pacaybamba",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000101",
+      "name": "Finca Wilder Garcia",
+      "name_ko": "Finca Wilder Garcia",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000014"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cajamarca.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000102",
+      "name": "Miscabamba",
+      "name_ko": "Miscabamba",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000103",
+      "name": "Paqhaq Alto",
+      "name_ko": "Paqhaq Alto",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000104",
+      "name": "Miscabamba Alta",
+      "name_ko": "Miscabamba Alta",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000105",
+      "name": "Santa Teresa",
+      "name_ko": "Santa Teresa",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000017"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Amazonas.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000106",
+      "name": "El Gringo",
+      "name_ko": "El Gringo",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000017"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Amazonas.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000107",
+      "name": "La Rinconada",
+      "name_ko": "La Rinconada",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000108",
+      "name": "Aromas Del Aniz",
+      "name_ko": "Aromas Del Aniz",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000109",
+      "name": "El Romerillo",
+      "name_ko": "El Romerillo",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000014"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cajamarca.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000110",
+      "name": "Finca La Florida",
+      "name_ko": "Finca La Florida",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000017"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Amazonas.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000111",
+      "name": "Sierra Dorada",
+      "name_ko": "Sierra Dorada",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000016"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cusco.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000112",
+      "name": "Finca Los Cedros",
+      "name_ko": "Finca Los Cedros",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000014"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cajamarca.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000113",
+      "name": "El Romerillo",
+      "name_ko": "El Romerillo",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000014"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cajamarca.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000114",
+      "name": "Palma Pampa",
+      "name_ko": "Palma Pampa",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000015"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Huanuco.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000115",
+      "name": "Camino Viejo",
+      "name_ko": "Camino Viejo",
+      "aliases": [],
+      "country_id": "country-000004",
+      "region_ids": [
+        "region-000014"
+      ],
+      "related_region_ids": [],
+      "summary": "페루 COE 공식 수상 농장. 지역 Cajamarca.",
+      "source_ids": [
+        "src-000058"
+      ],
+      "updated_at": "2026-11-24",
+      "entity_type": "farm",
+      "notes_status": "공식 대회 결과표 기준",
+      "evaluation_status": "deferred"
     }
   ],
   "people": [
@@ -2237,6 +3162,556 @@
         "src-000035"
       ],
       "period": "2026 대회"
+    },
+    {
+      "id": "person-000052",
+      "name": "Miguel Padilla Chinguel",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000068",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000053",
+      "name": "Wilfredo Arias Candia",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000015",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000054",
+      "name": "David Guevara Cotrina",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000069",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000055",
+      "name": "Alcides Contreras Aguilar",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000070",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000056",
+      "name": "Salustio Ugarte Laura",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000071",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000057",
+      "name": "Marlene Rojas Pereira",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000072",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000058",
+      "name": "Julio Cesar Chavez Nieve",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000073",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000059",
+      "name": "Raul Velarde Juro",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000074",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000060",
+      "name": "Efrain Carhuallocllo Salvador",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000075",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000061",
+      "name": "Amaro Velasco Herrera",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000076",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000062",
+      "name": "Abel Raymundo Arotaype Huayllas",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000077",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000063",
+      "name": "Maycol Aldair Torres Garcia",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000078",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000064",
+      "name": "Juan Pablo Luque Vargas",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000079",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000065",
+      "name": "Marcos Herrera Bustamante",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000080",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000066",
+      "name": "Franco Huaches Montalvan",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000081",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000067",
+      "name": "Jorge Zamora Tamay",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000082",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000068",
+      "name": "Grimanes Morales Lizana",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000083",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000069",
+      "name": "Rolando Saldivar Moroccolla",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000084",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000070",
+      "name": "Breinner Alanya Tello",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000085",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000071",
+      "name": "Jhenrri Chavez Maytan",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000086",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000072",
+      "name": "Fidel Huancas Huancas",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000087",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000073",
+      "name": "Gilber Huayllas Huaman",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000033",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000074",
+      "name": "Teodoro Montoya Pintado",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000088",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000075",
+      "name": "Hitler Tantalian Valqui",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000089",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000076",
+      "name": "Francisco Aurelio Rivera Alarcon",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000090",
+      "source_ids": [
+        "src-000057"
+      ],
+      "period": "2024 대회"
+    },
+    {
+      "id": "person-000077",
+      "name": "Angel Antonio Manosalva Palomino",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000091",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000078",
+      "name": "Dreyde Perez Delgado",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000092",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000079",
+      "name": "Gilber Huayllas Huaman",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000093",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000080",
+      "name": "Jhenrri Chavez Maytan",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000086",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000081",
+      "name": "Dwight Aguilar Masias",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000094",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000082",
+      "name": "Elizabet Navarro Sullca",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000095",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000083",
+      "name": "Yulisa Esther Carhuallocllo Arevalo",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000096",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000084",
+      "name": "Juan Pablo Luque Vargas",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000097",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000085",
+      "name": "Richard Velasque Damiano",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000098",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000086",
+      "name": "Ronald Alejandro Baca Avila",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000099",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000087",
+      "name": "Samuel Smith Perez Aragon",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000014",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000088",
+      "name": "Salustio Ugarte Laura",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000100",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000089",
+      "name": "Wilder Garcia Bravo",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000101",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000090",
+      "name": "Wilbert Almanza Cabrera",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000035",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000091",
+      "name": "Armando Ramirez Sanchez",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000102",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000092",
+      "name": "Juan Luis Flores Nuñez",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000103",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000093",
+      "name": "Rolando Ramirez Sanchez",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000104",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000094",
+      "name": "Andres Torres Goicochea",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000105",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000095",
+      "name": "Lenin Torres Ticlia",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000106",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000096",
+      "name": "Roberto Carlos Palomino Flores",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000107",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000097",
+      "name": "Jorge Zamora Tamay",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000082",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000098",
+      "name": "Jhon Saenz Palomino",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000108",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000099",
+      "name": "Eduar Troyes Puelles",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000109",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000100",
+      "name": "Maycol Aldair Torres Garcia",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000110",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000101",
+      "name": "Griselda Veronica Altamirano Vasquez",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000111",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000102",
+      "name": "Nevado Palacios Carrasco",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000112",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000103",
+      "name": "Luis Darwin Abarca Monsalve",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000113",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000104",
+      "name": "Alcidez Nicki Rodriguez Melgarejo",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000114",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000105",
+      "name": "Elmer Eugenio Diaz Aguilar",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000115",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
+    },
+    {
+      "id": "person-000106",
+      "name": "Marcos Severo Uscamayta Malpartida",
+      "role": "공식 결과표 Farmer / Representative",
+      "farm_id": "farm-000025",
+      "source_ids": [
+        "src-000058"
+      ],
+      "period": "2025 대회"
     }
   ],
   "organizations": [
@@ -6157,6 +7632,1894 @@
       "source_line": 20,
       "original_text": "Honduras Lempira Los Planes # 2 Pacas Washed",
       "note": "Noel 제공 원문을 보존한 커피기록. 공식 검증·COE 수상·수확연도 근거가 아닙니다. 농장 식별은 잠정 상태입니다."
+    },
+    {
+      "id": "lot-000071",
+      "farm_id": "farm-000068",
+      "label": "El Mirador · Peru COE 2024 · 1A",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "1A",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Caturra, Bourbon, Geisha",
+      "process": "Washed",
+      "representative": "Miguel Padilla Chinguel",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "1A",
+      "note": "2024년 COE 경매 로트 1A 최종 낙찰가 US$72.20/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 1,
+        "lot": "1A",
+        "final_bid_usd_per_lb": 72.2,
+        "weight_lb": 330.69,
+        "total_value_usd": 23875.82,
+        "buyer": "Angelino’s Coffee",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000051"
+    },
+    {
+      "id": "lot-000072",
+      "farm_id": "farm-000068",
+      "label": "El Mirador · Peru COE 2024 · 1B",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "1B",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Caturra, Bourbon, Geisha",
+      "process": "Washed",
+      "representative": "Miguel Padilla Chinguel",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "1B",
+      "note": "2024년 COE 경매 로트 1B 최종 낙찰가 US$72.00/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 1,
+        "lot": "1B",
+        "final_bid_usd_per_lb": 72.0,
+        "weight_lb": 286.6,
+        "total_value_usd": 20635.2,
+        "buyer": "北京深浅白贸易有限公司 – Beijing Shenqianbai Trading Co., Ltd.",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000052"
+    },
+    {
+      "id": "lot-000073",
+      "farm_id": "farm-000015",
+      "label": "Campo Verde · Peru COE 2024 · 2A",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "2A",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha, Bourbon",
+      "process": "Washed",
+      "representative": "Wilfredo Arias Candia",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "2A",
+      "note": "2024년 COE 경매 로트 2A 최종 낙찰가 US$70.00/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 2,
+        "lot": "2A",
+        "final_bid_usd_per_lb": 70.0,
+        "weight_lb": 330.69,
+        "total_value_usd": 23148.3,
+        "buyer": "Wataru & Co., Ltd. for WOODBERRY COFFEE",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000053"
+    },
+    {
+      "id": "lot-000074",
+      "farm_id": "farm-000015",
+      "label": "Campo Verde · Peru COE 2024 · 2B",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "2B",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha, Bourbon",
+      "process": "Washed",
+      "representative": "Wilfredo Arias Candia",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "2B",
+      "note": "2024년 COE 경매 로트 2B 최종 낙찰가 US$72.00/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 2,
+        "lot": "2B",
+        "final_bid_usd_per_lb": 72.0,
+        "weight_lb": 264.55,
+        "total_value_usd": 19047.6,
+        "buyer": "Snow Beans Coffee. Bean & Bean (NYC)",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000054"
+    },
+    {
+      "id": "lot-000075",
+      "farm_id": "farm-000069",
+      "label": "Flor De La Montaña · Peru COE 2024 · 3",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "3",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "David Guevara Cotrina",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "3",
+      "note": "2024년 COE 경매 로트 3 최종 낙찰가 US$44.00/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 3,
+        "lot": "3",
+        "final_bid_usd_per_lb": 44.0,
+        "weight_lb": 617.29,
+        "total_value_usd": 27160.76,
+        "buyer": "Vela Ethan維啦怡森 Simple Kaffa 興波咖啡",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000055"
+    },
+    {
+      "id": "lot-000076",
+      "farm_id": "farm-000070",
+      "label": "Montaña · Peru COE 2024 · 4",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "4",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Alcides Contreras Aguilar",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "4",
+      "note": "2024년 COE 경매 로트 4 최종 낙찰가 US$26.00/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 4,
+        "lot": "4",
+        "final_bid_usd_per_lb": 26.0,
+        "weight_lb": 595.24,
+        "total_value_usd": 15476.24,
+        "buyer": "Cultivar Coffee, Roots by Earth Coffee Roastery, E.R Corporation, Ryans Coffee, Derail Coffee Roasters Co, Signature Roasters",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000056"
+    },
+    {
+      "id": "lot-000077",
+      "farm_id": "farm-000071",
+      "label": "Paqchaq Pata · Peru COE 2024 · 5",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "5",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Salustio Ugarte Laura",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "5",
+      "note": "2024년 COE 경매 로트 5 최종 낙찰가 US$25.80/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 5,
+        "lot": "5",
+        "final_bid_usd_per_lb": 25.8,
+        "weight_lb": 617.29,
+        "total_value_usd": 15926.08,
+        "buyer": "Vela Ethan維啦怡森 Simple Kaffa 興波咖啡",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000057"
+    },
+    {
+      "id": "lot-000078",
+      "farm_id": "farm-000072",
+      "label": "El Nevado · Peru COE 2024 · 6",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "6",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Marlene Rojas Pereira",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "6",
+      "note": "2024년 COE 경매 로트 6 최종 낙찰가 US$25.90/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 6,
+        "lot": "6",
+        "final_bid_usd_per_lb": 25.9,
+        "weight_lb": 644.85,
+        "total_value_usd": 16701.62,
+        "buyer": "MUSEO Co., Ltd. Blossom Valley 宸嶧國際",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000058"
+    },
+    {
+      "id": "lot-000079",
+      "farm_id": "farm-000073",
+      "label": "San Sebastian · Peru COE 2024 · 7",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "7",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Sl-09",
+      "process": "Washed",
+      "representative": "Julio Cesar Chavez Nieve",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "7",
+      "note": "2024년 COE 경매 로트 7 최종 낙찰가 US$25.00/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 7,
+        "lot": "7",
+        "final_bid_usd_per_lb": 25.0,
+        "weight_lb": 623.9,
+        "total_value_usd": 15597.5,
+        "buyer": "Vela Ethan 維啦怡森, SmallArmsBigHeart有容乃大",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000059"
+    },
+    {
+      "id": "lot-000080",
+      "farm_id": "farm-000074",
+      "label": "Sillapata · Peru COE 2024 · 8",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "8",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Raul Velarde Juro",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "8",
+      "note": "2024년 COE 경매 로트 8 최종 낙찰가 US$25.70/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 8,
+        "lot": "8",
+        "final_bid_usd_per_lb": 25.7,
+        "weight_lb": 619.49,
+        "total_value_usd": 15920.89,
+        "buyer": "oma coffee roaster / Blendin Coffee Club",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000060"
+    },
+    {
+      "id": "lot-000081",
+      "farm_id": "farm-000075",
+      "label": "El Cerro · Peru COE 2024 · 9",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "9",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Natural",
+      "representative": "Efrain Carhuallocllo Salvador",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "9",
+      "note": "2024년 COE 경매 로트 9 최종 낙찰가 US$30.00/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 9,
+        "lot": "9",
+        "final_bid_usd_per_lb": 30.0,
+        "weight_lb": 595.24,
+        "total_value_usd": 17857.2,
+        "buyer": "coffee lusso, ArounZ",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000061"
+    },
+    {
+      "id": "lot-000082",
+      "farm_id": "farm-000076",
+      "label": "El Naranjo · Peru COE 2024 · 10",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "10",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Amaro Velasco Herrera",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "10",
+      "note": "2024년 COE 경매 로트 10 최종 낙찰가 US$23.00/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 10,
+        "lot": "10",
+        "final_bid_usd_per_lb": 23.0,
+        "weight_lb": 595.24,
+        "total_value_usd": 13690.52,
+        "buyer": "M.I.Coffee Corporation",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000062"
+    },
+    {
+      "id": "lot-000083",
+      "farm_id": "farm-000077",
+      "label": "El Pedregal · Peru COE 2024 · 11",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "11",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Abel Raymundo Arotaype Huayllas",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "11",
+      "note": "2024년 COE 경매 로트 11 최종 낙찰가 US$26.10/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 11,
+        "lot": "11",
+        "final_bid_usd_per_lb": 26.1,
+        "weight_lb": 639.33,
+        "total_value_usd": 16686.51,
+        "buyer": "Caravela Coffee",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000063"
+    },
+    {
+      "id": "lot-000084",
+      "farm_id": "farm-000078",
+      "label": "La Florida · Peru COE 2024 · 12",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "12",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Natural",
+      "representative": "Maycol Aldair Torres Garcia",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "12",
+      "note": "2024년 COE 경매 로트 12 최종 낙찰가 US$24.80/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 12,
+        "lot": "12",
+        "final_bid_usd_per_lb": 24.8,
+        "weight_lb": 610.67,
+        "total_value_usd": 15144.62,
+        "buyer": "C&B coffee roasters",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000064"
+    },
+    {
+      "id": "lot-000085",
+      "farm_id": "farm-000079",
+      "label": "Huallhuayoc · Peru COE 2024 · 13",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "13",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Juan Pablo Luque Vargas",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "13",
+      "note": "2024년 COE 경매 로트 13 최종 낙찰가 US$22.60/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 13,
+        "lot": "13",
+        "final_bid_usd_per_lb": 22.6,
+        "weight_lb": 617.29,
+        "total_value_usd": 13950.75,
+        "buyer": "KALDI COFFEE FARM (CAMEL COFFEE CO.,LTD.)",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000065"
+    },
+    {
+      "id": "lot-000086",
+      "farm_id": "farm-000080",
+      "label": "Mamaruntu · Peru COE 2024 · 14",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "14",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Natural",
+      "representative": "Marcos Herrera Bustamante",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "14",
+      "note": "2024년 COE 경매 로트 14 최종 낙찰가 US$19.10/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 14,
+        "lot": "14",
+        "final_bid_usd_per_lb": 19.1,
+        "weight_lb": 793.66,
+        "total_value_usd": 15158.91,
+        "buyer": "KAFFEBRENNERIET AS",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000066"
+    },
+    {
+      "id": "lot-000087",
+      "farm_id": "farm-000081",
+      "label": "La Lucuma · Peru COE 2024 · 15",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "15",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Franco Huaches Montalvan",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "15",
+      "note": "2024년 COE 경매 로트 15 최종 낙찰가 US$20.30/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 15,
+        "lot": "15",
+        "final_bid_usd_per_lb": 20.3,
+        "weight_lb": 639.33,
+        "total_value_usd": 12978.4,
+        "buyer": "Wataru & Co., Ltd.",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000067"
+    },
+    {
+      "id": "lot-000088",
+      "farm_id": "farm-000082",
+      "label": "La Lima · Peru COE 2024 · 16",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "16",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Jorge Zamora Tamay",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "16",
+      "note": "2024년 COE 경매 로트 16 최종 낙찰가 US$22.10/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 16,
+        "lot": "16",
+        "final_bid_usd_per_lb": 22.1,
+        "weight_lb": 595.24,
+        "total_value_usd": 13154.8,
+        "buyer": "Brew92",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000068"
+    },
+    {
+      "id": "lot-000089",
+      "farm_id": "farm-000083",
+      "label": "La Lucuma · Peru COE 2024 · 17",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "17",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Bourbon, Marcellesa",
+      "process": "Natural",
+      "representative": "Grimanes Morales Lizana",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "17",
+      "note": "2024년 COE 경매 로트 17 최종 낙찰가 US$17.40/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 17,
+        "lot": "17",
+        "final_bid_usd_per_lb": 17.4,
+        "weight_lb": 727.52,
+        "total_value_usd": 12658.85,
+        "buyer": "Coffee Libre",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000069"
+    },
+    {
+      "id": "lot-000090",
+      "farm_id": "farm-000084",
+      "label": "Sillapata · Peru COE 2024 · 18",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "18",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha, Bourbon Hibrida",
+      "process": "Washed",
+      "representative": "Rolando Saldivar Moroccolla",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "18",
+      "note": "2024년 COE 경매 로트 18 최종 낙찰가 US$20.00/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 18,
+        "lot": "18",
+        "final_bid_usd_per_lb": 20.0,
+        "weight_lb": 619.49,
+        "total_value_usd": 12389.8,
+        "buyer": "SHRUB COFFEE, Glams Coffee Roastery, BASE COFFEE, Coffee Roastery 101, Fourth dimension coffee, cafe tia’m coffee roaster, IMOM inc., and soyogocoffee by Marukai",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000070"
+    },
+    {
+      "id": "lot-000091",
+      "farm_id": "farm-000085",
+      "label": "Vista Hermosa · Peru COE 2024 · 19",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "19",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Breinner Alanya Tello",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "19",
+      "note": "2024년 COE 경매 로트 19 최종 낙찰가 US$21.00/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 19,
+        "lot": "19",
+        "final_bid_usd_per_lb": 21.0,
+        "weight_lb": 650.36,
+        "total_value_usd": 13657.56,
+        "buyer": "COFFEE COUNTY",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000071"
+    },
+    {
+      "id": "lot-000092",
+      "farm_id": "farm-000086",
+      "label": "La Encantada · Peru COE 2024 · 20",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "20",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Jhenrri Chavez Maytan",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "20",
+      "note": "2024년 COE 경매 로트 20 최종 낙찰가 US$19.00/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 20,
+        "lot": "20",
+        "final_bid_usd_per_lb": 19.0,
+        "weight_lb": 654.77,
+        "total_value_usd": 12440.63,
+        "buyer": "Sugi Coffee Roasting, THOTH COFFEE, ADACHI COFFEE, YAMADA COFFEE, BRANCH COFFEE, COFFEE A GO! GO!, TABEI COFFEE,",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000072"
+    },
+    {
+      "id": "lot-000093",
+      "farm_id": "farm-000087",
+      "label": "Aromas Del Corazon · Peru COE 2024 · 21",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "21",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Marcellesa, Caturra",
+      "process": "Natural",
+      "representative": "Fidel Huancas Huancas",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "21",
+      "note": "2024년 COE 경매 로트 21 최종 낙찰가 US$17.30/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 21,
+        "lot": "21",
+        "final_bid_usd_per_lb": 17.3,
+        "weight_lb": 595.24,
+        "total_value_usd": 10297.65,
+        "buyer": "北京深浅白贸易有限公司 – Beijing Shenqianbai Trading Co., Ltd.",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000073"
+    },
+    {
+      "id": "lot-000094",
+      "farm_id": "farm-000033",
+      "label": "Llaqtapata · Peru COE 2024 · 22",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "22",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Gesisha",
+      "process": "Washed",
+      "representative": "Gilber Huayllas Huaman",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "22",
+      "note": "2024년 COE 경매 로트 22 최종 낙찰가 US$22.10/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 22,
+        "lot": "22",
+        "final_bid_usd_per_lb": 22.1,
+        "weight_lb": 621.7,
+        "total_value_usd": 13739.57,
+        "buyer": "Prodigal Coffee",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000074"
+    },
+    {
+      "id": "lot-000095",
+      "farm_id": "farm-000088",
+      "label": "Café Flor Del Santuario · Peru COE 2024 · 23",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "23",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Teodoro Montoya Pintado",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "23",
+      "note": "2024년 COE 경매 로트 23 최종 낙찰가 US$18.10/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 23,
+        "lot": "23",
+        "final_bid_usd_per_lb": 18.1,
+        "weight_lb": 661.38,
+        "total_value_usd": 11970.98,
+        "buyer": "Blossom Valley 宸嶧國際 DreamHigh梦想舍咖啡",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000075"
+    },
+    {
+      "id": "lot-000096",
+      "farm_id": "farm-000089",
+      "label": "El Mirador · Peru COE 2024 · 24",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "24",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Villa Sarchi",
+      "process": "Natural",
+      "representative": "Hitler Tantalian Valqui",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "24",
+      "note": "2024년 COE 경매 로트 24 최종 낙찰가 US$17.20/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 24,
+        "lot": "24",
+        "final_bid_usd_per_lb": 17.2,
+        "weight_lb": 661.38,
+        "total_value_usd": 11375.74,
+        "buyer": "Wataru & Co., Ltd.",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000076"
+    },
+    {
+      "id": "lot-000097",
+      "farm_id": "farm-000090",
+      "label": "Peña De Leon · Peru COE 2024 · 25",
+      "competition_year": 2024,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2024,
+      "arrival_date": null,
+      "original_lot_id": "25",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Francisco Aurelio Rivera Alarcon",
+      "source_ids": [
+        "src-000057"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "25",
+      "note": "2024년 COE 경매 로트 25 최종 낙찰가 US$18.05/lb.",
+      "auction": {
+        "date": "2024-12-03",
+        "rank": 25,
+        "lot": "25",
+        "final_bid_usd_per_lb": 18.05,
+        "weight_lb": 595.24,
+        "total_value_usd": 10744.08,
+        "buyer": "Wataru & Co., Ltd.",
+        "source_id": "src-000057"
+      },
+      "award_id": "awd-000077"
+    },
+    {
+      "id": "lot-000098",
+      "farm_id": "farm-000091",
+      "label": "La Catarata · Peru COE 2025 · 1A",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "1A",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Angel Antonio Manosalva Palomino",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "1A",
+      "note": "2025년 COE 경매 로트 1A 최종 낙찰가 US$80.10/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 1,
+        "lot": "1A",
+        "final_bid_usd_per_lb": 80.1,
+        "weight_lb": 330.75,
+        "total_value_usd": 26493.08,
+        "buyer": "La Cabra Coffee",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000078"
+    },
+    {
+      "id": "lot-000099",
+      "farm_id": "farm-000091",
+      "label": "La Catarata · Peru COE 2025 · 1B",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "1B",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Angel Antonio Manosalva Palomino",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "1B",
+      "note": "2025년 COE 경매 로트 1B 최종 낙찰가 US$80.10/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 1,
+        "lot": "1B",
+        "final_bid_usd_per_lb": 80.1,
+        "weight_lb": 297.68,
+        "total_value_usd": 23844.17,
+        "buyer": "CAMEL COFFEE CO.,LTD. (KALDI COFFEE FARM)",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000079"
+    },
+    {
+      "id": "lot-000100",
+      "farm_id": "farm-000092",
+      "label": "Finca La Ponderoza · Peru COE 2025 · 2A",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "2A",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Dreyde Perez Delgado",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "2A",
+      "note": "2025년 COE 경매 로트 2A 최종 낙찰가 US$60.00/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 2,
+        "lot": "2A",
+        "final_bid_usd_per_lb": 60.0,
+        "weight_lb": 330.75,
+        "total_value_usd": 19845.0,
+        "buyer": "Pebble Coffee Co., Ltd.",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000080"
+    },
+    {
+      "id": "lot-000101",
+      "farm_id": "farm-000092",
+      "label": "Finca La Ponderoza · Peru COE 2025 · 2B",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "2B",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Dreyde Perez Delgado",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "2B",
+      "note": "2025년 COE 경매 로트 2B 최종 낙찰가 US$69.00/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 2,
+        "lot": "2B",
+        "final_bid_usd_per_lb": 69.0,
+        "weight_lb": 231.53,
+        "total_value_usd": 15975.57,
+        "buyer": "Wolfing Coffee 北京深浅白贸易有限公司",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000081"
+    },
+    {
+      "id": "lot-000102",
+      "farm_id": "farm-000093",
+      "label": "Llaqta Pata · Peru COE 2025 · 3",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "3",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Sl-09",
+      "process": "Washed",
+      "representative": "Gilber Huayllas Huaman",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "3",
+      "note": "2025년 COE 경매 로트 3 최종 낙찰가 US$46.10/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 3,
+        "lot": "3",
+        "final_bid_usd_per_lb": 46.1,
+        "weight_lb": 654.89,
+        "total_value_usd": 30190.43,
+        "buyer": "George Howell Coffee, Moonwake Coffee Roasters, Vela Ethan 維啦怡森, 穎鋒國際＆SWEET HOME COFFEE, Orca Spin Cafe, 凱爾車業（TAIWAN), Moonwake Coffee Roasters, CHG（手多多咖啡), Taster’s Coffee 饕選咖啡, 社會企業樂波波珈琲 LeBoBo Coffee",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000082"
+    },
+    {
+      "id": "lot-000103",
+      "farm_id": "farm-000086",
+      "label": "La Encantada · Peru COE 2025 · 4",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "4",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Sl-09",
+      "process": "Natural",
+      "representative": "Jhenrri Chavez Maytan",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "4",
+      "note": "2025년 COE 경매 로트 4 최종 낙찰가 US$31.10/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 4,
+        "lot": "4",
+        "final_bid_usd_per_lb": 31.1,
+        "weight_lb": 529.2,
+        "total_value_usd": 16458.12,
+        "buyer": "Sulalat",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000083"
+    },
+    {
+      "id": "lot-000104",
+      "farm_id": "farm-000094",
+      "label": "Nueva Alianza · Peru COE 2025 · 5",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "5",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha Amarilla",
+      "process": "Washed",
+      "representative": "Dwight Aguilar Masias",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "5",
+      "note": "2025년 COE 경매 로트 5 최종 낙찰가 US$32.70/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 5,
+        "lot": "5",
+        "final_bid_usd_per_lb": 32.7,
+        "weight_lb": 628.43,
+        "total_value_usd": 20549.66,
+        "buyer": "Vela Ethan 維啦怡森, Cultivar Coffee Roasting Co., La Boheme Café, 社會企業樂波波珈琲 LeBoBo Coffee, GK Coffee (Taiwan 宜蘭), Chanji Coffee Firm, Taster’s Coffee 饕選咖啡, i.e.Cafe’ 一即企業, Dedolatecoffee – 蠻荒咖啡",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000084"
+    },
+    {
+      "id": "lot-000105",
+      "farm_id": "farm-000095",
+      "label": "Corralpampa · Peru COE 2025 · 6",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "6",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Elizabet Navarro Sullca",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "6",
+      "note": "2025년 COE 경매 로트 6 최종 낙찰가 US$32.30/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 6,
+        "lot": "6",
+        "final_bid_usd_per_lb": 32.3,
+        "weight_lb": 615.2,
+        "total_value_usd": 19870.96,
+        "buyer": "Sarutahiko Coffee Inc.",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000085"
+    },
+    {
+      "id": "lot-000106",
+      "farm_id": "farm-000096",
+      "label": "La Miel · Peru COE 2025 · 7",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "7",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Yulisa Esther Carhuallocllo Arevalo",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "7",
+      "note": "2025년 COE 경매 로트 7 최종 낙찰가 US$36.30/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 7,
+        "lot": "7",
+        "final_bid_usd_per_lb": 36.3,
+        "weight_lb": 679.14,
+        "total_value_usd": 24652.78,
+        "buyer": "Wataru for TAKAMURA COFFEE ROASTERS",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000086"
+    },
+    {
+      "id": "lot-000107",
+      "farm_id": "farm-000097",
+      "label": "Wallwayoq · Peru COE 2025 · 8",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "8",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Juan Pablo Luque Vargas",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "8",
+      "note": "2025년 COE 경매 로트 8 최종 낙찰가 US$30.10/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 8,
+        "lot": "8",
+        "final_bid_usd_per_lb": 30.1,
+        "weight_lb": 652.68,
+        "total_value_usd": 19645.67,
+        "buyer": "Wataru & Co., Ltd.",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000087"
+    },
+    {
+      "id": "lot-000108",
+      "farm_id": "farm-000098",
+      "label": "Finca´S Remi · Peru COE 2025 · 9",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "9",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Honey",
+      "representative": "Richard Velasque Damiano",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "9",
+      "note": "2025년 COE 경매 로트 9 최종 낙찰가 US$18.40/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 9,
+        "lot": "9",
+        "final_bid_usd_per_lb": 18.4,
+        "weight_lb": 529.2,
+        "total_value_usd": 9737.28,
+        "buyer": "Ecofarm Coffee(China) for Terraform Coffee，合咖啡&nam·é coffee ，中国武汉铜山里TONGSHANLI COFFEE，有容乃大Small Arms Big Heart，Title coffee，FISHER COFFEE啡舍，咖乐乐KolaKola，Umber Coffee",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000088"
+    },
+    {
+      "id": "lot-000109",
+      "farm_id": "farm-000099",
+      "label": "Seb · Peru COE 2025 · 10",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "10",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha,",
+      "process": "Natural",
+      "representative": "Ronald Alejandro Baca Avila",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "10",
+      "note": "2025년 COE 경매 로트 10 최종 낙찰가 US$20.10/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 10,
+        "lot": "10",
+        "final_bid_usd_per_lb": 20.1,
+        "weight_lb": 661.5,
+        "total_value_usd": 13296.15,
+        "buyer": "Sarutahiko Coffee Inc.",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000089"
+    },
+    {
+      "id": "lot-000110",
+      "farm_id": "farm-000014",
+      "label": "Caminos Del Inka Coffee Estate · Peru COE 2025 · 11",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "11",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha, Bourbon,Tipica, Caturra",
+      "process": "Washed",
+      "representative": "Samuel Smith Perez Aragon",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "11",
+      "note": "2025년 COE 경매 로트 11 최종 낙찰가 US$21.20/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 11,
+        "lot": "11",
+        "final_bid_usd_per_lb": 21.2,
+        "weight_lb": 608.58,
+        "total_value_usd": 12901.9,
+        "buyer": "Brew92 Cafe & Roastery",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000090"
+    },
+    {
+      "id": "lot-000111",
+      "farm_id": "farm-000100",
+      "label": "Pacaybamba · Peru COE 2025 · 12",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "12",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Sl-09",
+      "process": "Washed",
+      "representative": "Salustio Ugarte Laura",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "12",
+      "note": "2025년 COE 경매 로트 12 최종 낙찰가 US$24.00/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 12,
+        "lot": "12",
+        "final_bid_usd_per_lb": 24.0,
+        "weight_lb": 661.5,
+        "total_value_usd": 15876.0,
+        "buyer": "June’s Garden Coffee 六月花园咖啡，Rambach specialty coffee.",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000091"
+    },
+    {
+      "id": "lot-000112",
+      "farm_id": "farm-000101",
+      "label": "Finca Wilder Garcia · Peru COE 2025 · 13",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "13",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Wilder Garcia Bravo",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "13",
+      "note": "2025년 COE 경매 로트 13 최종 낙찰가 US$20.00/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 13,
+        "lot": "13",
+        "final_bid_usd_per_lb": 20.0,
+        "weight_lb": 646.07,
+        "total_value_usd": 12921.4,
+        "buyer": "ADACHI COFFEE, COFFEE A GO! GO!, YAMADA COFFEE, Sugi Coffee Roasting, TABEI COFFEE, BRANCH COFFEE, THOTH COFFEE, CHATORA COFFEE",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000092"
+    },
+    {
+      "id": "lot-000113",
+      "farm_id": "farm-000035",
+      "label": "Bella Rosa · Peru COE 2025 · 14",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "14",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Natural",
+      "representative": "Wilbert Almanza Cabrera",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "14",
+      "note": "2025년 COE 경매 로트 14 최종 낙찰가 US$19.20/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 14,
+        "lot": "14",
+        "final_bid_usd_per_lb": 19.2,
+        "weight_lb": 710.01,
+        "total_value_usd": 13632.19,
+        "buyer": "Black Knight",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000093"
+    },
+    {
+      "id": "lot-000114",
+      "farm_id": "farm-000102",
+      "label": "Miscabamba · Peru COE 2025 · 15",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "15",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Bourbon, Tipica, Geisha",
+      "process": "Washed",
+      "representative": "Armando Ramirez Sanchez",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "15",
+      "note": "2025년 COE 경매 로트 15 최종 낙찰가 US$23.20/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 15,
+        "lot": "15",
+        "final_bid_usd_per_lb": 23.2,
+        "weight_lb": 608.58,
+        "total_value_usd": 14119.06,
+        "buyer": "Wataru for TAKAMURA COFFEE ROASTERS",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000094"
+    },
+    {
+      "id": "lot-000115",
+      "farm_id": "farm-000103",
+      "label": "Paqhaq Alto · Peru COE 2025 · 16",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "16",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Catuai",
+      "process": "Washed",
+      "representative": "Juan Luis Flores Nuñez",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "16",
+      "note": "2025년 COE 경매 로트 16 최종 낙찰가 US$16.90/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 16,
+        "lot": "16",
+        "final_bid_usd_per_lb": 16.9,
+        "weight_lb": 612.99,
+        "total_value_usd": 10359.53,
+        "buyer": "honu加藤珈琲店株式会社",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000095"
+    },
+    {
+      "id": "lot-000116",
+      "farm_id": "farm-000104",
+      "label": "Miscabamba Alta · Peru COE 2025 · 17",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "17",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha, Bourbon",
+      "process": "Washed",
+      "representative": "Rolando Ramirez Sanchez",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "17",
+      "note": "2025년 COE 경매 로트 17 최종 낙찰가 US$18.20/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 17,
+        "lot": "17",
+        "final_bid_usd_per_lb": 18.2,
+        "weight_lb": 595.35,
+        "total_value_usd": 10835.37,
+        "buyer": "COFFEE COUNTY",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000096"
+    },
+    {
+      "id": "lot-000117",
+      "farm_id": "farm-000105",
+      "label": "Santa Teresa · Peru COE 2025 · 18",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "18",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Natural",
+      "representative": "Andres Torres Goicochea",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "18",
+      "note": "2025년 COE 경매 로트 18 최종 낙찰가 US$14.30/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 18,
+        "lot": "18",
+        "final_bid_usd_per_lb": 14.3,
+        "weight_lb": 882.0,
+        "total_value_usd": 12612.6,
+        "buyer": "Wataru & Co., Ltd.",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000097"
+    },
+    {
+      "id": "lot-000118",
+      "farm_id": "farm-000106",
+      "label": "El Gringo · Peru COE 2025 · 19",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "19",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Natural",
+      "representative": "Lenin Torres Ticlia",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "19",
+      "note": "2025년 COE 경매 로트 19 최종 낙찰가 US$24.00/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 19,
+        "lot": "19",
+        "final_bid_usd_per_lb": 24.0,
+        "weight_lb": 882.0,
+        "total_value_usd": 21168.0,
+        "buyer": "Terarosa (Haksan Co.Ltd)",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000098"
+    },
+    {
+      "id": "lot-000119",
+      "farm_id": "farm-000107",
+      "label": "La Rinconada · Peru COE 2025 · 20",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "20",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Roberto Carlos Palomino Flores",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "20",
+      "note": "2025년 COE 경매 로트 20 최종 낙찰가 US$20.60/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 20,
+        "lot": "20",
+        "final_bid_usd_per_lb": 20.6,
+        "weight_lb": 643.86,
+        "total_value_usd": 13263.52,
+        "buyer": "Prodigal Coffee",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000099"
+    },
+    {
+      "id": "lot-000120",
+      "farm_id": "farm-000082",
+      "label": "La Lima · Peru COE 2025 · 21",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "21",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Jorge Zamora Tamay",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "21",
+      "note": "2025년 COE 경매 로트 21 최종 낙찰가 US$20.50/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 21,
+        "lot": "21",
+        "final_bid_usd_per_lb": 20.5,
+        "weight_lb": 595.35,
+        "total_value_usd": 12204.68,
+        "buyer": "Prodigal Coffee",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000100"
+    },
+    {
+      "id": "lot-000121",
+      "farm_id": "farm-000108",
+      "label": "Aromas Del Aniz · Peru COE 2025 · 22",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "22",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Jhon Saenz Palomino",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "22",
+      "note": "2025년 COE 경매 로트 22 최종 낙찰가 US$20.60/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 22,
+        "lot": "22",
+        "final_bid_usd_per_lb": 20.6,
+        "weight_lb": 608.58,
+        "total_value_usd": 12536.75,
+        "buyer": "Pebble Coffee Co., Ltd.",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000101"
+    },
+    {
+      "id": "lot-000122",
+      "farm_id": "farm-000109",
+      "label": "El Romerillo · Peru COE 2025 · 23",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "23",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha, Bourbon",
+      "process": "Washed",
+      "representative": "Eduar Troyes Puelles",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "23",
+      "note": "2025년 COE 경매 로트 23 최종 낙찰가 US$18.20/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 23,
+        "lot": "23",
+        "final_bid_usd_per_lb": 18.2,
+        "weight_lb": 641.66,
+        "total_value_usd": 11678.21,
+        "buyer": "MI Coffee Corporation",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000102"
+    },
+    {
+      "id": "lot-000123",
+      "farm_id": "farm-000110",
+      "label": "Finca La Florida · Peru COE 2025 · 24",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "24",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Natural",
+      "representative": "Maycol Aldair Torres Garcia",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "24",
+      "note": "2025년 COE 경매 로트 24 최종 낙찰가 US$16.60/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 24,
+        "lot": "24",
+        "final_bid_usd_per_lb": 16.6,
+        "weight_lb": 694.58,
+        "total_value_usd": 11530.03,
+        "buyer": "Wataru & Co., Ltd.",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000103"
+    },
+    {
+      "id": "lot-000124",
+      "farm_id": "farm-000111",
+      "label": "Sierra Dorada · Peru COE 2025 · 25",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "25",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Griselda Veronica Altamirano Vasquez",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "25",
+      "note": "2025년 COE 경매 로트 25 최종 낙찰가 US$18.10/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 25,
+        "lot": "25",
+        "final_bid_usd_per_lb": 18.1,
+        "weight_lb": 617.4,
+        "total_value_usd": 11174.94,
+        "buyer": "WAVY COFFEE ROASTERS & SHRUB COFFEE by Marukai",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000104"
+    },
+    {
+      "id": "lot-000125",
+      "farm_id": "farm-000112",
+      "label": "Finca Los Cedros · Peru COE 2025 · 26",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "26",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Nevado Palacios Carrasco",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "26",
+      "note": "2025년 COE 경매 로트 26 최종 낙찰가 US$16.80/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 26,
+        "lot": "26",
+        "final_bid_usd_per_lb": 16.8,
+        "weight_lb": 716.63,
+        "total_value_usd": 12039.38,
+        "buyer": "Kaffebrenneriet as",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000105"
+    },
+    {
+      "id": "lot-000126",
+      "farm_id": "farm-000113",
+      "label": "El Romerillo · Peru COE 2025 · 27",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "27",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Caturra, Bourbon",
+      "process": "Washed",
+      "representative": "Luis Darwin Abarca Monsalve",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "27",
+      "note": "2025년 COE 경매 로트 27 최종 낙찰가 US$11.50/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 27,
+        "lot": "27",
+        "final_bid_usd_per_lb": 11.5,
+        "weight_lb": 595.35,
+        "total_value_usd": 6846.53,
+        "buyer": "Wataru & Co., Ltd.",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000106"
+    },
+    {
+      "id": "lot-000127",
+      "farm_id": "farm-000114",
+      "label": "Palma Pampa · Peru COE 2025 · 28",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "28",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Alcidez Nicki Rodriguez Melgarejo",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "28",
+      "note": "2025년 COE 경매 로트 28 최종 낙찰가 US$20.20/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 28,
+        "lot": "28",
+        "final_bid_usd_per_lb": 20.2,
+        "weight_lb": 612.99,
+        "total_value_usd": 12382.4,
+        "buyer": "Loca Coffee (China) for BeamTimer治光师/少数派 and Beanlink Trading Ltd. 缤联贸易",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000107"
+    },
+    {
+      "id": "lot-000128",
+      "farm_id": "farm-000115",
+      "label": "Camino Viejo · Peru COE 2025 · 29",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "29",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha, Caturra Roja",
+      "process": "Washed",
+      "representative": "Elmer Eugenio Diaz Aguilar",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "29",
+      "note": "2025년 COE 경매 로트 29 최종 낙찰가 US$18.10/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 29,
+        "lot": "29",
+        "final_bid_usd_per_lb": 18.1,
+        "weight_lb": 542.43,
+        "total_value_usd": 9817.98,
+        "buyer": "ECOM Japan for REC COFFEE, COFFEA EXLIBRIS, TRIBE, Your Coffee, ADACHI COFFEE, Sugi Coffee Roasting, THOTH COFFEE",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000108"
+    },
+    {
+      "id": "lot-000129",
+      "farm_id": "farm-000025",
+      "label": "Uscamayta · Peru COE 2025 · 30",
+      "competition_year": 2025,
+      "crop_year": null,
+      "crop_year_status": "미확인",
+      "sale_year": 2025,
+      "arrival_date": null,
+      "original_lot_id": "30",
+      "lot_id_type": "공식 COE 경매 표기",
+      "variety": "Geisha",
+      "process": "Washed",
+      "representative": "Marcos Severo Uscamayta Malpartida",
+      "source_ids": [
+        "src-000058"
+      ],
+      "verified_at": "2026-11-24",
+      "competition_rank_display": "30",
+      "note": "2025년 COE 경매 로트 30 최종 낙찰가 US$20.20/lb.",
+      "auction": {
+        "date": "2025-12-02",
+        "rank": 30,
+        "lot": "30",
+        "final_bid_usd_per_lb": 20.2,
+        "weight_lb": 608.58,
+        "total_value_usd": 12293.32,
+        "buyer": "Hangzhou Lihuang Foreign Trade Service Ltd",
+        "source_id": "src-000058"
+      },
+      "award_id": "awd-000109"
     }
   ],
   "awards": [
@@ -6911,6 +10274,891 @@
       "score": "86.73",
       "source_ids": [
         "src-000035"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000051",
+      "lot_id": "lot-000071",
+      "farm_id": "farm-000068",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "1",
+      "score": "90.54",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000052",
+      "lot_id": "lot-000072",
+      "farm_id": "farm-000068",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "1",
+      "score": "90.54",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000053",
+      "lot_id": "lot-000073",
+      "farm_id": "farm-000015",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "2",
+      "score": "90.21",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000054",
+      "lot_id": "lot-000074",
+      "farm_id": "farm-000015",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "2",
+      "score": "90.21",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000055",
+      "lot_id": "lot-000075",
+      "farm_id": "farm-000069",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "3",
+      "score": "89.86",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000056",
+      "lot_id": "lot-000076",
+      "farm_id": "farm-000070",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "4",
+      "score": "89.64",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000057",
+      "lot_id": "lot-000077",
+      "farm_id": "farm-000071",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "5",
+      "score": "89.54",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000058",
+      "lot_id": "lot-000078",
+      "farm_id": "farm-000072",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "6",
+      "score": "89.29",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000059",
+      "lot_id": "lot-000079",
+      "farm_id": "farm-000073",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "7",
+      "score": "89.29",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000060",
+      "lot_id": "lot-000080",
+      "farm_id": "farm-000074",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "8",
+      "score": "89.21",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000061",
+      "lot_id": "lot-000081",
+      "farm_id": "farm-000075",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "9",
+      "score": "88.96",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000062",
+      "lot_id": "lot-000082",
+      "farm_id": "farm-000076",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "10",
+      "score": "88.64",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000063",
+      "lot_id": "lot-000083",
+      "farm_id": "farm-000077",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "11",
+      "score": "88.18",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000064",
+      "lot_id": "lot-000084",
+      "farm_id": "farm-000078",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "12",
+      "score": "88.14",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000065",
+      "lot_id": "lot-000085",
+      "farm_id": "farm-000079",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "13",
+      "score": "88.11",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000066",
+      "lot_id": "lot-000086",
+      "farm_id": "farm-000080",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "14",
+      "score": "88.07",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000067",
+      "lot_id": "lot-000087",
+      "farm_id": "farm-000081",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "15",
+      "score": "87.93",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000068",
+      "lot_id": "lot-000088",
+      "farm_id": "farm-000082",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "16",
+      "score": "87.89",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000069",
+      "lot_id": "lot-000089",
+      "farm_id": "farm-000083",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "17",
+      "score": "87.86",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000070",
+      "lot_id": "lot-000090",
+      "farm_id": "farm-000084",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "18",
+      "score": "87.75",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000071",
+      "lot_id": "lot-000091",
+      "farm_id": "farm-000085",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "19",
+      "score": "87.75",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000072",
+      "lot_id": "lot-000092",
+      "farm_id": "farm-000086",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "20",
+      "score": "87.64",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000073",
+      "lot_id": "lot-000093",
+      "farm_id": "farm-000087",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "21",
+      "score": "87.54",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000074",
+      "lot_id": "lot-000094",
+      "farm_id": "farm-000033",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "22",
+      "score": "87.46",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000075",
+      "lot_id": "lot-000095",
+      "farm_id": "farm-000088",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "23",
+      "score": "87.32",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000076",
+      "lot_id": "lot-000096",
+      "farm_id": "farm-000089",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "24",
+      "score": "87.25",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000077",
+      "lot_id": "lot-000097",
+      "farm_id": "farm-000090",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2024,
+      "category": "COE 수상",
+      "rank": "25",
+      "score": "87.00",
+      "source_ids": [
+        "src-000057"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000078",
+      "lot_id": "lot-000098",
+      "farm_id": "farm-000091",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "1",
+      "score": "90.64",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000079",
+      "lot_id": "lot-000099",
+      "farm_id": "farm-000091",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "1",
+      "score": "90.64",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000080",
+      "lot_id": "lot-000100",
+      "farm_id": "farm-000092",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "2",
+      "score": "90.42",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000081",
+      "lot_id": "lot-000101",
+      "farm_id": "farm-000092",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "2",
+      "score": "90.42",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000082",
+      "lot_id": "lot-000102",
+      "farm_id": "farm-000093",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "3",
+      "score": "89.97",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000083",
+      "lot_id": "lot-000103",
+      "farm_id": "farm-000086",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "4",
+      "score": "89.86",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000084",
+      "lot_id": "lot-000104",
+      "farm_id": "farm-000094",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "5",
+      "score": "89.86",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000085",
+      "lot_id": "lot-000105",
+      "farm_id": "farm-000095",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "6",
+      "score": "89.86",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000086",
+      "lot_id": "lot-000106",
+      "farm_id": "farm-000096",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "7",
+      "score": "89.69",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000087",
+      "lot_id": "lot-000107",
+      "farm_id": "farm-000097",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "8",
+      "score": "88.75",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000088",
+      "lot_id": "lot-000108",
+      "farm_id": "farm-000098",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "9",
+      "score": "88.39",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000089",
+      "lot_id": "lot-000109",
+      "farm_id": "farm-000099",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "10",
+      "score": "88.28",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000090",
+      "lot_id": "lot-000110",
+      "farm_id": "farm-000014",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "11",
+      "score": "88.25",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000091",
+      "lot_id": "lot-000111",
+      "farm_id": "farm-000100",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "12",
+      "score": "88.22",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000092",
+      "lot_id": "lot-000112",
+      "farm_id": "farm-000101",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "13",
+      "score": "88.22",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000093",
+      "lot_id": "lot-000113",
+      "farm_id": "farm-000035",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "14",
+      "score": "88.06",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000094",
+      "lot_id": "lot-000114",
+      "farm_id": "farm-000102",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "15",
+      "score": "88.00",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000095",
+      "lot_id": "lot-000115",
+      "farm_id": "farm-000103",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "16",
+      "score": "88.00",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000096",
+      "lot_id": "lot-000116",
+      "farm_id": "farm-000104",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "17",
+      "score": "87.89",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000097",
+      "lot_id": "lot-000117",
+      "farm_id": "farm-000105",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "18",
+      "score": "87.83",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000098",
+      "lot_id": "lot-000118",
+      "farm_id": "farm-000106",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "19",
+      "score": "87.78",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000099",
+      "lot_id": "lot-000119",
+      "farm_id": "farm-000107",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "20",
+      "score": "87.61",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000100",
+      "lot_id": "lot-000120",
+      "farm_id": "farm-000082",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "21",
+      "score": "87.61",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000101",
+      "lot_id": "lot-000121",
+      "farm_id": "farm-000108",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "22",
+      "score": "87.61",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000102",
+      "lot_id": "lot-000122",
+      "farm_id": "farm-000109",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "23",
+      "score": "87.44",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000103",
+      "lot_id": "lot-000123",
+      "farm_id": "farm-000110",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "24",
+      "score": "87.31",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000104",
+      "lot_id": "lot-000124",
+      "farm_id": "farm-000111",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "25",
+      "score": "87.28",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000105",
+      "lot_id": "lot-000125",
+      "farm_id": "farm-000112",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "26",
+      "score": "87.25",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000106",
+      "lot_id": "lot-000126",
+      "farm_id": "farm-000113",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "27",
+      "score": "87.22",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000107",
+      "lot_id": "lot-000127",
+      "farm_id": "farm-000114",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "28",
+      "score": "87.19",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000108",
+      "lot_id": "lot-000128",
+      "farm_id": "farm-000115",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "29",
+      "score": "87.19",
+      "source_ids": [
+        "src-000058"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "awd-000109",
+      "lot_id": "lot-000129",
+      "farm_id": "farm-000025",
+      "event": "Peru Cup of Excellence",
+      "organizer": "Alliance for Coffee Excellence / Cup of Excellence",
+      "event_year": 2025,
+      "category": "COE 수상",
+      "rank": "30",
+      "score": "87.08",
+      "source_ids": [
+        "src-000058"
       ],
       "status": "verified"
     }
@@ -8291,6 +12539,48 @@
       "hash_scope": "저장한 서지·요약 카드의 바이트. 웹 원문 해시가 아님.",
       "original_sha256": "4ad5518f35b7bc044fc63825608e1556c095fa83c3595603ecbe81b6b28d4a75",
       "record_sha256": "8b59e37d299697388d9134429e129ee8304d56be06e506757693ed3d2c53185f"
+    },
+    {
+      "id": "src-000057",
+      "title": "Perú 2024 · COE 공식 순위 및 경매 결과",
+      "publisher": "Alliance for Coffee Excellence",
+      "url": "https://allianceforcoffeeexcellence.org/peru-2024/",
+      "type": "대회·경매 공식 결과",
+      "published_at": null,
+      "accessed_at": "2026-11-24",
+      "fact_period": "2024 대회 및 경매",
+      "location": "COE Results / COE Auction Results",
+      "language": "en",
+      "read_scope": "COE 수상 및 경매 결과표 각 27개 로트",
+      "access": "public",
+      "rights": "공개 결과표의 사실값 및 출처만 기록.",
+      "summary": "순위, 점수, 생산자·농장과 최종 낙찰 단가를 경매 로트별로 대조했다.",
+      "revision": 1,
+      "supersedes": null,
+      "record_path": "data/source-records/src-000057.json",
+      "record_sha256": "21a040937e4581de8af15d769c2b5bde28eb81c4042864efcd219b8c9e050879",
+      "hash_scope": "저장한 서지·요약 카드의 바이트."
+    },
+    {
+      "id": "src-000058",
+      "title": "Perú 2025 · COE 공식 순위 및 경매 결과",
+      "publisher": "Alliance for Coffee Excellence",
+      "url": "https://allianceforcoffeeexcellence.org/peru-2025/",
+      "type": "대회·경매 공식 결과",
+      "published_at": null,
+      "accessed_at": "2026-11-24",
+      "fact_period": "2025 대회 및 경매",
+      "location": "COE Results / COE Auction Results",
+      "language": "en",
+      "read_scope": "COE 수상 및 경매 결과표 각 32개 로트",
+      "access": "public",
+      "rights": "공개 결과표의 사실값 및 출처만 기록.",
+      "summary": "순위, 점수, 생산자·농장과 최종 낙찰 단가를 경매 로트별로 대조했다.",
+      "revision": 1,
+      "supersedes": null,
+      "record_path": "data/source-records/src-000058.json",
+      "record_sha256": "699233cdbbb29067e5b6f78e3dfecb5ae44da9991bc4c306629d54e5c7b25c82",
+      "hash_scope": "저장한 서지·요약 카드의 바이트."
     }
   ],
   "changes": [
@@ -8661,6 +12951,20 @@
       ],
       "previous_revision": "2026-11-11.ethiopia-profile-review-1",
       "snapshot_path": "data/snapshots/2026-11-13.continent-honduras-review-1.json"
+    },
+    {
+      "id": "change-000010",
+      "date": "2026-11-24",
+      "revision": "2026-11-24.peru-coe-2024-2025",
+      "type": "verified_additions",
+      "title": "페루 COE 2024·2025 순위와 경매 낙찰가",
+      "summary": "2024년 27개 및 2025년 32개 경매 로트. 분할 경매 A/B와 동일 농장의 다른 순위를 별도로 보존했다.",
+      "source_ids": [
+        "src-000057",
+        "src-000058"
+      ],
+      "previous_revision": "2026-11-13.continent-honduras-review-1",
+      "snapshot_path": "data/snapshots/2026-11-24.peru-coe-2024-2025.json"
     }
   ]
 }

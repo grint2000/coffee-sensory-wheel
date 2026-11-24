@@ -1,5 +1,5 @@
-const APP_CACHE = 'noel-sca-app-v23-peru-coe';
-const RUNTIME_CACHE = 'noel-sca-runtime-v23-peru-coe';
+const APP_CACHE = 'noel-sca-app-v24-peru-auction-history';
+const RUNTIME_CACHE = 'noel-sca-runtime-v24-peru-auction-history';
 
 const APP_SHELL_FILES = [
   './',

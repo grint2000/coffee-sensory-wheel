@@ -3,8 +3,8 @@ const scope={};vm.createContext(scope);vm.runInContext(fs.readFileSync(__dirname
 const data=JSON.parse(fs.readFileSync(__dirname+'/data/knowledge.json')),src=JSON.parse(fs.readFileSync(__dirname+'/data/knowledge-sources.json')),a=JSON.parse(fs.readFileSync(__dirname+'/data/archive.json'));
 const quotes=new Map(src.sources.flatMap(s=>s.evidence_quotes.map(q=>[q.id,q])));
 function walk(v,fn){if(v&&typeof v==='object'){fn(v);for(const x of Object.values(v))walk(x,fn)}}
-test('원자료 전체 배열: 가이드5/가공10/공식품종12/원문품종13/가공8/소개명칭35/향미5 보존',()=>{
- for(const [key,count] of Object.entries({regional_guides:5,process_dictionary:10,variety_reference_profiles:12,variety_dictionary:13,process_value_links:8,claim_term_dictionary:35,flavor_examples:5}))assert.equal(data[key].length,count,key);
+test('원자료 전체 배열: 가이드5/가공10/공식품종12/원문품종27/가공8/소개명칭35/향미5 보존',()=>{
+ for(const [key,count] of Object.entries({regional_guides:5,process_dictionary:10,variety_reference_profiles:12,variety_dictionary:27,process_value_links:8,claim_term_dictionary:35,flavor_examples:5}))assert.equal(data[key].length,count,key);
  assert.equal(data.namespace,'coffee-t8cdf6031');assert.equal(src.sources.length,38);assert.equal(quotes.size,192);
 });
 test('모든 근거별 scope는 출처의 국가·대상·원문연도와 정확히 짝지음; 상위 연도 null',()=>{
@@ -35,7 +35,7 @@ test('공개 출처는 HTTPS 메타·192개 짧은 발췌만, 내부 경로/전�
 });
 test('등록자료 없는 Asia/Oceania는 가이드만, 기존 엔티티/향미 생성 없음',()=>{
  for(const key of ['asia','oceania']){const rows=M.guide(data,key);assert.equal(rows.length,1);assert.equal(rows[0].registered_summary.farm_entity_count,0);assert.equal(rows[0].no_new_archive_entities,true)}
- assert.equal(M.guide(data,'europe').length,0);assert.equal(a.farms.length,67);assert.equal(a.lots.length,70);assert.equal(a.claims.length,138);
+ assert.equal(M.guide(data,'europe').length,0);assert.equal(a.farms.length,115);assert.equal(a.lots.length,129);assert.equal(a.claims.length,138);
  for(const f of data.flavor_examples){assert.equal(f.crop_year,null);assert.equal(f.competition_year,null);assert.ok(f.type);assert.ok(Object.hasOwn(f,'method'));assert.ok(Object.hasOwn(f,'evaluation_date'))}
 });
 test('손상된 설명/출처 형식은 안전한 실패 경계로 거부, 정상 빈배열은 허용',()=>{

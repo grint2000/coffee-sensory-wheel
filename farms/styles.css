@@ -7,3 +7,10 @@
 @media(max-width:720px){.variety-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.variety-card{padding:11px}.quick-hierarchy{grid-template-columns:1fr}.region-details .hierarchy{grid-template-columns:1fr}.continent-tabs button{font-size:.8rem;padding:8px 10px}.header{flex-wrap:wrap}.access{white-space:normal}.dossier,.sidebar,.workspace{min-width:0}#resultCount{font-size:1rem}.variety-card button{width:100%}}
 @media(max-width:360px){.variety-cards{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}@media(min-width:720px){.dossier-header .summary{max-width:720px}}
+
+.peru-auctions section { margin: 2rem 0; }
+.auction-table { overflow-x: auto; }
+.auction-table table { border-collapse: collapse; width: 100%; }
+.auction-table th, .auction-table td { padding: .6rem .7rem; text-align: left; border-bottom: 1px solid #b9c1b7; }
+.auction-table thead th, .auction-table td:last-child { white-space: nowrap; }
+.auction-table td:last-child { font-variant-numeric: tabular-nums; }

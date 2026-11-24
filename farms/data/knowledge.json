@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1-proposal-review2",
   "namespace": "coffee-t8cdf6031",
-  "baseline_revision": "2026-11-13.continent-honduras-review-1",
+  "baseline_revision": "2026-11-24.peru-coe-2024-2025",
   "baseline_mutated": false,
   "boundaries_ko": [
     "이 콘텐츠는 일반 참고 설명과 등록자료를 연결하는 별도 레이어 제안이다. 기존 국가·지역·농장·사람·로트·수상·역사 출처를 수정하거나 삭제하지 않는다.",
@@ -598,12 +598,12 @@
         "country_ids": [
           "country-000004"
         ],
-        "farm_entity_count": 39,
-        "lot_count": 39,
+        "farm_entity_count": 87,
+        "lot_count": 98,
         "variety_counts": [
           {
             "raw": "Geisha",
-            "count": 25
+            "count": 62
           },
           {
             "raw": "SL-09",
@@ -616,20 +616,80 @@
           {
             "raw": "Bourbon, Geisha",
             "count": 1
+          },
+          {
+            "raw": "Caturra, Bourbon, Geisha",
+            "count": 2
+          },
+          {
+            "raw": "Geisha, Bourbon",
+            "count": 4
+          },
+          {
+            "raw": "Sl-09",
+            "count": 4
+          },
+          {
+            "raw": "Bourbon, Marcellesa",
+            "count": 1
+          },
+          {
+            "raw": "Geisha, Bourbon Hibrida",
+            "count": 1
+          },
+          {
+            "raw": "Marcellesa, Caturra",
+            "count": 1
+          },
+          {
+            "raw": "Gesisha",
+            "count": 1
+          },
+          {
+            "raw": "Villa Sarchi",
+            "count": 1
+          },
+          {
+            "raw": "Geisha Amarilla",
+            "count": 1
+          },
+          {
+            "raw": "Geisha,",
+            "count": 1
+          },
+          {
+            "raw": "Geisha, Bourbon,Tipica, Caturra",
+            "count": 1
+          },
+          {
+            "raw": "Bourbon, Tipica, Geisha",
+            "count": 1
+          },
+          {
+            "raw": "Catuai",
+            "count": 1
+          },
+          {
+            "raw": "Caturra, Bourbon",
+            "count": 1
+          },
+          {
+            "raw": "Geisha, Caturra Roja",
+            "count": 1
           }
         ],
         "process_counts": [
           {
             "raw": "Washed",
-            "count": 34
+            "count": 80
           },
           {
             "raw": "Natural",
-            "count": 4
+            "count": 16
           },
           {
             "raw": "Honey",
-            "count": 1
+            "count": 2
           }
         ]
       },
@@ -1724,10 +1784,12 @@
         "coffee-t8cdf6031-ev-fao-laos-drying-storage"
       ],
       "lot_ids": [
-        "lot-000025"
+        "lot-000025",
+        "lot-000108"
       ],
       "farm_ids": [
-        "farm-000024"
+        "farm-000024",
+        "farm-000098"
       ],
       "note": "일반 가공 정의만 확인; 각 등록 로트 SOP와 품질/향미는 별도 미확인."
     },
@@ -1780,7 +1842,19 @@
         "lot-000031",
         "lot-000036",
         "lot-000037",
-        "lot-000061"
+        "lot-000061",
+        "lot-000081",
+        "lot-000084",
+        "lot-000086",
+        "lot-000089",
+        "lot-000093",
+        "lot-000096",
+        "lot-000103",
+        "lot-000109",
+        "lot-000113",
+        "lot-000117",
+        "lot-000118",
+        "lot-000123"
       ],
       "farm_ids": [
         "farm-000001",
@@ -1789,7 +1863,18 @@
         "farm-000030",
         "farm-000035",
         "farm-000036",
-        "farm-000054"
+        "farm-000054",
+        "farm-000075",
+        "farm-000078",
+        "farm-000080",
+        "farm-000083",
+        "farm-000087",
+        "farm-000089",
+        "farm-000086",
+        "farm-000099",
+        "farm-000105",
+        "farm-000106",
+        "farm-000110"
       ],
       "note": "일반 가공 정의만 확인; 각 등록 로트 SOP와 품질/향미는 별도 미확인."
     },
@@ -1876,7 +1961,53 @@
         "lot-000067",
         "lot-000068",
         "lot-000069",
-        "lot-000070"
+        "lot-000070",
+        "lot-000071",
+        "lot-000072",
+        "lot-000073",
+        "lot-000074",
+        "lot-000075",
+        "lot-000076",
+        "lot-000077",
+        "lot-000078",
+        "lot-000079",
+        "lot-000080",
+        "lot-000082",
+        "lot-000083",
+        "lot-000085",
+        "lot-000087",
+        "lot-000088",
+        "lot-000090",
+        "lot-000091",
+        "lot-000092",
+        "lot-000094",
+        "lot-000095",
+        "lot-000097",
+        "lot-000098",
+        "lot-000099",
+        "lot-000100",
+        "lot-000101",
+        "lot-000102",
+        "lot-000104",
+        "lot-000105",
+        "lot-000106",
+        "lot-000107",
+        "lot-000110",
+        "lot-000111",
+        "lot-000112",
+        "lot-000114",
+        "lot-000115",
+        "lot-000116",
+        "lot-000119",
+        "lot-000120",
+        "lot-000121",
+        "lot-000122",
+        "lot-000124",
+        "lot-000125",
+        "lot-000126",
+        "lot-000127",
+        "lot-000128",
+        "lot-000129"
       ],
       "farm_ids": [
         "farm-000001",
@@ -1932,7 +2063,44 @@
         "farm-000064",
         "farm-000065",
         "farm-000066",
-        "farm-000067"
+        "farm-000067",
+        "farm-000068",
+        "farm-000069",
+        "farm-000070",
+        "farm-000071",
+        "farm-000072",
+        "farm-000073",
+        "farm-000074",
+        "farm-000076",
+        "farm-000077",
+        "farm-000079",
+        "farm-000081",
+        "farm-000082",
+        "farm-000084",
+        "farm-000085",
+        "farm-000086",
+        "farm-000088",
+        "farm-000090",
+        "farm-000091",
+        "farm-000092",
+        "farm-000093",
+        "farm-000094",
+        "farm-000095",
+        "farm-000096",
+        "farm-000097",
+        "farm-000100",
+        "farm-000101",
+        "farm-000102",
+        "farm-000103",
+        "farm-000104",
+        "farm-000107",
+        "farm-000108",
+        "farm-000109",
+        "farm-000111",
+        "farm-000112",
+        "farm-000113",
+        "farm-000114",
+        "farm-000115"
       ],
       "note": "일반 가공 정의만 확인; 각 등록 로트 SOP와 품질/향미는 별도 미확인."
     },
@@ -2097,10 +2265,12 @@
       ],
       "related_lot_ids": [
         "lot-000059",
-        "lot-000060"
+        "lot-000060",
+        "lot-000115"
       ],
       "related_farm_ids": [
-        "farm-000058"
+        "farm-000058",
+        "farm-000103"
       ],
       "registered_processing_examples": [
         {
@@ -2124,6 +2294,17 @@
             "src-000056"
           ],
           "note": "등록 공존 예시; 품종별 최적 가공/인과효과 아님"
+        },
+        {
+          "lot_id": "lot-000115",
+          "farm_id": "farm-000103",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
         }
       ],
       "unverified_fields": [
@@ -2196,7 +2377,44 @@
         "lot-000056",
         "lot-000061",
         "lot-000066",
-        "lot-000068"
+        "lot-000068",
+        "lot-000075",
+        "lot-000076",
+        "lot-000077",
+        "lot-000078",
+        "lot-000080",
+        "lot-000081",
+        "lot-000082",
+        "lot-000083",
+        "lot-000084",
+        "lot-000085",
+        "lot-000086",
+        "lot-000087",
+        "lot-000088",
+        "lot-000091",
+        "lot-000092",
+        "lot-000095",
+        "lot-000097",
+        "lot-000098",
+        "lot-000099",
+        "lot-000100",
+        "lot-000101",
+        "lot-000105",
+        "lot-000106",
+        "lot-000107",
+        "lot-000108",
+        "lot-000112",
+        "lot-000113",
+        "lot-000117",
+        "lot-000118",
+        "lot-000119",
+        "lot-000120",
+        "lot-000121",
+        "lot-000123",
+        "lot-000124",
+        "lot-000125",
+        "lot-000127",
+        "lot-000129"
       ],
       "related_farm_ids": [
         "farm-000001",
@@ -2233,7 +2451,40 @@
         "farm-000054",
         "farm-000055",
         "farm-000063",
-        "farm-000065"
+        "farm-000065",
+        "farm-000069",
+        "farm-000070",
+        "farm-000071",
+        "farm-000072",
+        "farm-000074",
+        "farm-000075",
+        "farm-000076",
+        "farm-000077",
+        "farm-000078",
+        "farm-000079",
+        "farm-000080",
+        "farm-000081",
+        "farm-000082",
+        "farm-000085",
+        "farm-000086",
+        "farm-000088",
+        "farm-000090",
+        "farm-000091",
+        "farm-000092",
+        "farm-000095",
+        "farm-000096",
+        "farm-000097",
+        "farm-000098",
+        "farm-000101",
+        "farm-000035",
+        "farm-000105",
+        "farm-000106",
+        "farm-000107",
+        "farm-000108",
+        "farm-000110",
+        "farm-000111",
+        "farm-000112",
+        "farm-000114"
       ],
       "registered_processing_examples": [
         {
@@ -2655,6 +2906,413 @@
             "src-000056"
           ],
           "note": "등록 공존 예시; 품종별 최적 가공/인과효과 아님"
+        },
+        {
+          "lot_id": "lot-000075",
+          "farm_id": "farm-000069",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000076",
+          "farm_id": "farm-000070",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000077",
+          "farm_id": "farm-000071",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000078",
+          "farm_id": "farm-000072",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000080",
+          "farm_id": "farm-000074",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000081",
+          "farm_id": "farm-000075",
+          "process_raw": "Natural",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000082",
+          "farm_id": "farm-000076",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000083",
+          "farm_id": "farm-000077",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000084",
+          "farm_id": "farm-000078",
+          "process_raw": "Natural",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000085",
+          "farm_id": "farm-000079",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000086",
+          "farm_id": "farm-000080",
+          "process_raw": "Natural",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000087",
+          "farm_id": "farm-000081",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000088",
+          "farm_id": "farm-000082",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000091",
+          "farm_id": "farm-000085",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000092",
+          "farm_id": "farm-000086",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000095",
+          "farm_id": "farm-000088",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000097",
+          "farm_id": "farm-000090",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000098",
+          "farm_id": "farm-000091",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000099",
+          "farm_id": "farm-000091",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000100",
+          "farm_id": "farm-000092",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000101",
+          "farm_id": "farm-000092",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000105",
+          "farm_id": "farm-000095",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000106",
+          "farm_id": "farm-000096",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000107",
+          "farm_id": "farm-000097",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000108",
+          "farm_id": "farm-000098",
+          "process_raw": "Honey",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000112",
+          "farm_id": "farm-000101",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000113",
+          "farm_id": "farm-000035",
+          "process_raw": "Natural",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000117",
+          "farm_id": "farm-000105",
+          "process_raw": "Natural",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000118",
+          "farm_id": "farm-000106",
+          "process_raw": "Natural",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000119",
+          "farm_id": "farm-000107",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000120",
+          "farm_id": "farm-000082",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000121",
+          "farm_id": "farm-000108",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000123",
+          "farm_id": "farm-000110",
+          "process_raw": "Natural",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000124",
+          "farm_id": "farm-000111",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000125",
+          "farm_id": "farm-000112",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000127",
+          "farm_id": "farm-000114",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000129",
+          "farm_id": "farm-000025",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
         }
       ],
       "unverified_fields": [
@@ -3359,6 +4017,655 @@
             "src-000004"
           ],
           "note": "등록 공존 예시; 품종별 최적 가공/인과효과 아님"
+        }
+      ],
+      "unverified_fields": [
+        "species",
+        "origin_lineage",
+        "morphology",
+        "adaptation",
+        "yield",
+        "disease_resistance",
+        "quality_potential",
+        "processing_response"
+      ]
+    },
+    {
+      "id": "coffee-t8cdf6031-raw-variety-014",
+      "raw": "Caturra, Bourbon, Geisha",
+      "classification": "as_reported",
+      "status": "source_claim",
+      "identity_note": "ACE 대회에 등록된 원문 표기. 품종 동일성 및 혼합 구성은 별도 확인 대상.",
+      "reference_profile_id": null,
+      "candidate_only": false,
+      "component_reference_ids": [],
+      "evidence_refs": [],
+      "related_lot_ids": [
+        "lot-000071",
+        "lot-000072"
+      ],
+      "related_farm_ids": [
+        "farm-000068"
+      ],
+      "registered_processing_examples": [
+        {
+          "lot_id": "lot-000071",
+          "farm_id": "farm-000068",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000072",
+          "farm_id": "farm-000068",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        }
+      ],
+      "unverified_fields": [
+        "species",
+        "origin_lineage",
+        "morphology",
+        "adaptation",
+        "yield",
+        "disease_resistance",
+        "quality_potential",
+        "processing_response"
+      ]
+    },
+    {
+      "id": "coffee-t8cdf6031-raw-variety-015",
+      "raw": "Geisha, Bourbon",
+      "classification": "as_reported",
+      "status": "source_claim",
+      "identity_note": "ACE 대회에 등록된 원문 표기. 품종 동일성 및 혼합 구성은 별도 확인 대상.",
+      "reference_profile_id": null,
+      "candidate_only": false,
+      "component_reference_ids": [],
+      "evidence_refs": [],
+      "related_lot_ids": [
+        "lot-000073",
+        "lot-000074",
+        "lot-000116",
+        "lot-000122"
+      ],
+      "related_farm_ids": [
+        "farm-000015",
+        "farm-000104",
+        "farm-000109"
+      ],
+      "registered_processing_examples": [
+        {
+          "lot_id": "lot-000073",
+          "farm_id": "farm-000015",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000074",
+          "farm_id": "farm-000015",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000116",
+          "farm_id": "farm-000104",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000122",
+          "farm_id": "farm-000109",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        }
+      ],
+      "unverified_fields": [
+        "species",
+        "origin_lineage",
+        "morphology",
+        "adaptation",
+        "yield",
+        "disease_resistance",
+        "quality_potential",
+        "processing_response"
+      ]
+    },
+    {
+      "id": "coffee-t8cdf6031-raw-variety-016",
+      "raw": "Sl-09",
+      "classification": "as_reported",
+      "status": "source_claim",
+      "identity_note": "ACE 대회에 등록된 원문 표기. 품종 동일성 및 혼합 구성은 별도 확인 대상.",
+      "reference_profile_id": null,
+      "candidate_only": false,
+      "component_reference_ids": [],
+      "evidence_refs": [],
+      "related_lot_ids": [
+        "lot-000079",
+        "lot-000102",
+        "lot-000103",
+        "lot-000111"
+      ],
+      "related_farm_ids": [
+        "farm-000073",
+        "farm-000093",
+        "farm-000086",
+        "farm-000100"
+      ],
+      "registered_processing_examples": [
+        {
+          "lot_id": "lot-000079",
+          "farm_id": "farm-000073",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000102",
+          "farm_id": "farm-000093",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000103",
+          "farm_id": "farm-000086",
+          "process_raw": "Natural",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        },
+        {
+          "lot_id": "lot-000111",
+          "farm_id": "farm-000100",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        }
+      ],
+      "unverified_fields": [
+        "species",
+        "origin_lineage",
+        "morphology",
+        "adaptation",
+        "yield",
+        "disease_resistance",
+        "quality_potential",
+        "processing_response"
+      ]
+    },
+    {
+      "id": "coffee-t8cdf6031-raw-variety-017",
+      "raw": "Bourbon, Marcellesa",
+      "classification": "as_reported",
+      "status": "source_claim",
+      "identity_note": "ACE 대회에 등록된 원문 표기. 품종 동일성 및 혼합 구성은 별도 확인 대상.",
+      "reference_profile_id": null,
+      "candidate_only": false,
+      "component_reference_ids": [],
+      "evidence_refs": [],
+      "related_lot_ids": [
+        "lot-000089"
+      ],
+      "related_farm_ids": [
+        "farm-000083"
+      ],
+      "registered_processing_examples": [
+        {
+          "lot_id": "lot-000089",
+          "farm_id": "farm-000083",
+          "process_raw": "Natural",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        }
+      ],
+      "unverified_fields": [
+        "species",
+        "origin_lineage",
+        "morphology",
+        "adaptation",
+        "yield",
+        "disease_resistance",
+        "quality_potential",
+        "processing_response"
+      ]
+    },
+    {
+      "id": "coffee-t8cdf6031-raw-variety-018",
+      "raw": "Geisha, Bourbon Hibrida",
+      "classification": "as_reported",
+      "status": "source_claim",
+      "identity_note": "ACE 대회에 등록된 원문 표기. 품종 동일성 및 혼합 구성은 별도 확인 대상.",
+      "reference_profile_id": null,
+      "candidate_only": false,
+      "component_reference_ids": [],
+      "evidence_refs": [],
+      "related_lot_ids": [
+        "lot-000090"
+      ],
+      "related_farm_ids": [
+        "farm-000084"
+      ],
+      "registered_processing_examples": [
+        {
+          "lot_id": "lot-000090",
+          "farm_id": "farm-000084",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        }
+      ],
+      "unverified_fields": [
+        "species",
+        "origin_lineage",
+        "morphology",
+        "adaptation",
+        "yield",
+        "disease_resistance",
+        "quality_potential",
+        "processing_response"
+      ]
+    },
+    {
+      "id": "coffee-t8cdf6031-raw-variety-019",
+      "raw": "Marcellesa, Caturra",
+      "classification": "as_reported",
+      "status": "source_claim",
+      "identity_note": "ACE 대회에 등록된 원문 표기. 품종 동일성 및 혼합 구성은 별도 확인 대상.",
+      "reference_profile_id": null,
+      "candidate_only": false,
+      "component_reference_ids": [],
+      "evidence_refs": [],
+      "related_lot_ids": [
+        "lot-000093"
+      ],
+      "related_farm_ids": [
+        "farm-000087"
+      ],
+      "registered_processing_examples": [
+        {
+          "lot_id": "lot-000093",
+          "farm_id": "farm-000087",
+          "process_raw": "Natural",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        }
+      ],
+      "unverified_fields": [
+        "species",
+        "origin_lineage",
+        "morphology",
+        "adaptation",
+        "yield",
+        "disease_resistance",
+        "quality_potential",
+        "processing_response"
+      ]
+    },
+    {
+      "id": "coffee-t8cdf6031-raw-variety-020",
+      "raw": "Gesisha",
+      "classification": "as_reported",
+      "status": "source_claim",
+      "identity_note": "ACE 대회에 등록된 원문 표기. 품종 동일성 및 혼합 구성은 별도 확인 대상.",
+      "reference_profile_id": null,
+      "candidate_only": false,
+      "component_reference_ids": [],
+      "evidence_refs": [],
+      "related_lot_ids": [
+        "lot-000094"
+      ],
+      "related_farm_ids": [
+        "farm-000033"
+      ],
+      "registered_processing_examples": [
+        {
+          "lot_id": "lot-000094",
+          "farm_id": "farm-000033",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        }
+      ],
+      "unverified_fields": [
+        "species",
+        "origin_lineage",
+        "morphology",
+        "adaptation",
+        "yield",
+        "disease_resistance",
+        "quality_potential",
+        "processing_response"
+      ]
+    },
+    {
+      "id": "coffee-t8cdf6031-raw-variety-021",
+      "raw": "Villa Sarchi",
+      "classification": "as_reported",
+      "status": "source_claim",
+      "identity_note": "ACE 대회에 등록된 원문 표기. 품종 동일성 및 혼합 구성은 별도 확인 대상.",
+      "reference_profile_id": null,
+      "candidate_only": false,
+      "component_reference_ids": [],
+      "evidence_refs": [],
+      "related_lot_ids": [
+        "lot-000096"
+      ],
+      "related_farm_ids": [
+        "farm-000089"
+      ],
+      "registered_processing_examples": [
+        {
+          "lot_id": "lot-000096",
+          "farm_id": "farm-000089",
+          "process_raw": "Natural",
+          "crop_year": null,
+          "competition_year": 2024,
+          "source_ids": [
+            "src-000057"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        }
+      ],
+      "unverified_fields": [
+        "species",
+        "origin_lineage",
+        "morphology",
+        "adaptation",
+        "yield",
+        "disease_resistance",
+        "quality_potential",
+        "processing_response"
+      ]
+    },
+    {
+      "id": "coffee-t8cdf6031-raw-variety-022",
+      "raw": "Geisha Amarilla",
+      "classification": "as_reported",
+      "status": "source_claim",
+      "identity_note": "ACE 대회에 등록된 원문 표기. 품종 동일성 및 혼합 구성은 별도 확인 대상.",
+      "reference_profile_id": null,
+      "candidate_only": false,
+      "component_reference_ids": [],
+      "evidence_refs": [],
+      "related_lot_ids": [
+        "lot-000104"
+      ],
+      "related_farm_ids": [
+        "farm-000094"
+      ],
+      "registered_processing_examples": [
+        {
+          "lot_id": "lot-000104",
+          "farm_id": "farm-000094",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        }
+      ],
+      "unverified_fields": [
+        "species",
+        "origin_lineage",
+        "morphology",
+        "adaptation",
+        "yield",
+        "disease_resistance",
+        "quality_potential",
+        "processing_response"
+      ]
+    },
+    {
+      "id": "coffee-t8cdf6031-raw-variety-023",
+      "raw": "Geisha,",
+      "classification": "as_reported",
+      "status": "source_claim",
+      "identity_note": "ACE 대회에 등록된 원문 표기. 품종 동일성 및 혼합 구성은 별도 확인 대상.",
+      "reference_profile_id": null,
+      "candidate_only": false,
+      "component_reference_ids": [],
+      "evidence_refs": [],
+      "related_lot_ids": [
+        "lot-000109"
+      ],
+      "related_farm_ids": [
+        "farm-000099"
+      ],
+      "registered_processing_examples": [
+        {
+          "lot_id": "lot-000109",
+          "farm_id": "farm-000099",
+          "process_raw": "Natural",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        }
+      ],
+      "unverified_fields": [
+        "species",
+        "origin_lineage",
+        "morphology",
+        "adaptation",
+        "yield",
+        "disease_resistance",
+        "quality_potential",
+        "processing_response"
+      ]
+    },
+    {
+      "id": "coffee-t8cdf6031-raw-variety-024",
+      "raw": "Geisha, Bourbon,Tipica, Caturra",
+      "classification": "as_reported",
+      "status": "source_claim",
+      "identity_note": "ACE 대회에 등록된 원문 표기. 품종 동일성 및 혼합 구성은 별도 확인 대상.",
+      "reference_profile_id": null,
+      "candidate_only": false,
+      "component_reference_ids": [],
+      "evidence_refs": [],
+      "related_lot_ids": [
+        "lot-000110"
+      ],
+      "related_farm_ids": [
+        "farm-000014"
+      ],
+      "registered_processing_examples": [
+        {
+          "lot_id": "lot-000110",
+          "farm_id": "farm-000014",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        }
+      ],
+      "unverified_fields": [
+        "species",
+        "origin_lineage",
+        "morphology",
+        "adaptation",
+        "yield",
+        "disease_resistance",
+        "quality_potential",
+        "processing_response"
+      ]
+    },
+    {
+      "id": "coffee-t8cdf6031-raw-variety-025",
+      "raw": "Bourbon, Tipica, Geisha",
+      "classification": "as_reported",
+      "status": "source_claim",
+      "identity_note": "ACE 대회에 등록된 원문 표기. 품종 동일성 및 혼합 구성은 별도 확인 대상.",
+      "reference_profile_id": null,
+      "candidate_only": false,
+      "component_reference_ids": [],
+      "evidence_refs": [],
+      "related_lot_ids": [
+        "lot-000114"
+      ],
+      "related_farm_ids": [
+        "farm-000102"
+      ],
+      "registered_processing_examples": [
+        {
+          "lot_id": "lot-000114",
+          "farm_id": "farm-000102",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        }
+      ],
+      "unverified_fields": [
+        "species",
+        "origin_lineage",
+        "morphology",
+        "adaptation",
+        "yield",
+        "disease_resistance",
+        "quality_potential",
+        "processing_response"
+      ]
+    },
+    {
+      "id": "coffee-t8cdf6031-raw-variety-026",
+      "raw": "Caturra, Bourbon",
+      "classification": "as_reported",
+      "status": "source_claim",
+      "identity_note": "ACE 대회에 등록된 원문 표기. 품종 동일성 및 혼합 구성은 별도 확인 대상.",
+      "reference_profile_id": null,
+      "candidate_only": false,
+      "component_reference_ids": [],
+      "evidence_refs": [],
+      "related_lot_ids": [
+        "lot-000126"
+      ],
+      "related_farm_ids": [
+        "farm-000113"
+      ],
+      "registered_processing_examples": [
+        {
+          "lot_id": "lot-000126",
+          "farm_id": "farm-000113",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
+        }
+      ],
+      "unverified_fields": [
+        "species",
+        "origin_lineage",
+        "morphology",
+        "adaptation",
+        "yield",
+        "disease_resistance",
+        "quality_potential",
+        "processing_response"
+      ]
+    },
+    {
+      "id": "coffee-t8cdf6031-raw-variety-027",
+      "raw": "Geisha, Caturra Roja",
+      "classification": "as_reported",
+      "status": "source_claim",
+      "identity_note": "ACE 대회에 등록된 원문 표기. 품종 동일성 및 혼합 구성은 별도 확인 대상.",
+      "reference_profile_id": null,
+      "candidate_only": false,
+      "component_reference_ids": [],
+      "evidence_refs": [],
+      "related_lot_ids": [
+        "lot-000128"
+      ],
+      "related_farm_ids": [
+        "farm-000115"
+      ],
+      "registered_processing_examples": [
+        {
+          "lot_id": "lot-000128",
+          "farm_id": "farm-000115",
+          "process_raw": "Washed",
+          "crop_year": null,
+          "competition_year": 2025,
+          "source_ids": [
+            "src-000058"
+          ],
+          "note": "해당 경매 로트에 등록된 가공 표기."
         }
       ],
       "unverified_fields": [
