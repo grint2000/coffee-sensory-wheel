@@ -8,7 +8,22 @@
 @media(max-width:360px){.variety-cards{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}@media(min-width:720px){.dossier-header .summary{max-width:720px}}
 
-.peru-auctions section { margin: 2rem 0; }
+.coe-catalog[hidden], .workspace[hidden] { display: none; }
+.coe-catalog { margin: 1.4rem 0; min-width: 0; }
+.coe-header h1, .coe-header h2 { margin-bottom: .35rem; }
+.coe-filters { display: flex; flex-wrap: wrap; gap: .8rem; align-items: end; margin: 1rem 0; }
+.coe-filters label { display: grid; gap: .3rem; font-weight: 650; }
+.coe-filters input, .coe-filters select { padding: .55rem; max-width: 100%; }
+.coe-event { border-top: 1px solid #bac7bf; padding: .65rem 0; }
+.coe-event > summary { font-weight: 700; cursor: pointer; padding: .45rem 0; }
+.coe-event > summary span { margin-left: .5rem; font-weight: 400; }
+.coe-event small { display: block; margin-top: .25rem; font-weight: 400; }
+.coe-profile summary { cursor: pointer; color: #245745; text-decoration: underline; }
+.coe-profile[open] { min-width: min(18rem, 70vw); }
+.coe-profile dl { display: grid; grid-template-columns: max-content 1fr; gap: .3rem .6rem; white-space: normal; }
+.coe-profile dd { margin: 0; }
+.coe-event .auction-table td:last-child { white-space: normal; min-width: 9rem; }
+.coe-event td, .coe-event th { vertical-align: top; }
 .auction-table { overflow-x: auto; }
 .auction-table table { border-collapse: collapse; width: 100%; }
 .auction-table th, .auction-table td { padding: .6rem .7rem; text-align: left; border-bottom: 1px solid #b9c1b7; }
