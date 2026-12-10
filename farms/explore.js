@@ -1,7 +1,7 @@
 'use strict';
 // UI geography only: no change to archival country IDs or source records.
 globalThis.ArchiveExplore=Object.freeze({
-  mapping:Object.freeze({GT:'north',HN:'north',PE:'south',ET:'africa'}),
+  mapping:Object.freeze({GT:'north',HN:'north',PE:'south',ET:'africa',KE:'africa'}),
   continents:Object.freeze([['north','북아메리카 · 중앙아메리카 포함'],['south','남아메리카'],['africa','아프리카'],['asia','아시아'],['europe','유럽'],['oceania','오세아니아'],['antarctica','남극'],['unclassified','미분류']]),
   continent(country){return this.mapping[country?.iso2]||'unclassified'},
   farms(data,continent='',country=''){

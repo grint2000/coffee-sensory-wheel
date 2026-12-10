@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "archive_id": "noel-farm-knowledge",
-  "revision": "2026-11-24.peru-coe-2024-2025",
-  "updated_at": "2026-11-24",
+  "revision": "2026-12-10.kenya-profiles-1",
+  "updated_at": "2026-12-10",
   "fictional": false,
   "owner_label": "Noel",
   "scope": "질문·관심 농장부터 확인된 자료를 누적",
@@ -55,6 +55,17 @@
         "src-000035"
       ],
       "hierarchy_note": "공식 대회 결과표의 지역 표기를 사용한다."
+    },
+    {
+      "id": "country-000005",
+      "name": "Kenya",
+      "name_ko": "케냐",
+      "iso2": "KE",
+      "source_ids": [
+        "src-000062",
+        "src-000066"
+      ],
+      "hierarchy_note": "공개 자료의 카운티·마을/현지 지역 표기를 사용한다."
     }
   ],
   "regions": [
@@ -318,6 +329,33 @@
       "region_type": "competition_reported",
       "source_ids": [
         "src-000057"
+      ]
+    },
+    {
+      "id": "region-000021",
+      "name": "Embu",
+      "name_ko": "엠부",
+      "parent_id": "country-000005",
+      "country_id": "country-000005",
+      "browse_level": "large",
+      "native_level": "County",
+      "region_type": "source_reported",
+      "source_ids": [
+        "src-000059",
+        "src-000062"
+      ]
+    },
+    {
+      "id": "region-000022",
+      "name": "Kirinyaga",
+      "name_ko": "키린야가",
+      "parent_id": "country-000005",
+      "country_id": "country-000005",
+      "browse_level": "large",
+      "native_level": "County",
+      "region_type": "source_reported",
+      "source_ids": [
+        "src-000066"
       ]
     }
   ],
@@ -2644,6 +2682,59 @@
       "entity_type": "farm",
       "notes_status": "공식 대회 결과표 기준",
       "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000116",
+      "name": "Kamavindi Coffee Lab",
+      "name_ko": "카마빈디 커피 랩",
+      "aliases": [
+        "Kamavindi Coffee Lab Ltd",
+        "카마빈디",
+        "Peter Mbature"
+      ],
+      "country_id": "country-000005",
+      "region_ids": [
+        "region-000021"
+      ],
+      "related_region_ids": [],
+      "summary": "케냐 엠부에서 음바투레 가족이 운영하는 교육·커핑 및 품질관리·소싱·수출 조직이다. 가족이 3대째 운영하는 자가 농장 Kamavindi Coffee Estate와 연결되어 있지만, 다른 민간 농장과 협동조합의 커피도 취급한다. 수출자 이름만으로 자가 농장산이라고 판단할 수 없다.",
+      "source_ids": [
+        "src-000060",
+        "src-000061",
+        "src-000059",
+        "src-000064"
+      ],
+      "updated_at": "2026-12-10",
+      "entity_type": "producer_exporter_company",
+      "notes_status": "조직 프로필 · 자가 농장과 타 생산자 소싱 구분",
+      "evaluation_status": "deferred"
+    },
+    {
+      "id": "farm-000117",
+      "name": "Ngacha Coffee Estate",
+      "name_ko": "은가차 커피 에스테이트",
+      "aliases": [
+        "Ngacha Estate",
+        "은가차",
+        "은가챠",
+        "응가차",
+        "Martin Muriuki"
+      ],
+      "country_id": "country-000005",
+      "region_ids": [
+        "region-000022"
+      ],
+      "related_region_ids": [],
+      "summary": "케냐 키린야가 카운티 기추구(Gichugu)의 가족 농장이다. Martin Muriuki는 아버지가 1958년 처음 커피를 심었고 자신이 2019년에 농장을 물려받았다고 전한다. SL28·SL34가 주 품종이다. 인근 소농이 참여하는 Ngacha Collective의 커피는 이 가족 농장 단독 재배분과 구분한다.",
+      "source_ids": [
+        "src-000066",
+        "src-000067",
+        "src-000069"
+      ],
+      "updated_at": "2026-12-10",
+      "entity_type": "farm",
+      "notes_status": "가족 농장 프로필 · Collective와 구분",
+      "evaluation_status": "deferred"
     }
   ],
   "people": [
@@ -3712,6 +3803,28 @@
         "src-000058"
       ],
       "period": "2025 대회"
+    },
+    {
+      "id": "person-000107",
+      "name": "Peter Mbature",
+      "role": "가족 농장 공동 운영 · Lab 관계자",
+      "farm_id": "farm-000116",
+      "source_ids": [
+        "src-000061",
+        "src-000063"
+      ],
+      "period": "2025~2026년 공개 인터뷰"
+    },
+    {
+      "id": "person-000108",
+      "name": "Martin Muriuki",
+      "role": "은가차 가족 농장 운영자",
+      "farm_id": "farm-000117",
+      "source_ids": [
+        "src-000066",
+        "src-000067"
+      ],
+      "period": "2019년 승계(생산자 진술)"
     }
   ],
   "organizations": [
@@ -5986,6 +6099,178 @@
       "status": "source_claim",
       "evidence_level": "사용자 제공 · 미검증",
       "verified_at": null,
+      "fictional": false,
+      "supersedes": null
+    },
+    {
+      "id": "clm-000139",
+      "entity_id": "farm-000116",
+      "section": "geography",
+      "title": "자가 농장의 위치와 고도",
+      "text": "Lab과 연결된 Kamavindi Coffee Estate는 엠부 카운티 키부구(Kibugu) 마을의 가족 농장이다. Peter Mbature는 농장 고도를 약 1,650m로 설명한다. 이 수치는 Lab이 취급하는 모든 커피에 적용되지 않는다.",
+      "source_ids": [
+        "src-000062",
+        "src-000061"
+      ],
+      "applicable_period": "2026년 인터뷰 및 농장 FAQ",
+      "status": "source_claim",
+      "evidence_level": "생산자 설명",
+      "verified_at": "2026-12-10",
+      "fictional": false,
+      "supersedes": null
+    },
+    {
+      "id": "clm-000140",
+      "entity_id": "farm-000116",
+      "section": "history",
+      "title": "가족 농장 연혁",
+      "text": "농장 공식 소개는 John Njiru Mbature와 Anna Rwamba를 창립자로 소개하고, 1958년 커피 재배를 시작했다고 밝힌다. 가족의 자체 워싱스테이션은 당사자 인터뷰에서 1994년 건설로 기록됐다.",
+      "source_ids": [
+        "src-000059",
+        "src-000063"
+      ],
+      "applicable_period": "1958년 첫 재배 · 1994년 워싱스테이션",
+      "status": "verified",
+      "evidence_level": "농장 소개·당사자 인터뷰",
+      "verified_at": "2026-12-10",
+      "fictional": false,
+      "supersedes": null
+    },
+    {
+      "id": "clm-000141",
+      "entity_id": "farm-000116",
+      "section": "people",
+      "title": "자가 농장과 별도 소싱",
+      "text": "Lab은 교육·품질관리·소싱·수출 조직이다. 2022년 Counter Culture의 Seeds 지원은 교육용 장비 구입에 쓰였다. 자가 농장과 제3자 공급분을 구분하며, 공개 출처에서 Ngacha Coffee Estate와의 계열·위탁 수출 관계는 확인되지 않았다.",
+      "source_ids": [
+        "src-000060",
+        "src-000061",
+        "src-000064"
+      ],
+      "applicable_period": "2022년 지원 · 2026년 공개 인터뷰",
+      "status": "verified",
+      "evidence_level": "수출자·거래 및 지원 파트너",
+      "verified_at": "2026-12-10",
+      "fictional": false,
+      "supersedes": null
+    },
+    {
+      "id": "clm-000142",
+      "entity_id": "farm-000116",
+      "section": "varieties",
+      "title": "자가 농장의 품종과 수확기",
+      "text": "농장 공식 소개에는 아라비카 SL28·SL34·Ruiru 11이 기록돼 있다. Passenger 인터뷰의 SL43 표기는 공식 소개의 SL34와 다르므로 동일 품종으로 정정하거나 정확한 식재 비율로 확정하지 않았다. 농장 FAQ상 주 수확은 10~12월, 작은 수확은 강우에 따라 5~7월이다.",
+      "source_ids": [
+        "src-000059",
+        "src-000062",
+        "src-000061"
+      ],
+      "applicable_period": "농장 공식 소개·FAQ 및 2026년 인터뷰",
+      "status": "source_claim",
+      "evidence_level": "농장 자료·당사자 인터뷰",
+      "verified_at": "2026-12-10",
+      "fictional": false,
+      "supersedes": null
+    },
+    {
+      "id": "clm-000143",
+      "entity_id": "farm-000116",
+      "section": "processing",
+      "title": "일반 워시드 처리와 과거 로트 예시",
+      "text": "농장 FAQ의 일반 워시드는 손수확·펄핑·발효·세척·높인 건조대 건조를 설명한다. SEY는 2024년 9월 수확한 Kamavindi Estate의 SL34 워시드 한 로트를 소개한다. 이 과거 사례의 품종이나 공정을 현재 또는 예정 로트의 사양으로 해석하지 않는다.",
+      "source_ids": [
+        "src-000062",
+        "src-000065"
+      ],
+      "applicable_period": "농장 FAQ · 2024년 9월 수확 로트",
+      "status": "verified",
+      "evidence_level": "생산자 및 로스터 공개 기록",
+      "verified_at": "2026-12-10",
+      "fictional": false,
+      "supersedes": null
+    },
+    {
+      "id": "clm-000144",
+      "entity_id": "farm-000117",
+      "section": "geography",
+      "title": "농장 고도와 재배 환경",
+      "text": "기추구(Gichugu), 키린야가 카운티에 있다. 생산자가 밝힌 농장 범위는 해발 1,626~1,678m이며, 경사진 붉은 화산토를 설명한다. 경매 표의 1,680m는 개별 로트 표기로 구분한다.",
+      "source_ids": [
+        "src-000066",
+        "src-000067"
+      ],
+      "applicable_period": "2026년 ACT 공개 자료",
+      "status": "source_claim",
+      "evidence_level": "경매 페이지에 실린 생산자 설명",
+      "verified_at": "2026-12-10",
+      "fictional": false,
+      "supersedes": null
+    },
+    {
+      "id": "clm-000145",
+      "entity_id": "farm-000117",
+      "section": "history",
+      "title": "가족 농장의 시작과 승계",
+      "text": "Martin Muriuki는 아버지가 1954년 땅을 사고 1958년 처음 커피나무 아홉 그루를 심었다고 전한다. Martin은 2019년에 농장을 물려받았다.",
+      "source_ids": [
+        "src-000066"
+      ],
+      "applicable_period": "1954년 · 1958년 · 2019년",
+      "status": "source_claim",
+      "evidence_level": "생산자 구술",
+      "verified_at": "2026-12-10",
+      "fictional": false,
+      "supersedes": null
+    },
+    {
+      "id": "clm-000146",
+      "entity_id": "farm-000117",
+      "section": "people",
+      "title": "가족 농장과 Ngacha Collective",
+      "text": "Ngacha Coffee Estate는 Martin Muriuki의 가족 농장이다. Sucafina는 Ngacha Collective를 인근 소농 8곳이 참여하는 협업으로 소개한다. Collective 명칭은 가족 농장 단독 재배를 보장하지 않는다.",
+      "source_ids": [
+        "src-000066",
+        "src-000069"
+      ],
+      "applicable_period": "공개 생산자 및 공급사 자료",
+      "status": "source_claim",
+      "evidence_level": "경매 주최자 및 공급사 자료",
+      "verified_at": "2026-12-10",
+      "fictional": false,
+      "supersedes": null
+    },
+    {
+      "id": "clm-000147",
+      "entity_id": "farm-000117",
+      "section": "varieties",
+      "title": "재배 품종과 수확기",
+      "text": "생산자 자료상 SL28·SL34가 주 품종이며 Ruiru 11도 일부 재배한다. 주 수확은 11~12월, 작은 수확은 5~6월이다. 농장 수확기는 개별 로트의 수확 월·연도와 구분한다.",
+      "source_ids": [
+        "src-000066",
+        "src-000067"
+      ],
+      "applicable_period": "2026년 ACT 농장 소개",
+      "status": "source_claim",
+      "evidence_level": "경매 페이지에 실린 생산자 설명",
+      "verified_at": "2026-12-10",
+      "fictional": false,
+      "supersedes": null
+    },
+    {
+      "id": "clm-000148",
+      "entity_id": "farm-000117",
+      "section": "processing",
+      "title": "과거 ACT 공개 로트 예시 · 농장 전체와 구분",
+      "text": "2026년 ACT Kenya의 별도 공개 로트: #275 옐로우 허니, #230 Eclipse 무산소 내추럴, #227 Paragon 무산소 워시드. ACT 상세는 각각 SL28·SL34 및 2025년 12월 수확으로 표시한다. 이 사례는 별도 대회의 수상이나 예정 로트의 동일성을 나타내지 않는다.",
+      "source_ids": [
+        "src-000066",
+        "src-000067",
+        "src-000068"
+      ],
+      "applicable_period": "2025년 12월 수확(ACT 표기) · 2026년 ACT 경매",
+      "status": "verified",
+      "evidence_level": "경매 주최자 로트 상세",
+      "verified_at": "2026-12-10",
       "fictional": false,
       "supersedes": null
     }
@@ -11360,6 +11645,32 @@
       ],
       "question": "주최기관의 확정 점수 확인",
       "status": "open"
+    },
+    {
+      "id": "issue-000016",
+      "farm_id": "farm-000116",
+      "title": "개별 로트 연결 미확인",
+      "severity": "확정 보류",
+      "text": "프로필과 과거 공개 로트는 현재 또는 예정 로트의 동일성을 확인해 주지 않는다.",
+      "source_ids": [
+        "src-000060",
+        "src-000061"
+      ],
+      "question": "생산자·수확·가공과 연결되는 원문 로트 식별자 확인",
+      "status": "open"
+    },
+    {
+      "id": "issue-000017",
+      "farm_id": "farm-000117",
+      "title": "개별 로트 연결 미확인",
+      "severity": "확정 보류",
+      "text": "프로필과 과거 공개 로트는 현재 또는 예정 로트의 동일성을 확인해 주지 않는다.",
+      "source_ids": [
+        "src-000066",
+        "src-000067"
+      ],
+      "question": "생산자·수확·가공과 연결되는 원문 로트 식별자 확인",
+      "status": "open"
     }
   ],
   "sources": [
@@ -12581,6 +12892,237 @@
       "record_path": "data/source-records/src-000058.json",
       "record_sha256": "699233cdbbb29067e5b6f78e3dfecb5ae44da9991bc4c306629d54e5c7b25c82",
       "hash_scope": "저장한 서지·요약 카드의 바이트."
+    },
+    {
+      "id": "src-000059",
+      "title": "Kamavindi Coffee Estate 공식 소개",
+      "publisher": "Kamavindi Coffee",
+      "url": "https://kamavindicoffee.com/about/",
+      "type": "생산자 공개 설명",
+      "published_at": null,
+      "accessed_at": "2026-12-10",
+      "fact_period": "1958년 이후",
+      "location": "who we are",
+      "language": "en",
+      "read_scope": "농장 연혁·재배 품종",
+      "access": "public",
+      "rights": "공개 원문의 사실 요약과 링크만 보존.",
+      "summary": "엠부의 음바투레 가족 3대 농장. 1958년 재배 시작; SL28·SL34·Ruiru 11 표기.",
+      "revision": 1,
+      "supersedes": null,
+      "record_path": "data/source-records/src-000059.json",
+      "record_sha256": "693e6ac71350a0361fd88bd3be8d0158a36cd7116668627db460a77fe65aedb0",
+      "hash_scope": "저장한 서지·요약 카드의 바이트."
+    },
+    {
+      "id": "src-000060",
+      "title": "Kamavindi Coffee Lab Ltd 수출 안내",
+      "publisher": "Kamavindi Coffee",
+      "url": "https://kamavindicoffee.com/exporting-kenyan-coffee-to-the-world/",
+      "type": "수출자 공개 설명",
+      "published_at": null,
+      "accessed_at": "2026-12-10",
+      "fact_period": null,
+      "location": "서두 및 Green Coffee Supply",
+      "language": "en",
+      "read_scope": "공식 영문 조직명·수출 역할",
+      "access": "public",
+      "rights": "공개 원문의 사실 요약과 링크만 보존.",
+      "summary": "Kamavindi Coffee Lab Ltd를 수출 조직으로 소개한다.",
+      "revision": 1,
+      "supersedes": null,
+      "record_path": "data/source-records/src-000060.json",
+      "record_sha256": "dd633c54f7bab694122642f75b2db993c8e3177e87943f49459f4a7f806090e4",
+      "hash_scope": "저장한 서지·요약 카드의 바이트."
+    },
+    {
+      "id": "src-000061",
+      "title": "Kamavindi Coffee Lab · Peter Mbature 인터뷰",
+      "publisher": "Passenger Coffee",
+      "url": "https://drinkpassenger.com/journal/interview-with-peter-mbature-of-kamavindi-coffee-lab",
+      "type": "거래 파트너의 생산자 인터뷰",
+      "published_at": "2026-09-15",
+      "accessed_at": "2026-12-10",
+      "fact_period": "2026년 2월 인터뷰 및 회고",
+      "location": "서두 및 history / regulatory changes 문답",
+      "language": "en",
+      "read_scope": "가족 농장·고도·랩의 역할·다른 농가 소싱",
+      "access": "public",
+      "rights": "공개 원문의 사실 요약과 링크만 보존.",
+      "summary": "가족 농장의 약 1,650m와 자가산 이외의 민간 농장·협동조합 커피 소싱을 당사자가 설명한다.",
+      "revision": 1,
+      "supersedes": null,
+      "record_path": "data/source-records/src-000061.json",
+      "record_sha256": "b74d395ed71a0bff810b2d2a50060b68468e9267b1ec2dc5de286618d66f6e7d",
+      "hash_scope": "저장한 서지·요약 카드의 바이트."
+    },
+    {
+      "id": "src-000062",
+      "title": "Kamavindi Coffee Estate FAQ",
+      "publisher": "Kamavindi Coffee",
+      "url": "https://kamavindicoffee.com/frequently-asked-questions/",
+      "type": "생산자 공개 설명",
+      "published_at": null,
+      "accessed_at": "2026-12-10",
+      "fact_period": null,
+      "location": "Where / Harvest / Process",
+      "language": "en",
+      "read_scope": "농장 소재지·수확기·일반 처리 과정",
+      "access": "public",
+      "rights": "공개 원문의 사실 요약과 링크만 보존.",
+      "summary": "엠부 키부구 마을, 주 수확 10~12월과 작은 수확 5~7월, 워시드 처리의 일반 과정을 설명한다.",
+      "revision": 1,
+      "supersedes": null,
+      "record_path": "data/source-records/src-000062.json",
+      "record_sha256": "0b05c8e33077ccd1809ad6d10c9ba1b5478615bb2c373320363d0bdda6c142d1",
+      "hash_scope": "저장한 서지·요약 카드의 바이트."
+    },
+    {
+      "id": "src-000063",
+      "title": "Kamavindi Estate · Peter Mbature 인터뷰",
+      "publisher": "Wonderstate Coffee",
+      "url": "https://wonderstate.com/blogs/wonderstate/interview-with-peter-mbature-of-kamavindi-estate",
+      "type": "로스터의 생산자 인터뷰",
+      "published_at": "2025-06-26",
+      "accessed_at": "2026-12-10",
+      "fact_period": "1958년·1994년 회고",
+      "location": "background 문답",
+      "language": "en",
+      "read_scope": "성명·워싱스테이션 연혁",
+      "access": "public",
+      "rights": "공개 원문의 사실 요약과 링크만 보존.",
+      "summary": "가족 농장 1958년 재배 및 1994년 워싱스테이션 건설을 설명한다.",
+      "revision": 1,
+      "supersedes": null,
+      "record_path": "data/source-records/src-000063.json",
+      "record_sha256": "7c403186530669ed551eb1877e5caeecb7c88cbb0bc172d4f8fca8dded7bcfed",
+      "hash_scope": "저장한 서지·요약 카드의 바이트."
+    },
+    {
+      "id": "src-000064",
+      "title": "Kamavindi Coffee Lab · 2022 Seeds",
+      "publisher": "Counter Culture Coffee",
+      "url": "https://counterculturecoffee.com/blogs/seeds-program/coffee-lab-kamavindi-2022",
+      "type": "지원 사업자의 공개 기록",
+      "published_at": null,
+      "accessed_at": "2026-12-10",
+      "fact_period": "2022년 지원",
+      "location": "2022 Seeds Fund Recipient",
+      "language": "en",
+      "read_scope": "랩의 교육 장비 지원",
+      "access": "public",
+      "rights": "공개 원문의 사실 요약과 링크만 보존.",
+      "summary": "2022년 교육용 랩 장비 구입 지원을 설명한다.",
+      "revision": 1,
+      "supersedes": null,
+      "record_path": "data/source-records/src-000064.json",
+      "record_sha256": "c3adb4f7cd44ac34548232b1ab6fd90d8d6209e3b4950f34333830e70b4adc33",
+      "hash_scope": "저장한 서지·요약 카드의 바이트."
+    },
+    {
+      "id": "src-000065",
+      "title": "SEY · Mbature Family Kamavindi Estate SL34",
+      "publisher": "SEY Coffee",
+      "url": "https://www.seycoffee.com/products/2025-mbature-family-kamavindi-estate-sl34-kenya",
+      "type": "과거 원두 로트 사례",
+      "published_at": null,
+      "accessed_at": "2026-12-10",
+      "fact_period": "2024년 9월 수확",
+      "location": "VARIETAL / HARVEST / PROCESSING",
+      "language": "en",
+      "read_scope": "과거 SL34 워시드 한 로트",
+      "access": "public",
+      "rights": "공개 원문의 사실 요약과 링크만 보존.",
+      "summary": "2024년 9월 수확한 Kamavindi Estate SL34 워시드의 과거 사례.",
+      "revision": 1,
+      "supersedes": null,
+      "record_path": "data/source-records/src-000065.json",
+      "record_sha256": "714d2fc85cec9ee68529fb8b27df7e5979c7e4da528dbcf2134f94ce848ef463",
+      "hash_scope": "저장한 서지·요약 카드의 바이트."
+    },
+    {
+      "id": "src-000066",
+      "title": "ACT Kenya · Ngacha Estate #275",
+      "publisher": "ACT Kenya / Martin Muriuki",
+      "url": "https://actafricafair.v-auction.com/en/lots/101125yh-",
+      "type": "경매 주최자 자료 및 생산자 구술",
+      "published_at": null,
+      "accessed_at": "2026-12-10",
+      "fact_period": "농장 연혁 및 2026년 ACT 경매",
+      "location": "General Information / About the Farm / Farm Information",
+      "language": "en",
+      "read_scope": "생산자·산지·연혁·수확기 및 #275 로트 사양",
+      "access": "public",
+      "rights": "공개 원문의 사실 요약과 링크만 보존.",
+      "summary": "기추구의 가족 농장과 운영자 Martin Muriuki. #275는 SL28·SL34 옐로우 허니.",
+      "revision": 1,
+      "supersedes": null,
+      "record_path": "data/source-records/src-000066.json",
+      "record_sha256": "9150d4b87708c684edb68bc4eeb0efab6a05408701e24797b9a502a925da2a41",
+      "hash_scope": "저장한 서지·요약 카드의 바이트."
+    },
+    {
+      "id": "src-000067",
+      "title": "ACT Kenya · Ngacha Eclipse #230",
+      "publisher": "ACT Kenya / Martin Muriuki",
+      "url": "https://actafricafair.v-auction.com/en/lots/ngacha-estate-16up--ngacha-eclipse",
+      "type": "경매 주최자 자료 및 생산자 구술",
+      "published_at": null,
+      "accessed_at": "2026-12-10",
+      "fact_period": "농장 소개 및 2026년 ACT 경매",
+      "location": "General Information / The Ngacha Ecosystem / Farm Information",
+      "language": "en",
+      "read_scope": "농장 고도·품종과 #230 로트 사양",
+      "access": "public",
+      "rights": "공개 원문의 사실 요약과 링크만 보존.",
+      "summary": "농장 고도 1,626~1,678m는 생산자 설명. #230은 SL28·SL34 무산소 내추럴.",
+      "revision": 1,
+      "supersedes": null,
+      "record_path": "data/source-records/src-000067.json",
+      "record_sha256": "631d8f7b469e2b0a945903c3f9456da4902515012b4cfc247a8342f99171b6b7",
+      "hash_scope": "저장한 서지·요약 카드의 바이트."
+    },
+    {
+      "id": "src-000068",
+      "title": "ACT Kenya · Ngacha Paragon #227",
+      "publisher": "ACT Kenya",
+      "url": "https://actafricafair.v-auction.com/en/lots/ngacha-estate-paragon-",
+      "type": "경매 주최자 자료",
+      "published_at": null,
+      "accessed_at": "2026-12-10",
+      "fact_period": "2026년 ACT 경매",
+      "location": "General Information",
+      "language": "en",
+      "read_scope": "과거 #227 로트 사양",
+      "access": "public",
+      "rights": "공개 원문의 사실 요약과 링크만 보존.",
+      "summary": "SL28·SL34 무산소 워시드로 표시된 과거 별도 로트.",
+      "revision": 1,
+      "supersedes": null,
+      "record_path": "data/source-records/src-000068.json",
+      "record_sha256": "d0b307e324380990821e3913fc120c76afc6398b16e53fb50bc0e58e5a6907aa",
+      "hash_scope": "저장한 서지·요약 카드의 바이트."
+    },
+    {
+      "id": "src-000069",
+      "title": "Sucafina · Ngacha Collective Natural ABC",
+      "publisher": "Sucafina",
+      "url": "https://sucafina.com/na/offerings/ngacha-collective-natural-abc",
+      "type": "공개 공급사 설명",
+      "published_at": null,
+      "accessed_at": "2026-12-10",
+      "fact_period": null,
+      "location": "Details / About This Coffee",
+      "language": "en",
+      "read_scope": "Collective 재배 주체와 협업 범위",
+      "access": "public",
+      "rights": "공개 원문의 사실 요약과 링크만 보존.",
+      "summary": "Ngacha Collective는 인근 소농 8곳이 참여하는 협업으로 설명된다.",
+      "revision": 1,
+      "supersedes": null,
+      "record_path": "data/source-records/src-000069.json",
+      "record_sha256": "9cfb5dc90a7a1d71376998d962b68a0d7008e3bd557f68a57ee9822cfbc66f0d",
+      "hash_scope": "저장한 서지·요약 카드의 바이트."
     }
   ],
   "changes": [
@@ -12965,6 +13507,29 @@
       ],
       "previous_revision": "2026-11-13.continent-honduras-review-1",
       "snapshot_path": "data/snapshots/2026-11-24.peru-coe-2024-2025.json"
+    },
+    {
+      "id": "change-000011",
+      "date": "2026-12-10",
+      "revision": "2026-12-10.kenya-profiles-1",
+      "type": "verified_additions",
+      "title": "케냐 프로필 두 건 추가",
+      "summary": "Kamavindi Coffee Lab 조직과 Ngacha Coffee Estate 가족 농장을 별도로 등록했다. 자가 농장·협업 생산분·과거 공개 로트를 구분한다.",
+      "source_ids": [
+        "src-000059",
+        "src-000060",
+        "src-000061",
+        "src-000062",
+        "src-000063",
+        "src-000064",
+        "src-000065",
+        "src-000066",
+        "src-000067",
+        "src-000068",
+        "src-000069"
+      ],
+      "previous_revision": "2026-11-24.peru-coe-2024-2025",
+      "snapshot_path": "data/snapshots/2026-12-10.kenya-profiles-1.json"
     }
   ]
 }

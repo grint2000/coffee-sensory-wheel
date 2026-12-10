@@ -15,6 +15,12 @@ test('real public country/continent counts: no missing or duplicated farms',()=>
  for(const [key,count] of [['north',5],['south',39],['africa',5],['asia',0]])assert.equal(E.farms(a,key).length,count);
  assert.equal(new Set(['north','south','africa','unclassified'].flatMap(k=>E.farms(a,k).map(f=>f.id))).size,49);
 });
+test('both registered Kenyan profiles appear in Africa and not Unclassified',()=>{
+ const archive=JSON.parse(fs.readFileSync(__dirname+'/data/archive.json'));
+ const kenya=archive.countries.find(c=>c.iso2==='KE');assert.ok(kenya);
+ assert.deepEqual(plain(E.farms(archive,'africa',kenya.id).map(f=>f.id)).sort(),['farm-000116','farm-000117']);
+ assert.equal(E.farms(archive,'unclassified',kenya.id).length,0);
+});
 test('country combination cannot leak another continent',()=>{
  for(const c of a.countries)for(const [key] of E.continents){const farms=E.farms(a,key,c.id);assert.ok(farms.every(f=>f.country_id===c.id));if(key!==E.continent(c))assert.equal(farms.length,0)}
 });

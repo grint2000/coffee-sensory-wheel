@@ -35,8 +35,39 @@ test('공개 출처는 HTTPS 메타·192개 짧은 발췌만, 내부 경로/전�
 });
 test('등록자료 없는 Asia/Oceania는 가이드만, 기존 엔티티/향미 생성 없음',()=>{
  for(const key of ['asia','oceania']){const rows=M.guide(data,key);assert.equal(rows.length,1);assert.equal(rows[0].registered_summary.farm_entity_count,0);assert.equal(rows[0].no_new_archive_entities,true)}
- assert.equal(M.guide(data,'europe').length,0);assert.equal(a.farms.length,115);assert.equal(a.lots.length,129);assert.equal(a.claims.length,138);
+ assert.equal(M.guide(data,'europe').length,0);assert.equal(a.lots.length,129);
  for(const f of data.flavor_examples){assert.equal(f.crop_year,null);assert.equal(f.competition_year,null);assert.ok(f.type);assert.ok(Object.hasOwn(f,'method'));assert.ok(Object.hasOwn(f,'evaluation_date'))}
+});
+test('Kenya update preserves the prior 115 profiles and adds exactly two distinct entities',()=>{
+ const baseline=JSON.parse(fs.readFileSync(__dirname+'/data/snapshots/2026-11-24.peru-coe-2024-2025.json'));
+ const kenya=JSON.parse(fs.readFileSync(__dirname+'/data/snapshots/2026-12-10.kenya-profiles-1.json'));
+ assert.equal(baseline.farms.length,115);
+ assert.equal(kenya.farms.length,117);
+ const expected=new Map([
+  ['farm-000116',['Kamavindi Coffee Lab','producer_exporter_company']],
+  ['farm-000117',['Ngacha Coffee Estate','farm']],
+ ]);
+ assert.equal(baseline.claims.length,138);
+ assert.deepEqual(kenya.claims.slice(0,baseline.claims.length),baseline.claims);
+ const addedClaims=kenya.claims.slice(baseline.claims.length);
+ assert.equal(addedClaims.length,10);
+ assert.deepEqual(new Set(addedClaims.map(c=>c.entity_id)),new Set(expected.keys()));
+ if(a.revision===kenya.revision)assert.deepEqual(a.claims,kenya.claims);
+ const byId=new Map(kenya.farms.map(f=>[f.id,f]));
+ assert.equal(byId.size,kenya.farms.length,'duplicate ID in Kenya snapshot');
+ for(const f of baseline.farms)assert.deepEqual(byId.get(f.id),f,f.id);
+ assert.deepEqual(kenya.farms.filter(f=>!baseline.farms.some(old=>old.id===f.id)).map(f=>f.id).sort(),[...expected.keys()]);
+ const country=kenya.countries.find(c=>c.iso2==='KE');assert.ok(country);
+ const normalize=name=>name.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+ const liveById=new Map(a.farms.map(f=>[f.id,f]));
+ assert.equal(liveById.size,a.farms.length,'duplicate ID in current archive');
+ if(a.revision===kenya.revision)assert.deepEqual(a.farms,kenya.farms);
+ for(const [id,[name,type]] of expected){
+  for(const [archive,profile] of [[kenya,byId.get(id)],[a,liveById.get(id)]]){
+   assert.ok(profile,id);assert.equal(profile.name,name);assert.equal(profile.entity_type,type);assert.equal(profile.country_id,country.id);
+   assert.equal(archive.farms.filter(f=>f.country_id===country.id&&normalize(f.name)===normalize(name)).length,1,name);
+  }
+ }
 });
 test('손상된 설명/출처 형식은 안전한 실패 경계로 거부, 정상 빈배열은 허용',()=>{
  assert.equal(M.valid(data,src,a.revision),true);
