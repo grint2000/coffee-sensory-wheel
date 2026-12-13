@@ -29,3 +29,8 @@
 .auction-table th, .auction-table td { padding: .6rem .7rem; text-align: left; border-bottom: 1px solid #b9c1b7; }
 .auction-table thead th, .auction-table td:last-child { white-space: nowrap; }
 .auction-table td:last-child { font-variant-numeric: tabular-nums; }
+.reviewed-details{margin-block:1rem;display:grid;gap:.65rem;max-inline-size:42rem;overflow-wrap:anywhere}
+.reviewed-item{border-inline-start:3px solid #597688;padding:.45rem .75rem;background:#f4f8fa;color:#1c3041}
+.reviewed-item p{margin:.3rem 0}
+.reviewed-item a{display:inline-block;margin-inline-end:.65rem;font-size:.88em;color:#245572;text-decoration:underline}
+.coe-profile .reviewed-details{inline-size:min(22rem,65vw)}

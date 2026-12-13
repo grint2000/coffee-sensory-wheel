@@ -37,8 +37,12 @@ const CoeArchive = (() => {
       lines.push('### '+countryName(e.iso2)+' '+e.year,'',e.source_url,'');
       for (const l of e.lots) {
         const profile=profileFor(l);
-        lines.push('- '+[l.category,l.lot,l.farm,l.producer,l.region,l.variety,l.process||profile?.fields?.['Processing System'],l.score!=null?l.score+'점':null,l.weight_lb!=null?l.weight_lb+' lb':null,l.final_bid_usd_per_lb!=null?'USD '+l.final_bid_usd_per_lb+'/lb':null,l.total_value_usd!=null?'총 USD '+l.total_value_usd:null,l.buyer].filter(x=>x!=null&&x!=='').join(' · '));
+        lines.push('', '<!-- archive:coe_catalog_lot/'+l.id+' -->');
+        lines.push('- '+[l.category,l.lot,l.farm,l.producer,l.region,l.variety,l.process||profile?.fields?.['Processing System'],l.score!=null?l.score+'점':null,l.weight_lb!=null?l.weight_lb+' lb':null,l.final_bid_usd_per_lb!=null?'과거 경매 낙찰가 · USD '+l.final_bid_usd_per_lb+'/lb':null,l.total_value_usd!=null?'총 USD '+l.total_value_usd:null,l.buyer].filter(x=>x!=null&&x!=='').join(' · '));
+        if(l.final_bid_usd_per_lb!=null) lines.push('  - 경매 출처: '+(safeLink(e.auction_url)||safeLink(e.source_url)));
         if(profile) lines.push('  '+profile.summary_ko+' '+profile.source_url);
+        const notes=ReviewedDetails.markdown('coe_catalog_lot',l.id,'  ');
+        if(notes) lines.push(notes.trimEnd());
       }
       lines.push('');
     }
@@ -76,7 +80,7 @@ const CoeArchive = (() => {
     const profile = profiles[url.href] || profiles[lot.profile_url];
     return profile?.lot_ids?.includes(lot.id) ? profile : null;
   }
-  const fieldNames = {'Farm Name':'농장','Farmer':'생산자','Altitude':'고도','Region/Location':'지역','Variety':'품종','Processing System':'가공 방식','Aroma / Flavor':'향미','Farm Size':'농장 면적','Acidity':'산미','Overall':'종합 특성','Awards':'수상'};
+  const fieldNames = {'Farm Name':'농장','Farmer':'생산자','Altitude':'고도','Region/Location':'지역','Variety':'품종','Processing System':'가공 방식','Aroma / Flavor':'공식 소개 향미','Farm Size':'농장 면적','Acidity':'산미','Overall':'종합 특성','Awards':'수상'};
   function detail(lot, event) {
     const profile = profileFor(lot);
     const farm = text(lot.farm) || '농장명 미공개';
@@ -92,6 +96,7 @@ const CoeArchive = (() => {
       ${profile?.summary_ko ? '<p>'+esc(profile.summary_ko)+'</p>' : '<p>개별 농장 소개 원문 미확인. 아래는 대회가 공개한 로트 정보입니다.</p>'}
       <dl>${rows.filter(([,v])=>text(v).trim()).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(text(v))}</dd>`).join('')}</dl>
       ${link(profile?.source_url,'공식 농장·로트 소개') || link(event.source_url,'공식 대회 결과')}
+      ${ReviewedDetails.html('coe_catalog_lot',lot.id)}
       ${dossier ? '<p><a href="'+esc(dossier)+'">아카이브 농장 기록</a></p>' : ''}</details>`;
   }
   function eventView(e, lots, open) {
