@@ -42,3 +42,29 @@ test('internal records retain their reviewed values and get card roles too',()=>
  const p=M.project(c,fields.map(f=>f.key));
  assert.deepEqual(p.records[0].fields.map(f=>f.value),['커피','딸기','Med-High','부드러운']);
 });
+
+test('SNS defaults are scoped to one sample and omit unidentified text, private details and unreviewed metadata',()=>{
+ const snapshot=fixture(),d=snapshot.sessions[0].samples[0].sampleData;
+ d.flavorSelections.fragrance.push('비공개 자유 향미');
+ d.bodyDescriptors.push('비공개 질감');
+ d.harvestYear='비공개 크롭';
+ d.archive_reference={kind:'farm-archive-reference',version:1,linked_awards:[{score:99}]};
+ snapshot.sessions[0].samples.push({id:'b',sampleData:{coffeeName:'비공개 다른 샘플'}});
+ const candidates=M.candidates(snapshot,'sample','customer',adapters);
+ assert.ok(Object.isFrozen(candidates.snsKeys));
+ assert.deepEqual(candidates.snsKeys,['1.name','1.origin','1.process','1.roastDate','1.roastLevel','1.flavor-fragrance-0','1.acidityLevel','1.body-0']);
+ const p=M.project(candidates,candidates.snsKeys);
+ assert.equal(p.records.length,1);
+ assert.doesNotMatch(JSON.stringify(p),/비공개|linked_awards|snsKeys|세션 기록일|아카이브|미기록/);
+ for(const [scope,profile] of [['session','customer'],['all','customer'],['sample','internal']]){
+  assert.deepEqual(M.candidates(snapshot,scope,profile,adapters).snsKeys,[]);
+ }
+});
+
+test('empty or unrecognized sensory fields do not create a shareable card',()=>{
+ const snapshot=fixture();
+ snapshot.sessions[0].samples[0].sampleData={coffeeName:'  ',flavorSelections:{fragrance:['unrecognized']},acidityLevel:'unknown',bodyDescriptors:['unknown']};
+ const c=M.candidates(snapshot,'sample','customer',adapters);
+ assert.deepEqual(c.snsKeys,[]);
+ assert.throws(()=>M.project(c,c.snsKeys));
+});

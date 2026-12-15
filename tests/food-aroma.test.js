@@ -101,7 +101,7 @@ test('new local assets load before the resolver and are included in the bumped a
  assert.ok(html.includes('href="food-aroma.css"'));
  const sw=fs.readFileSync(require.resolve('../service-worker.js'),'utf8');
  assert.ok(sw.includes("'./food-aroma-data.js'"));assert.ok(sw.includes("'./food-aroma.css'"));
- assert.ok(sw.includes('v20-aroma-literature'));assert.ok(sw.includes("'./aroma-literature-data.js'"));
+ assert.ok(Number(sw.match(/const APP_CACHE = 'noel-sca-app-v(\d+)-/)?.[1])>=20);assert.ok(sw.includes("'./aroma-literature-data.js'"));
 });
 
 const literature=require('../aroma-literature-data.js');

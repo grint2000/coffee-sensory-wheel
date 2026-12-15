@@ -34,3 +34,5 @@
 .reviewed-item p{margin:.3rem 0}
 .reviewed-item a{display:inline-block;margin-inline-end:.65rem;font-size:.88em;color:#245572;text-decoration:underline}
 .coe-profile .reviewed-details{inline-size:min(22rem,65vw)}
+a.evaluate-link { display:inline-flex; align-items:center; min-height:44px; padding:8px 14px; border-radius:8px; background:var(--blue); color:white; font-size:.9rem; font-weight:650; text-decoration:none; }
+a.evaluate-link:hover, a.evaluate-link:focus-visible { background:var(--ink); text-decoration:underline; }

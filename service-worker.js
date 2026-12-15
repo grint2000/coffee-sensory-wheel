@@ -1,5 +1,5 @@
-const APP_CACHE = 'noel-sca-app-v24-peru-auction-history';
-const RUNTIME_CACHE = 'noel-sca-runtime-v24-peru-auction-history';
+const APP_CACHE = 'noel-sca-app-v25-farm-search-sns';
+const RUNTIME_CACHE = 'noel-sca-runtime-v25-farm-search-sns';
 
 const APP_SHELL_FILES = [
   './',
@@ -22,6 +22,7 @@ const APP_SHELL_FILES = [
   './storage-status.js',
   './storage-status.css',
   './archive-reference.js',
+  './archive-search.js',
   './archive-reference-ui.js',
   './archive-reference.css',
   './import-guard.js',
@@ -67,7 +68,8 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET') return;
   // Online archive selection must not return a cached catalog when offline.
   if (request.cache === 'no-store' &&
-      request.url === new URL('farms/data/archive.json', self.registration.scope).href) return;
+      ['archive.json','coe-results.json'].some(file =>
+        request.url === new URL('farms/data/' + file, self.registration.scope).href)) return;
 
   event.respondWith((async () => {
     const url = new URL(request.url);

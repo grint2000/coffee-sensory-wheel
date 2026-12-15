@@ -15,6 +15,7 @@
     const sampleSearch = byId('sampleSearchInput')?.parentElement;
     const sampleNav = byId('currentSampleIndicator')?.parentElement;
     const titleRow = byId('sampleTitleInput')?.parentElement;
+    const farmSearch = byId('archiveReferencePanel');
     const notesSection = notes.closest('section'), flavorSection = flavorArea.closest('section');
     const saveButton = byId('saveSamplesBtn');
     if (!manager || !sampleListBox || !sampleSearch || !sampleNav || !titleRow || !saveButton) return null;
@@ -113,14 +114,14 @@
       restoreNodes();
       core.remove(); detailFields.remove();
       if (next === 'quick') {
-        const detailNodes = [...form.children].filter(el => ![titleRow, notesSection, flavorSection].includes(el));
+        const detailNodes = [...form.children].filter(el => ![titleRow, farmSearch, notesSection, flavorSection].includes(el));
         move(sessionRow, sessionCard);
         for (const child of [...sessionBox.children]) move(child, sessionDetails);
         sessionCard.append(sessionDetails);
         move(byId('addSampleBtn'), sampleActions); sampleCard.append(sampleActions);
         move(sampleSearch, sampleCard); move(byId('sampleMetaCount'), sampleCard); move(sampleListBox, sampleCard); move(sampleNav, sampleCard);
         form.prepend(core);
-        move(titleRow, core); core.append(titleLabel, memoHeading, hint, noteLabel);
+        move(titleRow, core); move(farmSearch, core); core.append(titleLabel, memoHeading, hint, noteLabel);
         move(notesSection, core); core.append(flavorDetails); move(flavorSection, flavorDetails);
         form.append(detailFields); for (const child of detailNodes) move(child, detailContent);
         move(saveButton, saveCard);
@@ -170,7 +171,9 @@
       positions[mode] = scrollPosition(); writePreference();
     }
     function reveal(target) {
-      if (!target) return;
+      // Focusing a summary on tap must not open its details before the
+      // browser's click toggles it back shut.
+      if (!target || target.closest?.('#archiveReferencePanel summary')) return;
       for (let node = target.parentElement; node; node = node.parentElement) if (node.tagName === 'DETAILS') node.open = true;
     }
     on(quickButton, 'click', () => setMode('quick'));

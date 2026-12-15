@@ -25,6 +25,7 @@ with sync_playwright() as pw:
         launch['proxy'] = {'server':os.environ['HTTPS_PROXY'],'bypass':'127.0.0.1,localhost'}
     browser = pw.chromium.launch(**launch)
     context = browser.new_context(viewport={'width':1440,'height':1100}, timezone_id='Asia/Seoul', accept_downloads=True, service_workers='block')
+    context.route('**/team.js',lambda r:r.fulfill(content_type='application/javascript',body="window.getCuppingAccountId=()=> 'local:default';"))
     page = context.new_page()
     errors = []
     page.on('pageerror', lambda e: errors.append(str(e)))
@@ -116,6 +117,7 @@ with sync_playwright() as pw:
     results.append('Select → save → reload preserves the exact original Orange flavor key')
 
     mobile = browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,timezone_id='Asia/Seoul',storage_state=context.storage_state(),service_workers='block')
+    mobile.route('**/team.js',lambda r:r.fulfill(content_type='application/javascript',body="window.getCuppingAccountId=()=> 'local:default';"))
     mpage = mobile.new_page()
     mpage.on('pageerror', lambda e: errors.append(str(e)))
     mpage.goto(BASE,wait_until='networkidle')
@@ -210,15 +212,11 @@ with sync_playwright() as pw:
 
     # Existing report controls and SNS card remain the production implementation.
     page.locator('#exportSnsImgBtn').click()
-    for key in ['1.name','1.flavor-fragrance-0']:
-        page.locator(f'#reportFieldChoices input[value="{key}"]').check()
-    page.locator('#reportFreeze').click()
+    expect(page.locator('#reportExportimage')).to_have_text('PNG 저장')
     expect(page.locator('#reportPreview .sns-title')).to_have_text('참고 식품 성분 회귀 확인')
     expect(page.locator('#reportPreview .sns-badge')).to_have_text(['오렌지'])
-    page.locator('#reportExportimage').click()
-    expect(page.locator('#reportDownload')).to_be_visible(timeout=30000)
-    with page.expect_download() as event:
-        page.locator('#reportDownload').click()
+    with page.expect_download(timeout=30000) as event:
+        page.locator('#reportExportimage').click()
     event.value.save_as(OUT/'sns-regression.png')
     assert (OUT/'sns-regression.png').read_bytes().startswith(b'\x89PNG\r\n\x1a\n')
     results.append('Reviewed SNS card and actual PNG download retain the saved flavor selection')

@@ -27,7 +27,7 @@ function installP0Production() {
     syncDisplay = { text, state, context };
     window.dispatchEvent(new CustomEvent('cupping:sync-status', { detail: window.getCuppingSyncStatus() }));
   };
-  const historyChanged = (reason = 'records') => window.dispatchEvent(new CustomEvent('cupping:history-changed', { detail: { reason } }));
+  const historyChanged = (reason = 'records', archiveToken = null) => window.dispatchEvent(new CustomEvent('cupping:history-changed', { detail: { reason, archiveToken } }));
   function downloadLink(id, text, raw, filename) {
     const a = $(id);
     if (a.dataset.objectUrl) URL.revokeObjectURL(a.dataset.objectUrl);
@@ -225,7 +225,16 @@ function installP0Production() {
     if(draftPending){draftStatus('보관된 초안과 현재 저장본 중 사용할 자료를 먼저 선택하세요.');return false;}
     if (locked || previewActive) { setStatus(locked ? '읽지 못한 저장 원문을 보호 중입니다. 검증 복구를 먼저 진행하세요' : '복구 미리보기 중입니다. 적용 또는 취소 뒤 저장하세요', 'error'); return false; }
     if (loadedUser !== user()) { setStatus('계정이 바뀌었습니다. 이전 계정 자료를 새 계정에 저장하지 않았습니다. 먼저 JSON으로 보관하세요', 'error'); return false; }
-    try { window.AssessmentContextUI?.assertValid(); window.AssessmentContextUI?.applySession(); commit(sessions, currentSessionId, currentSampleId, { history, lastImportRaw, previousBackup }); dirty = false; setStatus('이 기기에 저장됨 · ' + new Date().toLocaleTimeString(), 'saved'); refreshLinks(); historyChanged(); return true; }
+    try {
+      window.AssessmentContextUI?.assertValid(); window.AssessmentContextUI?.applySession();
+      const keepPreview = archivePending && archiveIsCurrent(archivePending);
+      commit(sessions, currentSessionId, currentSampleId, { history, lastImportRaw, previousBackup });
+      dirty = false; setStatus('이 기기에 저장됨 · ' + new Date().toLocaleTimeString(), 'saved'); refreshLinks();
+      if (keepPreview && archivePending) archivePending.storage = storageStamp();
+      if (keepPreview && archivePending) historyChanged('saved', archivePending.token);
+      else historyChanged();
+      return true;
+    }
     catch (e) { saveError(e); return false; }
   };
   saveSamplesToStorage = function() { syncCurrentSessionSamples(); return saveSessionsToStorage(); };
@@ -233,7 +242,10 @@ function installP0Production() {
     if (previewActive) { $('courseImportStatus').textContent = '복구 미리보기를 적용 또는 취소한 뒤 저장·샘플 추가를 진행하세요'; return false; }
     if (!getCurrentSampleObj()) return false;
     if (!dirty && !explicit) return true;
-    if (applyInput) flushDraft(); renderSampleList(); updateTotalScore(); return saveSamplesToStorage();
+    // Preparing an archive preview already flushed this exact draft. A second
+    // flush would change its timestamp and invalidate the preview mid-read.
+    if (applyInput && !(archivePending && archiveIsCurrent(archivePending))) flushDraft();
+    renderSampleList(); updateTotalScore(); return saveSamplesToStorage();
   };
   loadSamplesFromStorage = function() {
     clearTimeout(sampleSaveTimeout); syncRequest++; syncInFlight = false; loadedUser = user(); locked = false; dirty = false; setRecoveryRaw(null);
@@ -464,30 +476,49 @@ function installP0Production() {
     clearTimeout(sampleSaveTimeout);
     return historySnapshot();
   }
-  function prepareArchiveReference(reference) {
+  function prepareArchiveReference(reference, farm = null) {
     archivePending = null; const token = ++archiveRequest;
-    historySnapshot(); currentDraft(); clearTimeout(sampleSaveTimeout);
+    historySnapshot(); currentDraft();
     const ref = M.clone(reference), current = getCurrentSampleObj();
     const data = ArchiveReference.apply(current.sampleData, ref, { acknowledgedFarmId: ref.farm.id, acknowledgedLotId: ref.selected_lot?.id || null });
+    const fill = farm ? ArchiveSearch.filling(current.sampleData, ref, farm) : { fields: {}, conflicts: [], changes: [] };
+    Object.assign(data, fill.fields);
     const next = M.clone(sessions); next.find(s => s.id === currentSessionId).samples.find(s => s.id === currentSampleId).sampleData = data;
     checkedBackup(next, currentSessionId, currentSampleId);
     const before = checkedBackup();
-    archivePending = { token, reference: ref, user: loadedUser, scope: draftScope(), editVersion, form: archiveFormStamp(), state: JSON.stringify({ sessions, currentSessionId, currentSampleId }), storage: storageStamp() };
-    return { token, reference: M.clone(ref), previousCount: (data.archive_reference_history || []).length, before, sampleTitle: current.title || '샘플' };
+    archivePending = { token, reference: ref, fields: fill.fields, changes: fill.changes, user: loadedUser, scope: draftScope(), editVersion, form: archiveFormStamp(), state: JSON.stringify({ sessions, currentSessionId, currentSampleId }), storage: storageStamp() };
+    return { token, ...M.clone(fill), reference: M.clone(ref), previousCount: (data.archive_reference_history || []).length, before, sampleTitle: current.title || '샘플' };
   }
   function cancelArchiveReference() { archivePending = null; archiveRequest++; }
-  function archiveFormStamp() { return JSON.stringify(Array.from(document.querySelectorAll('input,textarea,select')).filter(e => e.id && e.id !== 'importSamplesInput' && !e.closest('#flavorWheelMultiSelectArea')).map(e => [e.id,e.value,e.checked])); }
-  function applyArchiveReference(token) {
+  function archiveFormStamp() { return JSON.stringify(Array.from(document.querySelectorAll('input,textarea,select')).filter(e => e.id && e.id !== 'importSamplesInput' && !e.closest('#flavorWheelMultiSelectArea,#archiveReferencePanel,#reportProfiles')).map(e => [e.id,e.value,e.checked])); }
+  function archiveIsCurrent(p) {
+    return p.user === loadedUser && p.user === user() && p.scope === draftScope() &&
+      p.editVersion === editVersion && p.form === archiveFormStamp() &&
+      p.state === JSON.stringify({sessions,currentSessionId,currentSampleId}) && p.storage === storageStamp();
+  }
+  function applyArchiveReference(token, selectedKeys = []) {
     historySnapshot(); const pendingReference = archivePending;
-    if (!pendingReference || pendingReference.token !== token || pendingReference.user !== loadedUser || pendingReference.user !== user() || pendingReference.scope !== draftScope() || pendingReference.editVersion !== editVersion || pendingReference.form !== archiveFormStamp() || pendingReference.state !== JSON.stringify({sessions,currentSessionId,currentSampleId}) || pendingReference.storage !== storageStamp()) throw Error('참조 미리보기 후 계정·입력·선택·저장값이 바뀌었습니다. 다시 미리보세요.');
+    if (!pendingReference || pendingReference.token !== token || !archiveIsCurrent(pendingReference)) throw Error('참조 미리보기 후 계정·입력·선택·저장값이 바뀌었습니다. 다시 미리보세요.');
     if (syncInFlight) throw Error('현재 저장·동기화가 끝난 뒤 다시 미리보세요.');
     window.AssessmentContextUI?.assertValid();
     const next = M.clone(sessions), selected = next.find(s => s.id === currentSessionId).samples.find(s => s.id === currentSampleId);
     const ref = pendingReference.reference;
     selected.sampleData = ArchiveReference.apply(selected.sampleData, ref, { acknowledgedFarmId: ref.farm.id, acknowledgedLotId: ref.selected_lot?.id || null });
+    // Only keys from this exact preview are accepted. Values never come from the DOM.
+    const fields = { ...pendingReference.fields };
+    for (const key of selectedKeys) {
+      const change = pendingReference.changes.find(c => c.key === key);
+      if (!change) throw Error('검토한 항목을 다시 선택하세요.');
+      fields[key] = change.value;
+    }
+    Object.assign(selected.sampleData, fields);
     selected.lastEdit = Date.now();
+    const pendingInputs = pendingIdentityInputs(selected.sampleData, true);
     commit(next, currentSessionId, currentSampleId, { history, lastImportRaw, previousBackup });
-    sessions = next; dirty = false; cancelArchiveReference(); renderState(); setStatus('선택한 아카이브 참조와 이전 참조 이력을 이 기기에 저장했습니다', 'saved');
+    clearTimeout(sampleSaveTimeout);
+    sessions = next; dirty = false; cancelArchiveReference(); renderState();
+    for (const [id, value] of Object.entries(pendingInputs)) if ($(id)) $(id).value = value;
+    setStatus('선택한 아카이브 참조와 이전 참조 이력을 이 기기에 저장했습니다', 'saved');
     return true;
   }
   function openHistoricalRecord(target) {

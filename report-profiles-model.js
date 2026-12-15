@@ -9,17 +9,25 @@
  function freeze(value){if(value&&typeof value==='object'){Object.values(value).forEach(freeze);Object.freeze(value);}return value;}
  function candidates(snapshot,scope,profile,adapters={}){
   if(!['sample','session','all'].includes(scope)||!['customer','internal'].includes(profile))throw Error('출력 범위·프로필을 확인하세요.');
-  let sequence=0;const records=[];
+  let sequence=0;const records=[],snsKeys=[];
   for(const session of snapshot.sessions){
    if(scope!=='all'&&session.id!==snapshot.currentSessionId)continue;
    const excel=profile==='internal'?sanitizeRows(adapters.internalRows(session)):null;
    session.samples.forEach((sample,index)=>{
     if(scope==='sample'&&sample.id!==snapshot.currentSampleId)return;
     const number=++sequence,fields=[],d=sample.sampleData;
-    const add=(key,label,value,presentation={})=>{const v=profile==='internal'&&typeof value==='boolean'?String(value):text(value);if(v!==null&&v!=='')fields.push({key:`${number}.${key}`,label,value:v,...presentation});};
+    // Only explicitly allowed values can appear on the initial SNS card.
+    // Keep the selection metadata out of all exported fields.
+    const add=(key,label,value,presentation={},sns=false)=>{
+     const v=profile==='internal'&&typeof value==='boolean'?String(value):text(value);
+     if(v===null||v==='')return;
+     const fieldKey=`${number}.${key}`;
+     fields.push({key:fieldKey,label,value:v,...presentation});
+     if(sns&&scope==='sample'&&profile==='customer'&&v.trim())snsKeys.push(fieldKey);
+    };
     if(profile==='customer'){
-     add('name','커피명 · 원문 확인 필요',d.coffeeName,{kind:'name'});
-     for(const[key,label]of [['origin','원산지'],['process','가공법'],['roastDate','로스팅 날짜'],['roastLevel','로스팅 정도']])add(key,label,d[key],{kind:'coffee'});
+     add('name','커피명 · 원문 확인 필요',d.coffeeName,{kind:'name'},true);
+     for(const[key,label]of [['origin','원산지'],['process','가공법'],['roastDate','로스팅 날짜'],['roastLevel','로스팅 정도']])add(key,label,d[key],{kind:'coffee'},true);
      add('lot','로트 표기 · 원문 확인 필요',d.lotNumber);
      add('crop','수확연도·크롭 표기 · 원문 확인 필요',d.harvestYear);
      add('evaluation-date','개별 평가일','미기록 · 세션 날짜나 수정일로 추정하지 않음');
@@ -30,16 +38,16 @@
       selected.forEach((key,i)=>{
        if(typeof key!=='string')return;
        const match=(adapters.flavors||[]).find(f=>`${f[0]}|${f[1]}|${f[2]}`===key);
-       add(`flavor-${phase.id}-${i}`,`${phase.label} · ${match?'기록자가 선택한 향미':'미확인 자유 향미 · 원문 확인 필요'}`,match?match[6]||match[2]:key,{kind:'flavor',group:phase.label,color:match?match[3]:'#B8B2A5'});
+       add(`flavor-${phase.id}-${i}`,`${phase.label} · ${match?'기록자가 선택한 향미':'미확인 자유 향미 · 원문 확인 필요'}`,match?match[6]||match[2]:key,{kind:'flavor',group:phase.label,color:match?match[3]:'#B8B2A5'},!!match);
       });
      }
      for(const[key,meta]of Object.entries(adapters.attributes||{})){
-      const value=d[key];add(key,meta.label,adapters.intensities?.[value]?.kr||value,{kind:'attribute',color:meta.color});
+      const value=d[key];add(key,meta.label,adapters.intensities?.[value]?.kr||value,{kind:'attribute',color:meta.color},!!adapters.intensities?.[value]?.kr);
      }
      if(Array.isArray(d.bodyDescriptors))d.bodyDescriptors.forEach((id,i)=>{
       if(typeof id!=='string')return;
       const descriptor=(adapters.bodyDescriptors||[]).find(b=>b.id===id);
-      add(`body-${i}`,'바디감 · '+(descriptor?'기록자가 선택한 질감':'미확인 원문 확인 필요'),descriptor?descriptor.korean:id,{kind:'body',color:descriptor?descriptor.color:'#B8B2A5'});
+      add(`body-${i}`,'바디감 · '+(descriptor?'기록자가 선택한 질감':'미확인 원문 확인 필요'),descriptor?descriptor.korean:id,{kind:'body',color:descriptor?descriptor.color:'#B8B2A5'},!!descriptor);
      });
     }else{
      for(let i=0;i<excel[0].length;i+=2)if(excel[0][i])add(`session-${i}`,`세션 · ${cell(excel[0][i])}`,excel[0][i+1]);
@@ -53,7 +61,7 @@
     records.push({number,fields});
    });
   }
-  return freeze({profile,scope,records});
+  return freeze({profile,scope,records,snsKeys});
  }
  function project(candidates,selected,createdAt=new Date().toISOString()){
   if(!Array.isArray(selected))throw Error('출력할 필드를 직접 선택하세요.');

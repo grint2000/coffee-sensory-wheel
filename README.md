@@ -62,9 +62,21 @@ When the team owner (or any member) adds or edits samples, the changes are saved
 
 This update applies both on desktop and mobile views and is cached for offline use by the PWA service worker.
 
-### Exporting Images
+### Linking a farm
 
-1. Fill in the sample details including **원산지**, **가공 방식**, **로스팅 날짜**, and **로스팅 정도**.
-2. Click **SNS형 이미지** to open **출력 전 필드 검토**. Customer reports start with every field excluded; read and select the values you want to share.
-3. Select coffee information, flavor notes, taste attributes, and body descriptors, then click **선택한 값으로 미리보기 확정**. The preview shows a card with the selected coffee details and colored sensory badges.
-4. Click **미리본 이미지 생성**, then **PNG 파일 받기** to download the card. Preview and PNG use the same reviewed values and layout, including on mobile and in dark mode. Unselected fields stay excluded. Excel and report JSON use the same selected fields.
+In either **빠른 입력** or **상세 입력**, use **농장 아카이브** below the sample title. Search by name, alias, country, region or producer and select a result. The app loads the public catalogs on demand. Search terms stay in this tab and no file is required.
+
+- The selected farm fills empty farm name, coffee name and origin fields. A specific lot can also supply its variety and process. Confirmed sample details are protected. If a value conflicts, select only the changes you want or keep the original values.
+- Farms, provisional records, companies and COE entries are labeled separately. Company references leave the farm name alone. Competition years, ranks and prices never populate the sample’s harvest year, score or cost. A reference doesn't certify the origin of a coffee.
+- **로트 선택** is optional. Saved references keep the source revision and earlier links. An archive page link previews a specific ID and waits for **현재 샘플에 연결**. If your farm is missing, use the typed name without connecting an archive entry.
+- Online search uses the public catalog. Previously saved links can be read without fetching it. **지역별로 찾기 · 보관 자료** also supports an optional archive file up to 8 MiB, for reference only. This limit is independent of evaluation backup imports.
+
+### Saving an SNS card
+
+1. Choose **SNS** on mobile or **SNS형 이미지** on desktop to see the current sample's card immediately.
+2. Review the coffee information, flavor badges, taste attributes and body descriptors on the card. **표시 항목 편집** is optional. Changes appear immediately.
+3. Tap **PNG 저장** once. If the browser blocks the download, use the retry link.
+
+The initial card excludes private notes, prices, suppliers, lot and crop labels, unrecognized sensory text and archive details. Check the visible coffee name before sharing. Excel and report JSON still use **출력 전 필드 검토** and require explicit field selection for customer reports.
+
+Run the search and card checks with `node --test tests/archive-search.test.js tests/report-profiles.test.js`. With a local HTTP server, Chromium, Playwright and Pillow, run `python3 tests/farm-search-browser.py` and `python3 tests/sns-export-browser.py`. Set `FARM_TEST_URL` and `SNS_TEST_URL` if the local server is not at `http://127.0.0.1:8000/`.

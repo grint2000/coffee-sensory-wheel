@@ -37,3 +37,33 @@
 @media(max-width:480px) { .report-profiles { padding:.7rem; } }
 
 .report-profiles p,.report-profiles label,#reportPreview,.report-capture { word-break:keep-all; overflow-wrap:anywhere; }
+
+/* The dialog scales the 600px preview only. The capture uses the original card. */
+#snsDialog { width:min(636px,calc(100% - 20px)); max-width:none; max-height:none; margin:auto; border:0; border-radius:16px; padding:0; background:#fffdf8; color:#362d25; box-shadow:0 16px 52px #19130838; }
+#snsDialog::backdrop { background:rgba(26,23,18,.55); }
+#snsDialog:not([open]) { display:none; }
+body:has(#snsDialog[open]) { overflow:hidden; }
+#snsDialog .sns-mode { display:flex; flex-direction:column; min-width:0; margin:0; max-height:92vh; max-height:92dvh; border:0; padding:0; font-size:14px; }
+#snsDialog .report-heading, #snsDialog .sns-actions { display:flex; flex:0 0 auto; align-items:center; justify-content:space-between; gap:6px 12px; padding:10px 16px; }
+#snsDialog .report-heading { border-bottom:1px solid #89715e38; }
+#snsDialog #reportHeading { font-size:18px; margin:0; }
+#snsDialog button { touch-action:manipulation; }
+#snsDialog #reportClose { border:none; background:none; font-weight:600; min-height:44px; }
+#snsDialog .sns-surface { min-height:0; overflow-y:auto; padding:12px 16px 0; overscroll-behavior:contain; }
+#snsDialog #reportPreview { margin:0 auto; max-width:600px; overflow:hidden; border-radius:10px; }
+#snsDialog .sns-report { transform-origin:top left; }
+#snsDialog #snsEditor { margin-top:6px; }
+#snsDialog #snsEditor summary { cursor:pointer; padding:12px 0; font-weight:600; }
+#snsDialog #reportFieldChoices { max-height:none; }
+#snsDialog #reportFieldChoices label { align-items:center; min-height:44px; }
+#snsDialog #reportFieldChoices input { width:18px; height:18px; margin:0; accent-color:#546a40; }
+#snsDialog .sns-actions { border-top:1px solid #89715e38; flex-wrap:wrap; padding-bottom:max(12px,env(safe-area-inset-bottom)); }
+#snsDialog #reportStatus { flex:1 1 140px; margin:0; font-size:13px; line-height:1.45; }
+#snsDialog #reportExportimage { border:0; border-radius:10px; min-width:128px; min-height:48px; padding:10px 20px; background:#4c603e!important; color:white!important; font-size:16px; font-weight:700; }
+#snsDialog #reportExportimage:hover { background:#374d2a!important; }
+#snsDialog #reportDownload { flex-basis:100%; padding:0; text-align:right; font-size:12px; }
+#snsDialog :focus-visible { outline:3px solid #ae804b; outline-offset:1px; }
+@media(max-width:480px) {
+ #snsDialog .report-heading, #snsDialog .sns-actions { padding-left:12px; padding-right:12px; }
+ #snsDialog .sns-surface { padding:10px 10px 0; }
+}

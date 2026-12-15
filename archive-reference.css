@@ -1,1 +1,53 @@
-.archive-reference-panel{margin:12px 0;padding:12px;border:1px solid #cbbca8;border-radius:10px;background:#fff;color:#30291f;font-size:13px;min-width:0;overflow-wrap:anywhere;word-break:keep-all}.archive-reference-panel summary{font-weight:700;cursor:pointer;min-height:36px;padding:6px 0}.archive-reference-panel p{line-height:1.7;margin:8px 0}.archive-reference-panel label{display:flex;flex-direction:column;gap:6px;min-width:0}.archive-reference-panel input,.archive-reference-panel select{min-width:0;width:100%;min-height:44px;padding:8px;border:1px solid #b9ad9e;border-radius:6px;background:#fff;color:inherit}.archive-reference-panel button{min-height:44px;padding:8px 12px;margin:6px 8px 6px 0;border:1px solid #b9ad9e;border-radius:6px;background:#f6efe4;color:inherit;white-space:normal}.archive-reference-panel button:disabled{opacity:.55}.archive-reference-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}.archive-reference-panel pre{font-size:11px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;max-height:400px;overflow:auto;border:1px solid #ddd2c3;padding:10px;background:#faf7f1}.archive-reference-panel a{display:block;text-decoration:underline;margin:10px 0}.archive-reference-panel [role=status]{font-weight:600}.archive-reference-panel #archiveSyncNotice,.archive-reference-panel #archiveHashNotice{background:#fff2cf;padding:10px;border-radius:6px}.archive-reference-panel :focus-visible{outline:3px solid #52754d;outline-offset:2px}.dark .archive-reference-panel,.dark .archive-reference-panel input,.dark .archive-reference-panel select,.dark .archive-reference-panel button,.dark .archive-reference-panel pre{background:#292723;color:#f0e9dd;border-color:#786b58}.dark .archive-reference-panel #archiveSyncNotice,.dark .archive-reference-panel #archiveHashNotice{background:#4c3b16}@media(max-width:480px){.archive-reference-grid{grid-template-columns:1fr}.archive-reference-panel{padding:10px}.archive-reference-panel button{width:100%;margin-right:0}.archive-reference-panel input[type=file]{font-size:12px}}@media print{#archiveFileInput,#archiveRelease,#archivePreviewBtn,#archiveApplyBtn,#archiveCancelBtn,.archive-reference-grid{display:none}}
+.archive-reference-panel {
+  --farm-ink:#362d25; --farm-muted:#6b5c4e; --farm-line:#ddd3c6;
+  --farm-bg:#fff; --farm-tint:#f8f5ef; --farm-action:#556942;
+  margin:12px 0 18px; padding:13px 15px 9px; min-width:0;
+  border:1px solid var(--farm-line); border-radius:12px;
+  background:var(--farm-bg); color:var(--farm-ink); font-size:14px;
+  line-height:1.55; overflow-wrap:anywhere; word-break:keep-all;
+}
+.archive-reference-panel [hidden],.archive-reference-panel p:empty { display:none!important; }
+.archive-reference-panel summary { cursor:pointer; padding:9px 0; font-size:13px; font-weight:600; color:var(--farm-muted); }
+.archive-reference-panel p { margin:8px 0; }
+.archive-reference-panel label,.archive-reference-panel small { display:block; min-width:0; }
+.archive-reference-panel small, #archiveSearchHint, #archiveResultCount, #archiveFileInfo { color:var(--farm-muted); font-size:12px; margin-top:4px; }
+.archive-heading { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:9px; }
+#archiveSearchLabel { font-size:15px; font-weight:700; }
+.archive-reference-panel input, .archive-reference-panel select, .archive-reference-panel button {
+  box-sizing:border-box; min-width:0; max-width:100%; min-height:44px;
+  border:1px solid var(--farm-line); border-radius:8px;
+  background:var(--farm-bg); color:inherit; padding:9px 12px;
+}
+.archive-reference-panel input, .archive-reference-panel select { width:100%; font-size:16px; }
+.archive-reference-panel #archiveSearch { appearance:auto; background:var(--farm-tint); }
+.archive-reference-panel input::placeholder { color:var(--farm-muted); }
+.archive-reference-panel input[type=file] { font-size:12px; margin-top:5px; }
+.archive-reference-panel button { background:var(--farm-tint); margin:4px 5px 4px 0; text-align:left; }
+.archive-reference-panel button:disabled { opacity:.55; }
+.archive-reference-panel button:not(:disabled):hover { border-color:var(--farm-action); }
+.archive-reference-panel button.archive-primary { background:#465e38; color:white; font-weight:700; }
+#archiveResults { max-height:min(24rem,46vh); overflow-y:auto; overscroll-behavior:contain; }
+#archiveResults .archive-result, #archiveLotPicker button { display:block; width:100%; margin:0 0 6px; }
+.archive-kind { display:inline-block; margin-left:6px; font-size:11px; font-weight:600; color:var(--farm-action); }
+#archiveConnected { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:4px 8px; }
+#archiveConnected > div { flex:1 1 180px; }
+#archiveConnected > button { font-size:13px; margin:0; }
+#archiveLotPicker { flex:1 1 100%; }
+#archiveStatus, #archiveLoadError { font-size:13px; font-weight:600; }
+#archiveLoadError { color:#923c1d; }
+#archivePreview { border-top:1px solid var(--farm-line); margin-top:10px; padding:12px 0 2px; }
+.archive-reference-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:10px 0; }
+#archiveOptions > label { margin-top:14px; }
+.archive-reference-panel pre { font-size:11px; white-space:pre-wrap; word-break:break-word; max-height:360px; overflow:auto; padding:10px; background:var(--farm-tint); }
+.archive-reference-panel a { text-decoration:underline; text-underline-offset:3px; font-size:13px; }
+.archive-reference-panel :focus-visible { outline:3px solid var(--farm-action); outline-offset:2px; }
+#archiveResults button:focus-visible { outline-offset:-3px; }
+body.dark .archive-reference-panel { --farm-ink:#f3efe9; --farm-muted:#d1c6ba; --farm-line:#736658; --farm-bg:#292724; --farm-tint:#38332d; --farm-action:#c4d9a6; }
+@media(max-width:480px) {
+  .archive-reference-grid { grid-template-columns:1fr; }
+  .archive-reference-panel { padding:11px 11px 6px; }
+}
+@media print { #archiveFinder,#archivePreview,#archiveChange,#archiveBrowseLink,#archiveLotPicker { display:none!important; } }
+#archiveFieldChanges label { display:flex; align-items:center; min-height:44px; gap:9px; cursor:pointer; }
+#archiveFieldChanges input { flex:0 0 18px; width:18px; min-height:18px; height:18px; margin:0; padding:0; accent-color:var(--farm-action); }
+#archiveReferencePanel button, #archiveReferencePanel summary { touch-action:manipulation; }
