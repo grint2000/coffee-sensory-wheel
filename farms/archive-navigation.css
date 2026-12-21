@@ -1,0 +1,26 @@
+.global-nav { flex-wrap: wrap; }
+.archive-navigation { overflow-wrap:anywhere; min-width:0; }
+.archive-navigation .an-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap:.8rem; }
+.archive-navigation .an-grid > section,.archive-navigation .an-section,.an-farm { background:#fff; border:1px solid #c6d4dc; border-radius:.65rem; padding:.85rem; margin:.65rem 0; }
+.archive-navigation a { color:#204b75; display:inline-block; padding:.35rem .15rem; text-underline-offset:.17em; }
+.archive-navigation :is(a,button,input,summary):focus-visible { outline:2px solid #194d80; outline-offset:3px; }
+.archive-navigation :is(a,button,summary) { min-height:36px; }
+.archive-navigation summary { cursor:pointer; padding:.45rem .2rem; }
+.archive-navigation .an-muted { color:#4b5963; }
+.archive-navigation .an-search { display:grid; gap:.25rem; max-width:35rem; }
+.archive-navigation input { border:1px solid #647987; padding:.6rem; border-radius:.35rem; min-width:0; }
+.archive-navigation .an-list { list-style:none; padding:0; margin:0; }
+.archive-navigation .an-list > li { border-bottom:1px solid #d9e1e5; padding:.65rem .15rem; }
+.archive-navigation .an-inline,.archive-navigation .an-controls { display:flex; flex-wrap:wrap; gap:.7rem; }
+.archive-navigation .an-controls { margin:.8rem 0; }
+.archive-navigation .an-controls button,.archive-navigation [data-an-retry] { padding:.5rem .75rem; }
+.archive-navigation .an-statement { margin:.45rem 0; padding:.5rem .75rem; border-left:.2rem solid #44756a; }
+.archive-navigation .an-evidence ul { margin:.25rem 0; padding-left:1.25rem; }
+.archive-navigation .an-evidence dl { display:grid; grid-template-columns:minmax(4.5rem,auto) 1fr; gap:.2rem .45rem; }
+.archive-navigation .an-evidence dd { margin:0; min-width:0; }
+.archive-navigation .an-months { list-style:none; padding:0; display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:.3rem; }
+.archive-navigation .an-months li { border:1px solid #b8c7c3; text-align:center; background:#f9fbfa; padding:.25rem 0; }
+.archive-navigation .an-months li span { display:block; font-size:.73rem; }
+.archive-navigation .an-months [data-harvest="in"] { color:#133e32; background:#d8f0de; font-weight:700; }
+.an-lot { border-top:1px solid #d9e1e5; padding:.4rem 0; }
+@media(max-width:600px) { .archive-navigation :is(a,button,summary) { min-height:44px; } .archive-navigation .an-months { grid-template-columns:repeat(4,minmax(0,1fr)); } }

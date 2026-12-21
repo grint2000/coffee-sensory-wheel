@@ -57,13 +57,14 @@ const CoeArchive = (() => {
       if (group.childElementCount) select.append(group);
     }
   }
-  function openLot(panel,iso,id) {
+  function openLot(panel,iso,id,standalone=false) {
     const event=catalog?.events.find(e=>e.iso2===iso&&e.lots.some(l=>l.id===id));
-    if (!event) return;
-    reset(iso);current.year=String(event.year);render(panel,iso);
+    if (!event) return false;
+    reset(iso);current.year=String(event.year);render(panel,standalone?'':iso,standalone);
     const row=panel.querySelector('[data-coe-lot="'+CSS.escape(id)+'"]');
     const details=row?.querySelector('.coe-profile');
-    if(details){details.open=true;details.querySelector('summary').focus();}
+    if(details){details.open=true;details.querySelector('summary').focus();return true;}
+    return false;
   }
   function indexFarmLinks(archive) {
     farmLinks.clear();
@@ -96,6 +97,7 @@ const CoeArchive = (() => {
       ${profile?.summary_ko ? '<p>'+esc(profile.summary_ko)+'</p>' : '<p>개별 농장 소개 원문 미확인. 아래는 대회가 공개한 로트 정보입니다.</p>'}
       <dl>${rows.filter(([,v])=>text(v).trim()).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(text(v))}</dd>`).join('')}</dl>
       ${link(profile?.source_url,'공식 농장·로트 소개') || link(event.source_url,'공식 대회 결과')}
+      ${ArchiveNavigation.lotBox('coe_catalog_lot',lot.id)}
       <p><a class="evaluate-link" href="../?archiveCoeLot=${encodeURIComponent(lot.id)}#archiveReferencePanel">이 로트로 평가하기 ↗</a></p>
       ${ReviewedDetails.html('coe_catalog_lot',lot.id)}
       ${dossier ? '<p><a href="'+esc(dossier)+'">아카이브 농장 기록</a></p>' : ''}</details>`;

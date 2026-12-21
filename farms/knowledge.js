@@ -103,5 +103,5 @@ globalThis.Knowledge=(()=>{
    }
   });
  });
- return Object.freeze({setup,render,rawButton,claimPart});
+ return Object.freeze({setup,render,rawButton,claimPart,data:()=>data});
 })();
