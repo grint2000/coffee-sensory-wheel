@@ -13,6 +13,7 @@
   <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
+  <style>:where(.hidden) { display: none; }</style>
   <style>
     html,body { font-family: 'Noto Sans KR', sans-serif; background: #fcfaf7;}
     .flavor-badge { font-size: 13px; border-radius: 9999px; padding: 2px 10px; margin: 2px; display:inline-block;}
@@ -945,6 +946,18 @@
       <input id="sampleTitleInput" type="text" maxlength="60" class="p-1.5 border rounded min-w-[140px] text-base font-semibold" placeholder="샘플명">
       <span id="sampleSavedState" class="ml-2 text-green-700 font-bold text-xs hidden">저장됨</span>
     </div>
+
+    <section id="sampleCollectionFields" class="grid grid-cols-1 md:grid-cols-2 gap-2 mb-3" aria-label="시료 정보 · 내부 기록">
+      <label class="block text-sm font-semibold">시료 단계
+        <select id="sampleStage" class="w-full border border-tan-300 rounded p-2">
+          <option value="">미확인</option>
+        </select>
+      </label>
+      <label class="block text-sm font-semibold">채취일(선택)
+        <input id="sampleCollectedDate" type="date" max="9999-12-31" class="w-full border border-tan-300 rounded p-2" aria-describedby="sampleCollectionHint">
+      </label>
+      <p id="sampleCollectionHint" role="status" class="text-xs md:col-span-2">시료별 내부 기록입니다. 채취일은 평가일과 별도로, 아는 경우만 입력하세요.</p>
+    </section>
     
     <!-- 커피 정보 -->
     <section>
@@ -1065,9 +1078,9 @@
             </select>
           </div>
           <div>
-            <label class="block text-sm font-semibold mb-1">결점두수(300g)</label>
-            <input id="defectCount" type="number" min="0" step="1" class="coffee-input w-full border border-tan-300 rounded p-2" />
-            <div id="defectCountWarning" class="text-xs text-red-500 mt-1 hidden">⚠ SCA 스페셜티 등급 기준 초과</div>
+            <label for="defectCount" class="block text-sm font-semibold mb-1">결점두수(300g)</label>
+            <input id="defectCount" type="text" inputmode="numeric" class="coffee-input w-full border border-tan-300 rounded p-2" aria-describedby="defectCountObservation" />
+            <div id="defectCountObservation" class="text-xs mt-1" aria-live="polite" hidden></div>
           </div>
           <div>
             <label class="block text-sm font-semibold mb-1">로트번호(Lot Number)</label>
@@ -2161,10 +2174,8 @@ const GREEN_BEAN_FIELDS = ['farmName','altitude','harvestYear','cropStatus','moi
 const GREEN_BEAN_DOM = {
   altitudeInput: null,
   moistureInput: null,
-  defectInput: null,
   altitudeWarning: null,
-  moistureWarning: null,
-  defectCountWarning: null
+  moistureWarning: null
 };
 
 const APP_STORAGE = {
@@ -2419,7 +2430,6 @@ function populateHarvestYearOptions() {
 function updateGreenBeanWarnings() {
   const altitude = Number.parseFloat(GREEN_BEAN_DOM.altitudeInput?.value || '');
   const moisture = Number.parseFloat(GREEN_BEAN_DOM.moistureInput?.value || '');
-  const defectCount = Number.parseFloat(GREEN_BEAN_DOM.defectInput?.value || '');
 
   if (GREEN_BEAN_DOM.altitudeWarning) {
     GREEN_BEAN_DOM.altitudeWarning.classList.toggle('hidden', Number.isNaN(altitude) || altitude <= 3000);
@@ -2431,9 +2441,6 @@ function updateGreenBeanWarnings() {
   if (GREEN_BEAN_DOM.moistureInput) {
     GREEN_BEAN_DOM.moistureInput.style.borderColor = moistureOutOfRange ? '#F59E0B' : '';
   }
-  if (GREEN_BEAN_DOM.defectCountWarning) {
-    GREEN_BEAN_DOM.defectCountWarning.classList.toggle('hidden', Number.isNaN(defectCount) || defectCount < 1);
-  }
 }
 
 function setupGreenBeanSection() {
@@ -2441,10 +2448,9 @@ function setupGreenBeanSection() {
 
   GREEN_BEAN_DOM.altitudeInput = document.getElementById('altitude');
   GREEN_BEAN_DOM.moistureInput = document.getElementById('moistureContent');
-  GREEN_BEAN_DOM.defectInput = document.getElementById('defectCount');
   GREEN_BEAN_DOM.altitudeWarning = document.getElementById('altitudeWarning');
   GREEN_BEAN_DOM.moistureWarning = document.getElementById('moistureWarning');
-  GREEN_BEAN_DOM.defectCountWarning = document.getElementById('defectCountWarning');
+  updateGreenBeanWarnings();
 
   const toggleBtn = document.getElementById('greenInfoToggle');
   const body = document.getElementById('greenInfoBody');
@@ -2459,7 +2465,7 @@ function setupGreenBeanSection() {
     });
   }
 
-  [GREEN_BEAN_DOM.altitudeInput, GREEN_BEAN_DOM.moistureInput, GREEN_BEAN_DOM.defectInput].forEach((el) => {
+  [GREEN_BEAN_DOM.altitudeInput, GREEN_BEAN_DOM.moistureInput].forEach((el) => {
     if (!el) return;
     el.addEventListener('input', updateGreenBeanWarnings);
     el.addEventListener('change', updateGreenBeanWarnings);
@@ -3852,6 +3858,7 @@ function setUIFromSample(sampleData) {
   setP0SelectValue('roastLevel', sampleData.roastLevel);
 
   GREEN_BEAN_FIELDS.forEach((field) => {
+    if (field === 'defectCount') return; // Rendered by the defect-count adapter.
     const input = document.getElementById(field);
     if (input?.tagName === 'SELECT') setP0SelectValue(field, sampleData[field]);
     else if (input) input.value = sampleData[field] ?? '';
@@ -3909,10 +3916,11 @@ function saveUIToSample(targetDataObj) {
   sampleData.roastDate = document.getElementById('roastDate').value;
   sampleData.roastLevel = document.getElementById('roastLevel').value;
   GREEN_BEAN_FIELDS.forEach((field) => {
+    if (field === 'defectCount') return; // Validated separately from numeric metadata.
     const input = document.getElementById(field);
     const raw = input ? input.value : '';
     if (input?.tagName === 'SELECT' && raw === String(sampleData[field] ?? '')) return;
-    const isNumericField = field === 'altitude' || field === 'moistureContent' || field === 'defectCount' || field === 'greenBagWeight';
+    const isNumericField = field === 'altitude' || field === 'moistureContent' || field === 'greenBagWeight';
     sampleData[field] = isNumericField && raw !== '' ? Number.parseFloat(raw) : raw;
   });
   sampleData.acidityLevel = getCheckedRadio('acidityLevel');
@@ -4003,9 +4011,10 @@ function renderSampleList() {
 
   if (sortableInstance) {
     sortableInstance.destroy();
+    sortableInstance = null;
   }
 
-  if (filteredSamples.length > 1) {
+  if (filteredSamples.length > 1 && typeof Sortable === 'function') {
     sortableInstance = new Sortable(listDiv, {
       animation: 150,
       handle: '.sample-drag-handle',
@@ -4134,13 +4143,16 @@ function createComparisonChart(selectedSamples) {
   }).join('');
 
   const totalRows = `<tr><th>Noel 산식 총점</th>${safeSamples.map((sample) => `<td class="font-semibold">${formatScoreTotal(sample.sampleData)}</td>`).join('')}</tr>`;
+  const collections = safeSamples.map(sample => RecordModel.sampleCollection(sample.sampleData));
+  const collectionRows = `<tr><th>시료 단계</th>${collections.map(c => `<td>${escapeHtml(c.stageLabel)}</td>`).join('')}</tr>
+    <tr><th>채취일</th>${collections.map(c => `<td>${escapeHtml(c.date || '미기록')}</td>`).join('')}</tr>`;
   const greenRows = [
     { label: '농장/협동조합', key: 'farmName' },
     { label: '고도(masl)', key: 'altitude' },
     { label: '수확연도', key: 'harvestYear' },
-    { label: '수분함량(%)', key: 'moistureContent' },
-    { label: '결점두수(300g)', key: 'defectCount' }
+    { label: '수분함량(%)', key: 'moistureContent' }
   ].map((field) => `<tr><th>${field.label}</th>${safeSamples.map((sample) => `<td>${escapeHtml(sample.sampleData?.[field.key] || '-')}</td>`).join('')}</tr>`).join('');
+  const defectRow = `<tr><th>결점두수(300g)</th>${safeSamples.map(sample => `<td>${escapeHtml(RecordModel.defectObservation(sample.sampleData.defectCount))}</td>`).join('')}</tr>`;
 
   const sensoryRows = [
     { label: '프래그런스', value: (sampleData) => getPhaseFlavorSummary(sampleData, 'fragrance') },
@@ -4166,8 +4178,10 @@ function createComparisonChart(selectedSamples) {
           </tr>
         </thead>
         <tbody>
+          ${collectionRows}
           ${totalRows}
           ${greenRows}
+          ${defectRow}
           ${scoreRows}
           ${sensoryRows}
         </tbody>
@@ -4184,11 +4198,13 @@ function renderSplitViewSample(sample, container) {
   }
 
   const sampleData = sample.sampleData || {};
+  const collection = RecordModel.sampleCollection(sampleData);
   container.innerHTML = `
     <h4 class="font-semibold mb-2">${escapeHtml(sample.title || '샘플')}</h4>
     <div class="text-xs text-gray-600 mb-2">
       <div>원산지: ${escapeHtml(sampleData.origin || '-')}</div>
       <div>가공방식: ${escapeHtml(sampleData.process || '-')}</div>
+      <div>시료 단계: ${escapeHtml(collection.stageLabel)} · 채취일: ${escapeHtml(collection.date || '미기록')}</div>
       <div>Noel 산식 총점: <span class="font-semibold">${formatScoreTotal(sampleData)}</span></div>
     </div>
     <div class="text-sm">${buildFlavorSummaryHtml(sampleData)}</div>
@@ -5217,6 +5233,7 @@ function setupEventHandlers() {
 installP0Production();
 installRecordIdentity();
 installAssessmentContext();
+installDefectCount();
 installReportProfiles();
 
 // DOM 준비 상태 확인 후 앱 초기화

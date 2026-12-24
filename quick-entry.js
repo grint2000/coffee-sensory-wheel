@@ -15,6 +15,7 @@
     const sampleSearch = byId('sampleSearchInput')?.parentElement;
     const sampleNav = byId('currentSampleIndicator')?.parentElement;
     const titleRow = byId('sampleTitleInput')?.parentElement;
+    const sampleCollection = byId('sampleCollectionFields');
     const farmSearch = byId('archiveReferencePanel');
     const notesSection = notes.closest('section'), flavorSection = flavorArea.closest('section');
     const saveButton = byId('saveSamplesBtn');
@@ -114,14 +115,14 @@
       restoreNodes();
       core.remove(); detailFields.remove();
       if (next === 'quick') {
-        const detailNodes = [...form.children].filter(el => ![titleRow, farmSearch, notesSection, flavorSection].includes(el));
+        const detailNodes = [...form.children].filter(el => ![titleRow, sampleCollection, farmSearch, notesSection, flavorSection].includes(el));
         move(sessionRow, sessionCard);
         for (const child of [...sessionBox.children]) move(child, sessionDetails);
         sessionCard.append(sessionDetails);
         move(byId('addSampleBtn'), sampleActions); sampleCard.append(sampleActions);
         move(sampleSearch, sampleCard); move(byId('sampleMetaCount'), sampleCard); move(sampleListBox, sampleCard); move(sampleNav, sampleCard);
         form.prepend(core);
-        move(titleRow, core); move(farmSearch, core); core.append(titleLabel, memoHeading, hint, noteLabel);
+        move(titleRow, core); move(sampleCollection, core); move(farmSearch, core); core.append(titleLabel, memoHeading, hint, noteLabel);
         move(notesSection, core); core.append(flavorDetails); move(flavorSection, flavorDetails);
         form.append(detailFields); for (const child of detailNodes) move(child, detailContent);
         move(saveButton, saveCard);

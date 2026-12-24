@@ -82,7 +82,7 @@ function installHistoryTools(options = {}) {
   }
   function reasons(parent,items){const list=node('ul');for(const r of items)list.append(node('li',reasonText(r)));parent.append(list);}
   function title(entry){return `${entry.raw.session.title||'세션'} / ${entry.raw.sample.title||entry.raw.sample.sampleData.coffeeName||'샘플'}`;}
-  function card(entry){const e=node('article');e.className='history-result';e.append(node('h4',title(entry)));paragraph(e,P0Model.display(entry.raw.sample.sampleData));paragraph(e,'관측 출처: 저장된 선택 향미 · '+(entry.evaluator.status==='proven'?'작성자 UID 근거 확인':'작성자 미확인'),'');return e;}
+  function card(entry){const e=node('article');e.className='history-result';e.append(node('h4',title(entry)));paragraph(e,P0Model.display(entry.raw.sample.sampleData));paragraph(e,`시료 단계: ${entry.collection.stageLabel} · 채취일: ${entry.collection.date||'미기록'}`);paragraph(e,'관측 출처: 저장된 선택 향미 · '+(entry.evaluator.status==='proven'?'작성자 UID 근거 확인':'작성자 미확인'),'');return e;}
   function navigation(entry,snapshot){
     const version=viewVersion;
     const target={sessionId:entry.raw.session.id,sampleId:entry.raw.sample.id,loadedUser:snapshot.loadedUser,accountScope:snapshot.accountScope,sampleRaw:JSON.stringify(entry.raw.sample),sessionRaw:JSON.stringify(Object.fromEntries(Object.entries(entry.raw.session).filter(([key])=>key!=='samples')))};
@@ -98,11 +98,25 @@ function installHistoryTools(options = {}) {
     searchStatus.textContent=result.kind==='conditions-needed'?'아직 검색하지 않았습니다. 향미·가공 등의 조건을 먼저 선택하세요.':`일치 ${result.matched.length}개 / 전체 ${built.index.entries.length}개 · 제외 ${result.excluded.length}개. `+(result.matched.length?'':'일치하는 기록이 없습니다. 필터를 확인하세요. ')+(built.snapshot.dirty?'현재 미저장 입력은 일부만 반영될 수 있습니다. 입력을 저장한 뒤 새로 검색하세요.':'현재 앱에 불러온 전체 세션 기준입니다.');
   }catch(e){latest=null;searchResults.replaceChildren();searchExcluded.replaceChildren();preferenceStatus.textContent='조건을 적용하지 않았습니다: '+e.message;searchStatus.textContent='검색하지 않았습니다: '+e.message;}}
   const number=value=>value===null?'없음':value.toFixed(2);
+  function renderStageComparison(parent,entries){
+    if(!entries.length){paragraph(parent,'조건이 맞고 시료 단계가 서로 다른 평가가 두 단계 이상이면 여기에 나란히 표시됩니다. 입고 시료만 기록해도 됩니다.');return;}
+    const wrap=node('div');wrap.className='overflow-x-auto';parent.append(wrap);
+    const table=node('table');table.className='compare-table w-full text-sm';wrap.append(table);
+    table.append(node('caption','동일 확정 로트 · 조건이 맞는 시료 단계 비교'));
+    const head=node('thead'),body=node('tbody'),header=node('tr');table.append(head,body);head.append(header);
+    for(const label of ['항목',...entries.map(title)]){const th=node('th',label);th.scope='col';header.append(th);}
+    for(const [label,value] of [['시료 단계',e=>e.collection.stageLabel],['채취일',e=>e.collection.date||'미기록'],['Noel 산식 총점',e=>number(e.score.total)]]){
+      const row=node('tr'),th=node('th',label);th.scope='row';row.append(th);body.append(row);
+      for(const entry of entries)row.append(node('td',value(entry)));
+    }
+    paragraph(parent,'기록된 관측값을 나란히 보여 줍니다. 차이만으로 품질 저하나 원인을 판정하지 않습니다.');
+  }
   function runCompare(){try{
     const {snapshot,index}=build();compareResults.replaceChildren();
     if(snapshot.dirty){compareStatus.textContent='미저장 입력이 있습니다. 현재 입력을 저장한 뒤 조건 비교를 실행하세요.';return;}
     const anchor=index.entries.find(e=>e.raw.session.id===snapshot.currentSessionId&&e.raw.sample.id===snapshot.currentSampleId);if(!anchor)throw Error('현재 기준 기록을 찾을 수 없습니다.');
     const result=model.compare(index,anchor.key);compareStatus.textContent=`기준: ${title(anchor)} · 포함 ${result.recordCount}개 / 제외 ${result.excluded.length}개`;
+    renderStageComparison(compareResults,result.stageRecords);
     paragraph(compareResults,`${result.nLabel} · 확인된 평가자의 반복 ${result.repeatCount}회 · 작성자 미확인 ${result.unknownAttributionCount}개`,'historyEvaluatorSummary');
     paragraph(compareResults,result.n===0?'평가별 작성자 UID를 입증하는 근거가 없어 확인된 평가자 n=0입니다. 로그인·이름·팀 저장 위치로 작성자를 추정하지 않습니다.':result.interpretation.note);
     if(result.unknownAttributionCount)paragraph(compareResults,'작성자 미확인 기록의 반복 여부는 알 수 없습니다.');

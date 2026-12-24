@@ -29,6 +29,7 @@
   for(const key of ['defectUnderdevelopment','defectOverdevelopment','defectBaked','defectScorching'])if(x.sampleData[key]!==undefined&&!['none','very_weak','weak','moderate','strong','very_strong'].includes(x.sampleData[key]))throw Error('결점 선택값이 올바르지 않습니다');
   M.validate(x.sampleData);
   R.validate(x.sampleData.record_identity);
+  R.validateSampleCollection(x.sampleData);
   A.validateAssessment(x.sampleData.assessment_context);
   A.validateBrewing(x.sampleData.brewing_context);
   AR.validateRecord(x.sampleData);

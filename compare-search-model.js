@@ -152,7 +152,7 @@
         const confirmed = id.ref?.status === 'confirmed' && !id.reasons.some(r => ['invalid-identity', 'stale-confirmed-context', 'stale-confirmed-process', 'missing-confirmed-context'].includes(r.code));
         const crop = confirmed && Number.isInteger(id.ref.crop_year) ? id.ref.crop_year : null;
         const farmAliases = [data.farmName, ...(Array.isArray(id.ref?.aliases?.farm_name) ? id.ref.aliases.farm_name : [])].filter(present);
-        return { key: row.key, raw: row, identity: id, score: scoring, conditions: brewing.values,
+        return { key: row.key, raw: row, identity: id, score: scoring, conditions: brewing.values, collection: R.sampleCollection(data),
           warnings: brewing.warnings, evaluator: proven, tags, notes: [...ownNotes, ...notes],
           search: { farmId: confirmed ? id.ref.farm_id : null, farmNames: [...new Set(farmAliases)], cropYear: crop, process: data.process ?? null, purpose: row.session.purpose ?? null } };
       });
@@ -228,6 +228,11 @@
         return { key: entry.key, entry, excluded };
       });
       const included = rows.filter(row => !row.excluded.length), excluded = rows.filter(row => row.excluded.length);
+      // Stage review reuses the strict cohort. No dates or quality verdicts are inferred.
+      const knownStageRecords = included.map(row => row.entry).filter(entry => entry.collection.stage);
+      const stageRecords = new Set(knownStageRecords.map(entry => entry.collection.stage)).size < 2 ? [] :
+        knownStageRecords.sort((a,b) => R.sampleStageOrder(a.collection.stage)-R.sampleStageOrder(b.collection.stage) ||
+          Number(!a.collection.date)-Number(!b.collection.date) || a.collection.date.localeCompare(b.collection.date));
       const byEvaluator = new Map();
       for (const row of included) if (row.entry.evaluator.status === 'proven') {
         const uid = row.entry.evaluator.uid;
@@ -240,7 +245,7 @@
       for (const evaluator of evaluators) evaluator.deviationFromEvaluatorMean = evaluator.totals.mean - evaluatorMeans.mean;
       const unknownAttributionCount = included.filter(row => row.entry.evaluator.status !== 'proven').length;
       const n = evaluators.length;
-      return { anchorKey, anchorReasons, included, excluded, conditionKeys: [...CONDITION_KEYS],
+      return { anchorKey, anchorReasons, included, excluded, stageRecords, conditionKeys: [...CONDITION_KEYS],
         recordCount: included.length, n, nLabel: `확인된 서로 다른 평가자 n=${n}`, unknownAttributionCount,
         repeatCount: evaluators.reduce((sum, evaluator) => sum + evaluator.repeatCount, 0), evaluators,
         recordTotals: stats(included.map(row => row.entry.score.total)), evaluatorMeans,

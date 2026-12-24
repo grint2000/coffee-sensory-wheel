@@ -1,8 +1,9 @@
 /* SNS and reviewed reports render the same immutable, allowlisted projection. */
 function installReportProfiles(){
  const M=CuppingReportModel,$=id=>document.getElementById(id);
- const IMAGE_SCALE=2,MAX_IMAGE_PIXELS=8000000,MAX_IMAGE_SIDE=16384;
+ const IMAGE_WIDTH=600,IMAGE_SCALE=2,MAX_IMAGE_PIXELS=8000000,MAX_IMAGE_SIDE=16384,PNG_LINK_MS=300000;
  let snapshot=null,candidate=null,projection=null,stamp=null,request=0,lastUrl=null,sns=false;
+ let imageTicket=null,linkTimer=null,linkExpiry=0,linkTicket=null;
  const node=(tag,text)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e;};
  const panel=node('section');panel.id='reportProfiles';panel.className='report-profiles';panel.hidden=true;
  const dialog=node('dialog');dialog.id='snsDialog';dialog.setAttribute('aria-labelledby','reportHeading');
@@ -73,14 +74,14 @@ function installReportProfiles(){
   const stored=['noel_sca_sessions_','noel_sca_samples2_','noel_sca_current_sample_'].map(prefix=>localStorage.getItem(prefix+current.loadedUser));
   return JSON.stringify({sessions:current.sessions,session:current.currentSessionId,sample:current.currentSampleId,user:current.loadedUser,scope:current.accountScope,stored,fields});
  }
- function clearDownload(){if(lastUrl){URL.revokeObjectURL(lastUrl);lastUrl=null;}download.removeAttribute('href');download.removeAttribute('download');download.hidden=true;}
+ function clearDownload(){clearTimeout(linkTimer);linkTimer=null;linkExpiry=0;linkTicket=null;if(lastUrl){URL.revokeObjectURL(lastUrl);lastUrl=null;}download.removeAttribute('href');download.removeAttribute('download');download.hidden=true;}
  function invalidate(message){
   request++;projection=null;preview.replaceChildren();preview.style.height='';
   outputs.image.textContent=sns?'PNG 저장':'미리본 이미지 생성';
   for(const b of Object.values(outputs))b.disabled=true;
   clearDownload();status.textContent=message||'';
  }
- function current(){if(!snapshot||!stamp||stamp!==sourceStamp())throw Error('기록이 바뀌었습니다. 창을 닫고 다시 열어 주세요.');}
+ function current(){if((sns&&!dialog.open)||!snapshot||!stamp||stamp!==sourceStamp())throw Error('기록이 바뀌었습니다. 창을 닫고 다시 열어 주세요.');}
  function fitCard(){
   const card=preview.querySelector('.sns-report');
   if(!sns||!card||!preview.clientWidth)return;
@@ -188,55 +189,126 @@ function installReportProfiles(){
  }
  close.addEventListener('click',dismiss);
  dialog.addEventListener('cancel',event=>{event.preventDefault();dismiss();});
+ dialog.addEventListener('close',()=>{if(sns&&!dialog.open&&!panel.hidden)dismiss();});
+ window.addEventListener('pagehide',()=>{if(snapshot)dismiss();});
  editor.addEventListener('toggle',()=>{
   if(!dialog.open)return;
   if(editor.open)editor.scrollIntoView({block:'nearest'});
   else surface.scrollTop=0;
  });
- function link(blob,p,ext){clearDownload();lastUrl=URL.createObjectURL(blob);download.href=lastUrl;download.download=M.filename(p,ext);download.textContent=ext.toUpperCase()+' 파일 받기 · 실제 수신 여부를 확인하세요';download.hidden=false;}
- download.addEventListener('click',event=>{try{current();if(!projection)throw Error('미리보기를 다시 확정하세요.');}catch(e){event.preventDefault();invalidate(e.message);}});
+ function expirePNG(){clearDownload();status.textContent='PNG 받기 링크가 만료되었습니다. 이미지를 다시 생성하세요.';}
+ function link(blob,p,ext){
+  clearDownload();const url=URL.createObjectURL(blob);lastUrl=url;
+  download.href=url;download.download=M.filename(p,ext);download.textContent=ext.toUpperCase()+' 파일 받기 · 실제 수신 여부를 확인하세요';download.hidden=false;
+  if(ext==='png'){linkTicket=request;linkExpiry=Date.now()+PNG_LINK_MS;linkTimer=setTimeout(()=>{if(lastUrl===url)expirePNG();},PNG_LINK_MS);}
+ }
+ download.addEventListener('click',event=>{
+  if(!lastUrl||download.getAttribute('href')!==lastUrl||(linkTicket!==null&&linkTicket!==request)){event.preventDefault();return;}
+  try{current();if(!projection)throw Error('미리보기를 다시 확정하세요.');}catch(e){event.preventDefault();invalidate(e.message);return;}
+  if(linkExpiry&&Date.now()>=linkExpiry){event.preventDefault();expirePNG();}
+ });
+ const styleError=()=>Error('이미지에 필요한 리포트 스타일을 확인하지 못했습니다. 앱을 다시 열거나 Excel/JSON을 사용하세요.');
+ function layoutError(){const e=Error('리포트 내용과 이미지 경계를 확인하지 못해 PNG를 제공하지 않았습니다. 범위를 줄이거나 Excel/JSON을 사용하세요.');e.code='report-image-layout';return e;}
+ function captureStyles(){
+  const href=new URL('./report-profiles.css',location.href).href;
+  const sheet=Array.from(document.styleSheets).find(s=>s.href===href&&s.ownerNode?.tagName==='LINK'&&!s.disabled&&(!s.media.mediaText||matchMedia(s.media.mediaText).matches));
+  const required=new Set([
+   '.report-capture','.report-capture .sns-report','.report-capture .sns-report *','.sns-report','.sns-report + .sns-report',
+   ...['.sns-header','.sns-title','.sns-coffee','.sns-profile','.sns-profile-title','.sns-group','.sns-group-title','.sns-badges','.sns-badge','.sns-divided','dl','dt','dd','.sns-footer'].map(s=>'.sns-report '+s)
+  ]);
+  const rules=[],seen=new Set();
+  try{
+   for(const rule of sheet.cssRules){
+    const selectors=rule.selectorText?.split(',').map(s=>s.trim()).filter(s=>required.has(s));
+    if(!selectors?.length)continue;
+    const declarations=rule.style.cssText;if(!declarations||/\b(?:url|src|(?:-webkit-)?image-set|image)\s*\(/i.test(declarations))throw styleError();
+    for(const selector of selectors)seen.add(selector);
+    rules.push(selectors.join(',')+'{'+declarations+'}');
+   }
+  }catch(_){throw styleError();}
+  if(seen.size!==required.size)throw styleError();
+  return 'html,body{margin:0;padding:0}.report-capture,.report-capture *{box-sizing:border-box}.sns-report dl{margin:0}\n'+rules.join('\n')+'\n.report-capture{position:relative;left:auto;top:auto}';
+ }
  function checkImageSize(element){
-  const box=element.getBoundingClientRect(),width=Math.ceil(Math.max(box.width,element.scrollWidth,element.offsetWidth)),height=Math.ceil(Math.max(box.height,element.scrollHeight,element.offsetHeight));
+  const box=element.getBoundingClientRect(),width=IMAGE_WIDTH,height=Math.ceil(box.height);
   const pixelsWide=Math.ceil(width*IMAGE_SCALE),pixelsHigh=Math.ceil(height*IMAGE_SCALE);
   if(!Number.isFinite(pixelsWide)||!Number.isFinite(pixelsHigh)||pixelsWide<=0||pixelsHigh<=0||pixelsWide>MAX_IMAGE_SIDE||pixelsHigh>MAX_IMAGE_SIDE||pixelsWide*pixelsHigh>MAX_IMAGE_PIXELS){
    const error=Error('이미지 크기 한도(총 800만 픽셀, 각 변 16,384px)를 확인하세요. 범위를 줄이거나 Excel/JSON을 사용하세요. 자동 자르기·축소는 하지 않았습니다.');error.code='report-image-size';throw error;
   }
+  if(box.width!==width||element.scrollWidth>width||element.scrollHeight>height)throw layoutError();
+  const inside=r=>r.left>=box.left&&r.right<=box.left+width&&r.top>=box.top&&r.bottom<=box.top+height;
+  const doc=element.ownerDocument,range=doc.createRange();
+  for(const child of element.querySelectorAll('*')){
+   const style=doc.defaultView.getComputedStyle(child),rect=child.getBoundingClientRect();
+   if(!child.getClientRects().length||style.visibility!=='visible'||style.opacity==='0'||!inside(rect)||
+      (child.matches('.sns-report')&&rect.width!==width)||
+      (child.matches('.sns-title,.sns-footer')&&(!rect.width||!rect.height)))throw layoutError();
+   for(const text of child.childNodes){
+    if(text.nodeType!==3||!text.textContent.trim())continue;
+    range.selectNodeContents(text);const rects=Array.from(range.getClientRects());
+    if(!rects.length||rects.some(r=>!inside(r)))throw layoutError();
+   }
+  }
+  return {width,height,pixelsWide,pixelsHigh};
  }
- async function exportReport(format){let capture=null,ticket=null,expected=null;try{
+ function pngBlob(canvas){
+  const error=()=>Error('이 브라우저에서 유효한 PNG 파일을 만들지 못했습니다. Excel/JSON을 사용하거나 다른 브라우저에서 다시 시도하세요.');
+  return new Promise((resolve,reject)=>{
+   if(typeof canvas.toBlob!=='function'){reject(error());return;}
+   try{canvas.toBlob(blob=>{if(blob?.size>0&&blob.type==='image/png')resolve(blob);else reject(error());},'image/png');}catch(_){reject(error());}
+  });
+ }
+ async function exportReport(format){let frame=null,ticket=null,expected=null;try{
+  if(format==='image'&&imageTicket!==null&&imageTicket===request)return null;
   current();if(!projection)throw Error('필드를 선택하고 미리보기를 먼저 확정하세요.');const p=projection;expected=p;ticket=++request;
+  if(format==='image'||linkExpiry)clearDownload();
   if(format==='json'){link(new Blob([JSON.stringify(p,null,2)],{type:'application/json;charset=utf-8'}),p,'json');status.textContent='리포트 JSON을 생성했습니다. 복구용 백업이 아닙니다. 파일 받기를 눌러 실제 수신을 확인하세요.';return p;}
   if(format==='excel'){if(!window.XLSX?.writeFile)throw Error('Excel 모듈을 불러오지 못했습니다. 연결을 확인하고 다시 시도하세요.');const wb=M.workbook(p);current();XLSX.writeFile(wb,M.filename(p,'xlsx'));status.textContent='Excel 다운로드를 요청했습니다. 실제 수신·Excel 앱 표시는 확인되지 않았습니다.';return wb;}
   if(format!=='image'||typeof html2canvas!=='function')throw Error('이미지 모듈을 불러오지 못했습니다. 연결을 확인하고 다시 시도하세요.');
-  if(sns){outputs.image.disabled=true;outputs.image.textContent='저장 중…';status.textContent='PNG를 만들고 있습니다.';}
-  const captureId='reportCapture_'+ticket;capture=node('div');capture.id=captureId;capture.className='report-capture';render(capture,p);document.body.append(capture);
-  await document.fonts.ready;
-  current();if(ticket!==request||p!==projection)throw Error('이미지 생성 중 미리보기가 바뀌었습니다. 최신 내용을 다시 검토하세요.');
-  checkImageSize(capture);
-  const canvas=await html2canvas(capture,{backgroundColor:'#ffffff',scale:IMAGE_SCALE,logging:false,useCORS:false,onclone:doc=>{const only=doc.getElementById(captureId);if(!only)throw Error('리포트 화면을 복사하지 못했습니다.');doc.body.replaceChildren(only);checkImageSize(only);}});
-  current();if(ticket!==request||p!==projection)throw Error('이미지 생성 중 미리보기가 바뀌었습니다. 최신 내용을 다시 검토하세요.');
-  const png=canvas.toDataURL('image/png');if(!/^data:image\/png;base64,.+/.test(png))throw Error('브라우저가 유효한 PNG를 만들지 못했습니다. 범위를 줄여 다시 검토하세요.');
-  clearDownload();download.href=png;download.download=M.filename(p,'png');
+  imageTicket=ticket;outputs.image.disabled=true;
+  if(sns){outputs.image.textContent='저장 중…';status.textContent='PNG를 만들고 있습니다.';}
+  const fresh=()=>{if(ticket!==request||p!==projection)throw Error('이미지 생성 중 미리보기가 바뀌었습니다. 최신 내용을 다시 검토하세요.');current();};
+  const css=captureStyles();
+  // html2canvas clones the owner document before onclone. Give it only the reviewed card and inline CSS.
+  frame=node('iframe');frame.className='report-capture';frame.tabIndex=-1;frame.setAttribute('aria-hidden','true');
+  frame.style.cssText='position:fixed;left:-10000px;top:0;width:'+IMAGE_WIDTH+'px;height:1px;border:0;padding:0;pointer-events:none';
+  document.body.append(frame);
+  const doc=frame.contentDocument;if(!doc)throw layoutError();
+  doc.open();doc.write('<!doctype html><html lang="ko"><head></head><body></body></html>');doc.close();
+  const style=doc.createElement('style');style.id='reportCaptureStyle';style.textContent=css;doc.head.append(style);
+  const capture=node('div');capture.id='reportCapture';capture.className='report-capture';render(capture,p);doc.body.append(capture);
+  const size=checkImageSize(capture),target=doc.createElement('canvas');target.width=size.pixelsWide;target.height=size.pixelsHigh;
+  let cloneChecked=false;
+  const options={canvas:target,width:size.width,height:size.height,windowWidth:size.width,windowHeight:size.height,scrollX:0,scrollY:0,backgroundColor:'#ffffff',scale:IMAGE_SCALE,logging:false,useCORS:false,onclone:cloned=>{
+   fresh();const only=cloned.getElementById(capture.id),clonedStyle=cloned.getElementById(style.id);
+   if(!only||!clonedStyle)throw layoutError();
+   clonedStyle.textContent=css;
+   const copy=checkImageSize(only);if(copy.width!==size.width||copy.height!==size.height)throw layoutError();
+   cloneChecked=true;
+  }};
+  let canvas;
+  try{canvas=await html2canvas(capture,options);}catch(e){fresh();if(e?.code==='report-image-size')throw e;throw layoutError();}
+  fresh();if(!cloneChecked||canvas?.width!==size.pixelsWide||canvas.height!==size.pixelsHigh)throw layoutError();
+  const png=await pngBlob(canvas);fresh();link(png,p,'png');
   if(sns){
    download.textContent='다운로드가 시작되지 않으면 다시 받기';
-   download.hidden=false;
    download.click();
-   status.textContent='PNG 다운로드를 요청했습니다.';
+   if(ticket===request)status.textContent='PNG 다운로드를 요청했습니다.';
   }else{
-   download.textContent='PNG 파일 받기 · 실제 수신 여부를 확인하세요';
-   download.hidden=false;status.textContent='미리본 이미지가 생성되었습니다. 파일 받기를 눌러 실제 수신을 확인하세요.';
+   status.textContent='미리본 이미지가 생성되었습니다. 파일 받기를 눌러 실제 수신을 확인하세요.';
   }
   return p;
  }catch(e){
   if(ticket===null||(ticket===request&&expected===projection)){
-   if(sns||e.code==='report-image-size'){
+   if(sns||e.code==='report-image-size'||e.code==='report-image-layout'){
     try{current();clearDownload();status.textContent=e.message;}
     catch(stale){invalidate(stale.message);}
    }else invalidate(e.message);
   }
   return null;
  }finally{
-  capture?.remove();
-  if(sns&&ticket===request&&projection===expected){outputs.image.disabled=false;outputs.image.textContent='PNG 저장';}
+  frame?.remove();
+  if(ticket!==null&&imageTicket===ticket){imageTicket=null;if(projection===expected){outputs.image.disabled=false;if(sns)outputs.image.textContent='PNG 저장';}}
  }}
  for(const event of ['input','change'])document.addEventListener(event,e=>{if(snapshot&&!panel.contains(e.target)&&!e.target.closest('#archiveReferencePanel')&&e.target.id!=='importSamplesInput')invalidate('입력이 바뀌었습니다. 출력 창을 다시 열어 최신 값을 검토하세요.');},true);
  window.addEventListener('storage',event=>{if(snapshot&&(event.key===null||['noel_sca_sessions_','noel_sca_samples2_','noel_sca_current_sample_'].some(prefix=>event.key===prefix+snapshot.loadedUser)))invalidate('저장본이 바뀌었습니다. 출력 창을 다시 열어 최신 값을 검토하세요.');});

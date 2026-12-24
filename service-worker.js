@@ -1,5 +1,7 @@
-const APP_CACHE = 'noel-sca-app-v25-farm-search-sns';
-const RUNTIME_CACHE = 'noel-sca-runtime-v25-farm-search-sns';
+const APP_CACHE = 'noel-sca-app-v28-offline-count';
+const RUNTIME_CACHE = 'noel-sca-runtime-v28-offline-count';
+const OWN_CACHE = /^noel-sca-(?:app|runtime)-v(\d+)(?:-[a-z0-9-]+)?$/;
+const cacheVersion = key => Number(OWN_CACHE.exec(key)?.[1]);
 
 const APP_SHELL_FILES = [
   './',
@@ -43,62 +45,112 @@ const APP_SHELL_FILES = [
   './icons/header-logo.png'
 ];
 
+const scope = self.registration.scope;
+const shellURLs = new Set(APP_SHELL_FILES.map(file => new URL(file, scope).href));
+const offlineURL = new URL('./offline.html', scope).href;
+const scriptType = /^(?:application|text)\/(?:x-)?(?:java|ecma)script$/i;
+const cssType = /^text\/css$/i;
+const fontType = /^(?:font\/woff2?|application\/(?:x-)?font-woff2?|application\/octet-stream)$/i;
+const contentType = response => (response.headers.get('Content-Type') || '').split(';')[0].trim();
+
+function shellType(url) {
+  if (url.endsWith('.js')) return scriptType;
+  if (url.endsWith('.css')) return cssType;
+  if (url.endsWith('.png')) return /^image\/png$/i;
+  if (url.endsWith('.json')) return /^application\/(?:manifest\+)?json$/i;
+  return /^text\/html$/i;
+}
+
+function cdnType(url) {
+  switch (url.origin) {
+    case 'https://cdn.jsdelivr.net':
+      if (url.search) return null;
+      if (/^\/npm\/(?:chart\.js@4\.4\.3\/dist\/chart\.umd\.min\.js|html2canvas@1\.4\.1\/dist\/html2canvas\.min\.js|xlsx@0\.18\.5\/dist\/xlsx\.full\.min\.js|sortablejs@1\.15\.0\/Sortable\.min\.js)$/.test(url.pathname)) return scriptType;
+      if (['/npm/tailwindcss@2.2.19/dist/tailwind.min.css', '/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css'].includes(url.pathname)) return cssType;
+      if (/^\/npm\/@fortawesome\/fontawesome-free@6\.5\.2\/webfonts\/fa-[\w-]+\.woff2?$/.test(url.pathname)) return fontType;
+      break;
+    case 'https://fonts.googleapis.com':
+      if (url.pathname === '/css2' && url.search === '?family=Noto+Sans+KR:wght@300;400;500;700&display=swap') return cssType;
+      break;
+    case 'https://fonts.gstatic.com':
+      if (!url.search && /^\/s\/notosanskr\/[\w./-]+\.woff2?$/.test(url.pathname)) return fontType;
+      break;
+    case 'https://www.gstatic.com':
+      if (!url.search && /^\/firebasejs\/9\.22\.2\/firebase-[\w-]+\.js$/.test(url.pathname)) return scriptType;
+      break;
+  }
+  return null;
+}
+
+function reusableCDN(response, request, type) {
+  return response?.status === 200 && (response.type === 'basic' || response.type === 'cors') &&
+    !response.redirected && response.url === request.url && type.test(contentType(response)) &&
+    !/\bno-store\b/i.test(response.headers.get('Cache-Control') || '');
+}
+
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(APP_CACHE);
-    await Promise.allSettled(APP_SHELL_FILES.map(file => cache.add(file)));
+    try {
+      await cache.addAll([...shellURLs].map(url => new Request(url, { mode: 'same-origin', cache: 'reload', redirect: 'error' })));
+      for (const url of shellURLs) {
+        const response = await cache.match(url);
+        if (response?.status !== 200 || !shellType(url).test(contentType(response))) {
+          throw new Error(`Invalid app shell resource: ${url}`);
+        }
+      }
+    } catch (error) {
+      await caches.delete(APP_CACHE);
+      throw error;
+    }
     await self.skipWaiting();
   })());
 });
 
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
-    const keys = await caches.keys();
-    await Promise.all(
-      keys
-        .filter(key => key !== APP_CACHE && key !== RUNTIME_CACHE)
-        .map(key => caches.delete(key))
-    );
+    const old = (await caches.keys()).filter(key => cacheVersion(key) < cacheVersion(APP_CACHE));
+    const runtime = await caches.open(RUNTIME_CACHE);
+    // Preserve previously loaded CDN assets without keeping arbitrary old responses.
+    for (const key of old.filter(key => key.startsWith('noel-sca-runtime-v')).sort((a, b) => cacheVersion(b) - cacheVersion(a))) {
+      const previous = await caches.open(key);
+      for (const request of await previous.keys()) {
+        const type = cdnType(new URL(request.url));
+        if (!type || await runtime.match(request)) continue;
+        const cached = await previous.match(request);
+        if (reusableCDN(cached, request, type)) await runtime.put(request, cached).catch(() => {});
+      }
+    }
+    await Promise.all(old.map(key => caches.delete(key)));
     await self.clients.claim();
   })());
 });
 
 self.addEventListener('fetch', event => {
   const { request } = event;
-  if (request.method !== 'GET') return;
-  // Online archive selection must not return a cached catalog when offline.
-  if (request.cache === 'no-store' &&
-      ['archive.json','coe-results.json'].some(file =>
-        request.url === new URL('farms/data/' + file, self.registration.scope).href)) return;
+  // Includes online-only farm archive/catalog reads; never use cached data for them.
+  if (request.method !== 'GET' || request.cache === 'no-store') return;
+  const url = new URL(request.url);
+  const isShell = shellURLs.has(url.href);
+  const type = cdnType(url);
+  if (!isShell && !type) return;
 
   event.respondWith((async () => {
-    const url = new URL(request.url);
-
-    const isRuntimeAsset =
-      url.origin === self.location.origin ||
-      url.hostname.includes('cdn.jsdelivr.net') ||
-      url.hostname.includes('gstatic.com') ||
-      url.hostname.includes('googleapis.com');
-
-    if (!isRuntimeAsset) {
-      return fetch(request);
+    const cache = await caches.open(isShell ? APP_CACHE : RUNTIME_CACHE);
+    if (isShell) {
+      const installed = await cache.match(request);
+      if (installed) return installed;
     }
-
-    const runtimeCache = await caches.open(RUNTIME_CACHE);
-    const cached = await runtimeCache.match(request);
-
     try {
       const networkResponse = await fetch(request);
-      if (networkResponse && networkResponse.ok) {
-        runtimeCache.put(request, networkResponse.clone());
+      if (!isShell && reusableCDN(networkResponse, request, type)) {
+        await cache.put(request, networkResponse.clone()).catch(() => {});
       }
       return networkResponse;
     } catch (_) {
-      if (cached) return cached;
-      if (request.mode === 'navigate') {
-        const offline = await caches.match('./offline.html');
-        if (offline) return offline;
-      }
+      const fallback = !isShell ? await cache.match(request)
+        : request.mode === 'navigate' ? await cache.match(offlineURL) : null;
+      if (fallback) return fallback;
       return new Response('Network error', { status: 503, statusText: 'Service Unavailable' });
     }
   })());
